@@ -986,6 +986,22 @@ publicRouter.get('/.well-known/mcp/server-card.json', (req, res) => {
   res.json(mcpServerCard());
 });
 
+function prefersMarkdown(accept) {
+  const value = String(accept || '').toLowerCase();
+  if (!value) return false;
+  const quality = type => {
+    const part = value.split(',').map(item => item.trim()).find(item => item.split(';')[0].trim() === type);
+    if (!part) return -1;
+    const match = /;\s*q=([0-9.]+)/.exec(part);
+    return match ? Number(match[1]) : 1;
+  };
+  const markdown = Math.max(quality('text/markdown'), quality('text/x-markdown'));
+  const html = quality('text/html');
+  if (markdown <= 0) return false;
+  if (html < 0) return true;
+  return markdown > html;
+}
+
 const SPA_ROUTES = [
   '/', '/categoria/:slug', '/producto/:slug', '/automatizacion', '/quienes-somos', '/contacto', '/terminos-y-condiciones',
   '/en', '/en/', '/en/categoria/:slug', '/en/producto/:slug', '/en/automatizacion', '/en/quienes-somos', '/en/contacto', '/en/terminos-y-condiciones'
@@ -996,13 +1012,14 @@ publicRouter.get(SPA_ROUTES, (req, res) => {
   const lang = hasEn ? 'en' : 'es';
   const routePath = hasEn ? (req.path.replace(/^\/en/, '') || '/') : req.path;
   const accept = String(req.headers.accept || '');
-  if (routePath === '/' && /text\/(x-)?markdown/i.test(accept)) {
+  if (routePath === '/' && prefersMarkdown(accept)) {
+    res.set('Vary', 'Accept, Accept-Language, Cookie');
     res.type('text/markdown; charset=utf-8').send(homeMarkdown(lang));
     return;
   }
   res.set('Link', agentLinkHeader(lang));
   res.set('Content-Signal', 'search=yes, ai-train=no');
-  res.set('Vary', 'Accept-Language, Cookie');
+  res.set('Vary', 'Accept, Accept-Language, Cookie');
   res.type('text/html; charset=utf-8').send(storePageHtml(lang, routePath));
 });
 

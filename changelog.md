@@ -11,6 +11,7 @@ Registro de cambios del proyecto N1 NEXUS VIP. Formato basado en [Keep a Changel
 - **Cache-Control** `public, max-age=3600` en todos los sitemaps, `robots.txt`, `llms.txt` y `home.md`.
 - **`robots.txt`**: grupos explícitos para `GPTBot`, `ChatGPT-User`, `OAI-SearchBot`, `ClaudeBot`, `Claude-Web`, `PerplexityBot`, `Google-Extended`, `CCBot`, `Googlebot` y `Bingbot`, manteniendo `Sitemap:` y `Content-Signal`.
 - **`buildSeoHead()`**: añade `<link rel="sitemap" type="application/xml" href="…/sitemap.xml" />` en el HTML.
+- **Negociación de contenido**: el homepage solo devuelve Markdown cuando `text/markdown` tiene más prioridad (q) que `text/html`; antes cualquier `Accept` que lo mencionara devolvía Markdown y los escáneres no veían el JSON-LD. `Vary` ahora incluye `Accept`.
 
 ### Note
 - Config de opencode: `glm-4.7-flash` con `limit.output = 6000` en `~/.config/opencode/opencode.jsonc` (requiere reiniciar opencode para aplicarse).
