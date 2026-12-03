@@ -1,0 +1,147 @@
+{
+  "id": "prd_cmf_watch_pro_2",
+  "sku": "NX-WE-CW2",
+  "slug": "cmf-watch-pro-2",
+  "name": "CMF Watch Pro 2",
+  "categoryId": "wearables",
+  "brand": "CMF by Nothing",
+  "price": 320000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Smartwatch con pantalla AMOLED de 1,32\", hasta 11 días de batería, GPS multipropósito, biseles intercambiables y más de 120 modos deportivos.",
+  "description": "El CMF Watch Pro 2 combina una pantalla AMOLED de 1,32 pulgadas con un cuerpo de aluminio, biseles intercambiables y hasta 11 días de batería. Incluye GPS de múltiples sistemas, más de 120 modos deportivos, llamadas Bluetooth con reducción de ruido por IA, seguimiento de frecuencia cardíaca, oxígeno en sangre, sueño y estrés, y resistencia al polvo y al agua IP68.",
+  "highlights": [
+    "Pantalla AMOLED de 1,32\" con 466 × 466 px y 60 Hz",
+    "Hasta 620 nits y brillo automático",
+    "Hasta 11 días de batería en uso típico",
+    "GPS integrado con cinco sistemas de posicionamiento",
+    "Más de 120 modos deportivos y 5 actividades con detección automática",
+    "Llamadas Bluetooth con reducción de ruido por IA",
+    "Frecuencia cardíaca, oxígeno en sangre, sueño y estrés",
+    "Resistencia al polvo y al agua IP68",
+    "Biseles y correas intercambiables",
+    "Más de 100 esferas y corona funcional"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "CMF Watch Pro 2"
+    },
+    {
+      "label": "Tipo",
+      "value": "Smartwatch"
+    },
+    {
+      "label": "Pantalla",
+      "value": "AMOLED de 1,32\", 466 × 466 px, 353 PPI, 60 Hz, 620 nits"
+    },
+    {
+      "label": "Cuerpo",
+      "value": "Aleación de aluminio con bisel intercambiable"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "25,5 × 4,5 × 1,39 cm en versiones Azul y Naranja"
+    },
+    {
+      "label": "Peso",
+      "value": "44,4 g en versiones Azul y Naranja"
+    },
+    {
+      "label": "Correa",
+      "value": "Cuero en Azul y Naranja; silicona líquida en Gris oscuro y Gris ceniza"
+    },
+    {
+      "label": "Colores",
+      "value": "Naranja, Gris oscuro, Gris ceniza y Azul"
+    },
+    {
+      "label": "Batería",
+      "value": "305 mAh; hasta 11 días típicos, 9 días intensos y 45,8 días en ahorro"
+    },
+    {
+      "label": "Autonomía GPS",
+      "value": "Hasta 25 horas de uso continuo"
+    },
+    {
+      "label": "Carga",
+      "value": "Cable de carga; aproximadamente 100 minutos"
+    },
+    {
+      "label": "Sensores",
+      "value": "Frecuencia cardíaca, oxígeno en sangre, luz ambiental y acelerómetro"
+    },
+    {
+      "label": "Posicionamiento",
+      "value": "GPS, GLONASS, Galileo, QZSS y BeiDou"
+    },
+    {
+      "label": "Conectividad",
+      "value": "Bluetooth 5.3 con llamadas y altavoz"
+    },
+    {
+      "label": "Resistencia",
+      "value": "IP68: polvo y agua dulce hasta 1,5 m durante 30 minutos"
+    },
+    {
+      "label": "Deportes",
+      "value": "Más de 120 modos, 5 actividades con reconocimiento automático y objetivos de entrenamiento"
+    },
+    {
+      "label": "Compatibilidad",
+      "value": "Android 8.0 o superior; iOS 13 o superior"
+    }
+  ],
+  "boxContents": [
+    "CMF Watch Pro 2 ×1",
+    "Cable de carga ×1",
+    "Guía de usuario y seguridad ×1",
+    "Información de garantía ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "Watch Pro 2",
+  "sourceUrl": "https://intl.nothing.tech/products/cmf-watch-pro-2",
+  "images": [
+    "/store/img/products/cmf-watch-pro-2/cmf-watch-pro-2-orange.png",
+    "/store/img/products/cmf-watch-pro-2/cmf-watch-pro-2-bezels.png",
+    "/store/img/products/cmf-watch-pro-2/cmf-watch-pro-2-lifestyle-orange.jpg",
+    "/store/img/products/cmf-watch-pro-2/cmf-watch-pro-2-lifestyle-pair.jpg",
+    "/store/img/products/cmf-watch-pro-2/cmf-watch-pro-2-sport.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_cmf_watch_pro_2_orange",
+      "name": "Naranja",
+      "sku": "NX-WE-CW2-OR",
+      "price": 320000,
+      "stock": 10
+    },
+    {
+      "id": "prd_cmf_watch_pro_2_dark_grey",
+      "name": "Gris oscuro",
+      "sku": "NX-WE-CW2-DG",
+      "price": 320000,
+      "stock": 10
+    },
+    {
+      "id": "prd_cmf_watch_pro_2_ash_grey",
+      "name": "Gris ceniza",
+      "sku": "NX-WE-CW2-AG",
+      "price": 320000,
+      "stock": 10
+    },
+    {
+      "id": "prd_cmf_watch_pro_2_blue",
+      "name": "Azul",
+      "sku": "NX-WE-CW2-BL",
+      "price": 320000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-20T14:37:52.894Z",
+  "updatedAt": "2026-11-24T17:13:26.693Z"
+}

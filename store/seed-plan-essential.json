@@ -1,0 +1,90 @@
+{
+  "id": "prd_plan_essential",
+  "sku": "NX-SW-ESSENTIAL",
+  "slug": "plan-essential",
+  "name": "Plan Essential — Landing Page Profesional",
+  "categoryId": "software",
+  "brand": "N1 Nexus",
+  "price": 290000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Landing page profesional de 5 secciones con hosting y dominio por 12 meses.",
+  "description": "El Plan Essential es la entrada a la web profesional de N1 Nexus: una landing page enfocada en presentar tu negocio y convertir visitas en contactos. Incluye 5 secciones clave, diseño responsive para móvil y escritorio, formulario de contacto y galería de imágenes o videos. Trae hosting y dominio incluidos por 12 meses, más soporte 24h. Es un sitio no autoadministrable: nosotros publicamos y mantenemos los cambios para que tú te concentres en tu negocio.",
+  "highlights": [
+    "Hosting y dominio incluidos por 12 meses",
+    "Landing page profesional de 5 secciones clave",
+    "Diseño responsive para móvil, tablet y escritorio",
+    "Formulario de contacto integrado",
+    "Galería de imágenes y videos",
+    "Soporte 24h",
+    "Entrega lista para publicar, sin gestión técnica de tu parte"
+  ],
+  "specs": [
+    {
+      "label": "Plan",
+      "value": "Essential (Entrada)"
+    },
+    {
+      "label": "Tipo de sitio",
+      "value": "Landing page profesional"
+    },
+    {
+      "label": "Secciones",
+      "value": "5 secciones clave"
+    },
+    {
+      "label": "Hosting y dominio",
+      "value": "Incluidos por 12 meses"
+    },
+    {
+      "label": "Diseño",
+      "value": "Responsive (móvil, tablet y escritorio)"
+    },
+    {
+      "label": "Formulario de contacto",
+      "value": "Incluido"
+    },
+    {
+      "label": "Galería",
+      "value": "Imágenes y videos"
+    },
+    {
+      "label": "Autoadministrable",
+      "value": "No"
+    },
+    {
+      "label": "Soporte",
+      "value": "24h"
+    },
+    {
+      "label": "Vigencia",
+      "value": "12 meses de hosting y dominio"
+    }
+  ],
+  "boxContents": [
+    "Plan Essential activado ×1",
+    "Hosting + dominio por 12 meses",
+    "Publicación y puesta en marcha"
+  ],
+  "warranty": "12 meses de hosting y soporte",
+  "model": "ESSENTIAL",
+  "sourceUrl": "",
+  "images": [
+    "/store/img/products/plan-essential/plan-essential-cover.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_plan_essential_base",
+      "name": "Plan único",
+      "sku": "NX-SW-ESSENTIAL-BASE",
+      "price": 290000,
+      "stock": 99
+    }
+  ],
+  "featured": false,
+  "active": true,
+  "createdAt": "2026-11-24T05:00:00.000Z",
+  "updatedAt": "2026-11-24T05:00:00.000Z"
+}

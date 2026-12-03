@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N1 NEXUS | Administrador de tienda</title>
+  <link rel="stylesheet" href="/admin/admin.css" />
+</head>
+<body>
+  <header class="admin-header">
+    <a class="brand" href="/admin"><span class="brand-mark">N1</span><span><strong>NEXUS</strong><small>STORE ADMIN</small></span></a>
+    <nav>
+      <a href="/" target="_blank" rel="noopener">Ver tienda</a>
+      <a href="/admin/chat">WhatsApp</a>
+      <button id="logoutBtn" class="text-button" type="button">Cerrar sesión</button>
+    </nav>
+  </header>
+
+  <main class="admin-shell">
+    <div class="admin-intro">
+      <div><span class="eyebrow">Operación</span><h1>Tu tienda, sin ruido.</h1><p>Administra el catálogo, las variantes, el stock y los pedidos que llegan desde la web.</p></div>
+      <div class="stats" id="stats"></div>
+    </div>
+
+    <nav class="tabs" id="tabs">
+      <button data-tab="products" class="active" type="button">Productos</button>
+      <button data-tab="categories" type="button">Categorías</button>
+      <button data-tab="orders" type="button">Pedidos</button>
+      <button data-tab="settings" type="button">Ajustes</button>
+    </nav>
+
+    <section id="panel-products" class="panel active">
+      <div class="panel-bar">
+        <div><h2>Productos</h2><p id="productCount">0 piezas</p></div>
+        <div class="panel-actions"><input id="productSearch" type="search" placeholder="Buscar producto..." /><button class="primary" id="newProductBtn" type="button">Nuevo producto</button></div>
+      </div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Producto</th><th>Categoría</th><th>Precio</th><th>Stock</th><th>Estado</th><th></th></tr></thead>
+        <tbody id="productsBody"></tbody>
+      </table></div>
+    </section>
+
+    <section id="panel-categories" class="panel">
+      <div class="panel-bar"><div><h2>Categorías</h2><p>La estructura editorial de la colección.</p></div><button class="primary" id="newCategoryBtn" type="button">Nueva categoría</button></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Categoría</th><th>Slug</th><th>Productos</th><th>Estado</th><th></th></tr></thead>
+        <tbody id="categoriesBody"></tbody>
+      </table></div>
+    </section>
+
+    <section id="panel-orders" class="panel">
+      <div class="panel-bar"><div><h2>Pedidos</h2><p>El stock se descuenta al confirmar.</p></div></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Pedido</th><th>Cliente</th><th>Total</th><th>Estado</th><th>Acciones</th></tr></thead>
+        <tbody id="ordersBody"></tbody>
+      </table></div>
+    </section>
+
+    <section id="panel-settings" class="panel">
+      <div class="panel-bar"><div><h2>Ajustes de tienda</h2><p>Lo que ven tus clientes.</p></div></div>
+      <form id="settingsForm" class="settings-form">
+        <label>Nombre de la tienda<input name="storeName" /></label>
+        <label>Frase corta<input name="tagline" /></label>
+        <label>Título del hero<input name="heroTitle" /></label>
+        <label>Texto del hero<textarea name="heroText" rows="3"></textarea></label>
+        <label>WhatsApp<input name="whatsapp" placeholder="573..." /></label>
+        <label>Moneda<input name="currency" /></label>
+        <label>Texto de envío<input name="shippingText" /></label>
+        <label>Texto de garantía<input name="warrantyText" /></label>
+        <label>Email<input name="email" type="email" /></label>
+        <button class="primary" type="submit">Guardar ajustes</button>
+        <span id="settingsStatus" class="form-status"></span>
+      </form>
+    </section>
+  </main>
+
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-card wide">
+      <button class="close-modal" data-close="productModal" type="button">×</button>
+      <span class="eyebrow">Catálogo</span><h2 id="productModalTitle">Nuevo producto</h2>
+      <form id="productForm">
+        <input type="hidden" name="id" />
+        <div class="form-grid">
+          <label>Nombre<input name="name" required /></label>
+          <label>SKU<input name="sku" /></label>
+          <label>Categoría<select name="categoryId" id="productCategory"></select></label>
+          <label>Marca<input name="brand" /></label>
+          <label>Precio base<input name="price" type="number" min="0" /></label>
+          <label>Precio anterior<input name="compareAtPrice" type="number" min="0" /></label>
+          <label>Modelo<input name="model" /></label>
+          <label>Garantía<input name="warranty" placeholder="12 meses" /></label>
+          <label>URL de referencia<input name="sourceUrl" /></label>
+        </div>
+        <div class="check-row"><label><input name="pricePending" type="checkbox" /> Precio por confirmar</label><label><input name="stockPending" type="checkbox" /> Stock por confirmar</label><label><input name="featured" type="checkbox" /> Destacado</label><label><input name="active" type="checkbox" checked /> Activo</label></div>
+        <label>Descripción corta<input name="shortDescription" maxlength="240" /></label>
+        <label>Descripción<textarea name="description" rows="4"></textarea></label>
+        <label>Destacados <small>(uno por línea)</small><textarea name="highlights" rows="4"></textarea></label>
+        <label>Contenido de la caja <small>(uno por línea)</small><textarea name="boxContents" rows="4"></textarea></label>
+        <label>Especificaciones <small>(una por línea: Etiqueta: valor)</small><textarea name="specs" rows="3" placeholder="Garantía: 12 meses&#10;Envío: Nacional"></textarea></label>
+        <label>Videos <small>(uno por línea: Título | URL del MP4 o YouTube | URL del póster)</small><textarea name="videos" rows="3" placeholder="Introducción | https://.../video.mp4 | /store/img/products/.../poster.jpg"></textarea></label>
+        <div class="variants-head"><div><h3>Variantes y stock</h3><p class="muted">Cada variante tiene su propio SKU, precio y unidades.</p></div><button class="ghost" id="addVariantBtn" type="button">Añadir variante</button></div>
+        <div id="variantsBody" class="variants-body"></div>
+        <div class="images-block"><h3>Imágenes</h3><p class="muted">Sube hasta 6 imágenes. La primera será la principal.</p><input id="imageInput" type="file" accept="image/jpeg,image/png,image/webp,image/gif" multiple /><div id="imageList" class="image-list"></div></div>
+        <div class="modal-actions"><button class="ghost" data-close="productModal" type="button">Cancelar</button><button class="primary" type="submit">Guardar producto</button></div>
+        <p id="productStatus" class="form-status"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="categoryModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="close-modal" data-close="categoryModal" type="button">×</button>
+      <span class="eyebrow">Estructura</span><h2 id="categoryModalTitle">Nueva categoría</h2>
+      <form id="categoryForm">
+        <input type="hidden" name="id" />
+        <label>Nombre<input name="name" required /></label>
+        <label>Descripción<textarea name="description" rows="3"></textarea></label>
+        <label>Color de acento<input name="accent" placeholder="#d9ff57" /></label>
+        <label><input name="active" type="checkbox" checked /> Activa</label>
+        <div class="modal-actions"><button class="ghost" data-close="categoryModal" type="button">Cancelar</button><button class="primary" type="submit">Guardar categoría</button></div>
+        <p id="categoryStatus" class="form-status"></p>
+      </form>
+    </div>
+  </div>
+
+  <div id="saveToast" class="save-toast"></div>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

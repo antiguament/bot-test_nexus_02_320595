@@ -1,0 +1,87 @@
+{
+  "id": "prd_plan_pro",
+  "sku": "NX-SW-PRO",
+  "slug": "plan-pro",
+  "name": "Plan Pro — Tienda Completa con CMS",
+  "categoryId": "software",
+  "brand": "N1 Nexus",
+  "price": 890000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Hosting Premium, panel CMS, catálogo ilimitado, WhatsApp Business API, carrito y checkout.",
+  "description": "El Plan Pro es nuestro más vendido: un sitio 100% autoadministrable con panel CMS y dashboard para gestionar todo tu contenido y tu catálogo sin límites de productos. Incluye WhatsApp Business API, carrito y checkout, hosting Premium con dominio y 12 meses de soporte directo. Pensado para negocios que venden en serio y necesitan control total de su operación digital.",
+  "highlights": [
+    "Hosting Premium y dominio incluidos",
+    "100% autoadministrable",
+    "Panel CMS + Dashboard",
+    "Catálogo de productos ilimitado",
+    "WhatsApp Business API",
+    "Carrito y checkout",
+    "12 meses de soporte directo"
+  ],
+  "specs": [
+    {
+      "label": "Plan",
+      "value": "Pro (Más vendido)"
+    },
+    {
+      "label": "Tipo de sitio",
+      "value": "Tienda online completa con CMS"
+    },
+    {
+      "label": "Autoadministrable",
+      "value": "Sí, 100%"
+    },
+    {
+      "label": "Panel",
+      "value": "CMS + Dashboard"
+    },
+    {
+      "label": "Catálogo",
+      "value": "Ilimitado"
+    },
+    {
+      "label": "Integraciones",
+      "value": "WhatsApp Business API"
+    },
+    {
+      "label": "Comercio",
+      "value": "Carrito + Checkout"
+    },
+    {
+      "label": "Hosting y dominio",
+      "value": "Hosting Premium + dominio"
+    },
+    {
+      "label": "Soporte",
+      "value": "12 meses de soporte directo"
+    }
+  ],
+  "boxContents": [
+    "Plan Pro activado ×1",
+    "Hosting Premium + dominio",
+    "Configuración de catálogo, carrito y checkout",
+    "Capacitación del panel CMS"
+  ],
+  "warranty": "12 meses de soporte directo",
+  "model": "PRO",
+  "sourceUrl": "",
+  "images": [
+    "/store/img/products/plan-pro/plan-pro-cover.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_plan_pro_base",
+      "name": "Plan único",
+      "sku": "NX-SW-PRO-BASE",
+      "price": 890000,
+      "stock": 99
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-24T05:00:00.000Z",
+  "updatedAt": "2026-11-24T05:00:00.000Z"
+}

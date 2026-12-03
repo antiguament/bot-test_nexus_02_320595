@@ -1,0 +1,108 @@
+{
+  "id": "prd_1hora_gar148",
+  "sku": "NX-EN-GAR148",
+  "slug": "1hora-gar148-10000mah",
+  "name": "1Hora GAR148 10000mAh Power Bank",
+  "categoryId": "energia",
+  "brand": "1HORA",
+  "price": 80000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Batería portátil de 10.000 mAh con 4 cables integrados, pantalla LED, dos linternas y carga segura.",
+  "description": "La 1Hora GAR148 es una batería portátil de 10.000 mAh con cuatro cables integrados: USB-C, USB-AM, Lightning y Micro-USB. Su pantalla LED muestra el nivel de carga en tiempo real y sus dos linternas integradas sirven como apoyo en exteriores o emergencias. Ofrece entrada USB-C de 5 V/2 A, salida USB de 5 V/2.1 A y un chip de protección contra cortocircuitos, sobrecorriente, sobretensión y sobrecalentamiento. Es compatible con teléfonos, tablets y otros dispositivos móviles. Disponible en Negro.",
+  "highlights": [
+    "Capacidad de 10.000 mAh para cargar dispositivos móviles",
+    "Cuatro cables integrados: USB-C, USB-AM, Lightning y Micro-USB",
+    "Pantalla LED para consultar el nivel de batería en tiempo real",
+    "Dos linternas LED integradas para emergencias",
+    "Entrada USB-C de 5 V/2 A",
+    "Salida USB de 5 V/2.1 A",
+    "Protección contra cortocircuitos, sobrecorriente, sobretensión y sobrecalentamiento",
+    "Compatible con teléfonos, tablets y dispositivos móviles de distintas marcas",
+    "No requiere cables adicionales para sus conexiones integradas",
+    "Diseño portátil en color Negro"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "GAR148"
+    },
+    {
+      "label": "Tipo",
+      "value": "Batería portátil con cables integrados"
+    },
+    {
+      "label": "Capacidad",
+      "value": "10.000 mAh"
+    },
+    {
+      "label": "Color",
+      "value": "Negro"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 0,3 kg"
+    },
+    {
+      "label": "Entrada USB-C",
+      "value": "5 V / 2 A"
+    },
+    {
+      "label": "Salida USB",
+      "value": "5 V / 2.1 A"
+    },
+    {
+      "label": "Cables integrados",
+      "value": "USB-C, USB-AM, Lightning y Micro-USB"
+    },
+    {
+      "label": "Pantalla",
+      "value": "LED con nivel de batería"
+    },
+    {
+      "label": "Iluminación",
+      "value": "Dos linternas LED integradas"
+    },
+    {
+      "label": "Protecciones",
+      "value": "Cortocircuito, sobrecorriente, sobretensión y sobrecalentamiento"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "15 × 10 × 3 cm"
+    },
+    {
+      "label": "Compatibilidad",
+      "value": "Teléfonos, tablets y dispositivos móviles compatibles"
+    }
+  ],
+  "boxContents": [
+    "Power bank 1Hora GAR148 ×1",
+    "Cables integrados USB-C, USB-AM, Lightning y Micro-USB ×4"
+  ],
+  "warranty": "12 meses",
+  "model": "GAR148",
+  "sourceUrl": "https://tienda1hora.com/product/bateria-portatil-10000mah-1hora-gar148-carga-rapida-color-negro/",
+  "images": [
+    "/store/img/products/1hora-gar148-10000mah/1hora-gar148-main.png",
+    "/store/img/products/1hora-gar148-10000mah/1hora-gar148-cables.webp",
+    "/store/img/products/1hora-gar148-10000mah/1hora-gar148-capacity.webp",
+    "/store/img/products/1hora-gar148-10000mah/1hora-gar148-ports.webp",
+    "/store/img/products/1hora-gar148-10000mah/1hora-gar148-display.webp"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_1hora_gar148_black",
+      "name": "Negro",
+      "sku": "NX-EN-GAR148-BK",
+      "price": 80000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T18:50:18.000Z",
+  "updatedAt": "2026-11-24T17:13:26.682Z"
+}

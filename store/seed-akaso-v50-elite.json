@@ -1,0 +1,147 @@
+{
+  "id": "prd_akaso_v50_elite",
+  "sku": "NX-CA-V50ELT",
+  "slug": "akaso-v50-elite",
+  "name": "AKASO V50 Elite",
+  "categoryId": "camaras",
+  "brand": "AKASO",
+  "price": 600000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Cámara de acción 4K/60FPS con estabilización EIS 2.0, lente de 170° y estuche impermeable hasta 40 m.",
+  "description": "La AKASO V50 Elite graba video en 4K a 60 fps y fotos de 20 MP para capturar cada detalle de tus aventuras. Su estabilización electrónica EIS 2.0 de seis ejes reduce el movimiento, mientras el lente de 170° y el estuche impermeable hasta 40 metros la preparan para ciclismo, buceo, viajes y creación de contenido.",
+  "highlights": [
+    "Video 4K a 60 fps y fotos de 20 MP",
+    "Estabilización electrónica EIS 2.0 de seis ejes",
+    "Lente gran angular ajustable de 170°",
+    "Impermeable hasta 40 m con el estuche incluido",
+    "Control por voz y control remoto inalámbrico",
+    "Pantalla táctil de 2 pulgadas",
+    "Wi-Fi 2.4 GHz y app AKASO GO",
+    "Dos baterías de 1050 mAh y cargador dual"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "V50 Elite"
+    },
+    {
+      "label": "Tipo",
+      "value": "Cámara de acción"
+    },
+    {
+      "label": "Video",
+      "value": "4K 60/30 fps, 2.7K 60/30 fps, 1080p 120/60/30 fps, 720p 240/120/60 fps"
+    },
+    {
+      "label": "Fotos",
+      "value": "20 MP"
+    },
+    {
+      "label": "Sensor",
+      "value": "CMOS de 20 MP"
+    },
+    {
+      "label": "Estabilización",
+      "value": "EIS 2.0 de seis ejes"
+    },
+    {
+      "label": "Lente",
+      "value": "Gran angular ajustable de 170°"
+    },
+    {
+      "label": "Zoom",
+      "value": "8x"
+    },
+    {
+      "label": "Pantalla",
+      "value": "Táctil de 2 pulgadas"
+    },
+    {
+      "label": "Impermeabilidad",
+      "value": "Hasta 40 m con estuche"
+    },
+    {
+      "label": "Control por voz",
+      "value": "Sí"
+    },
+    {
+      "label": "Control remoto",
+      "value": "Inalámbrico incluido"
+    },
+    {
+      "label": "Wi-Fi",
+      "value": "2.4 GHz"
+    },
+    {
+      "label": "Aplicación",
+      "value": "AKASO GO"
+    },
+    {
+      "label": "Batería",
+      "value": "1050 mAh extraíble"
+    },
+    {
+      "label": "Autonomía",
+      "value": "Hasta 90 minutos en 1080p"
+    },
+    {
+      "label": "Almacenamiento",
+      "value": "microSD hasta 64 GB U3 (no incluida)"
+    },
+    {
+      "label": "Puertos",
+      "value": "Micro USB y micro HDMI"
+    },
+    {
+      "label": "Formatos",
+      "value": "Video MOV / foto JPG"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "61 × 42 × 33 mm"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "Cámara AKASO V50 Elite ×1",
+    "Estuche impermeable ×1",
+    "Control remoto ×1",
+    "Correa para control remoto ×1",
+    "Baterías de 1050 mAh ×2",
+    "Cargador dual ×1",
+    "Cable USB ×1",
+    "Soporte para manubrio ×1",
+    "Soportes de dos puntas ×7",
+    "Soportes para casco ×2",
+    "Bandas ×4",
+    "Correas de seguridad ×5"
+  ],
+  "warranty": "12 meses",
+  "model": "V50 Elite",
+  "sourceUrl": "https://www.akasotech.com/v50-elite",
+  "images": [
+    "/store/img/products/akaso-v50-elite/akaso-v50-elite-hero.jpg",
+    "/store/img/products/akaso-v50-elite/akaso-v50-elite-hand.jpg",
+    "/store/img/products/akaso-v50-elite/akaso-v50-elite-sd.jpg",
+    "/store/img/products/akaso-v50-elite/akaso-v50-elite-vlog.jpg",
+    "/store/img/products/akaso-v50-elite/akaso-v50-elite-diving.jpg"
+  ],
+  "variants": [
+    {
+      "id": "prd_akaso_v50_elite_standard",
+      "name": "Estándar",
+      "sku": "NX-CA-V50ELT-ST",
+      "price": 600000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-19T20:00:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.690Z"
+}

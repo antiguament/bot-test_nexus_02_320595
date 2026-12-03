@@ -1,0 +1,189 @@
+{
+  "id": "prd_redmi_buds_6_play",
+  "sku": "NX-AU-RB6P",
+  "slug": "redmi-buds-6-play",
+  "name": "Redmi Buds 6 Play",
+  "categoryId": "audio",
+  "brand": "Xiaomi / Redmi",
+  "price": 60000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Audífonos inalámbricos con hasta 36 horas de batería, Bluetooth 5.4 y cancelación de ruido con IA para llamadas.",
+  "description": "Redmi Buds 6 Play combina un diseño ligero de tipo poroto con sonido potente y práctico para el día a día. Sus audífonos pesan solo 3.6 g, cuentan con un driver dinámico de 10 mm y cinco modos de ecualización para adaptar el sonido a música, llamadas, series o ejercicio. La cancelación de ruido con IA ayuda a mantener las llamadas claras incluso en ambientes ruidosos, mientras que el estuche de carga extiende la autonomía hasta 36 horas.",
+  "highlights": [
+    "Hasta 36 horas de reproducción con el estuche de carga",
+    "Driver dinámico de 10 mm para sonido potente",
+    "Cancelación de ruido con IA para llamadas claras",
+    "Carga rápida: 10 minutos para 3 horas de música",
+    "Bluetooth 5.4 con modo de baja latencia",
+    "Cinco modos de ecualización desde Xiaomi Earbuds",
+    "Resistencia al agua IPX4",
+    "Google Fast Pair y controles táctiles"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "M2420E1"
+    },
+    {
+      "label": "Forma",
+      "value": "Tipo poroto"
+    },
+    {
+      "label": "Colores",
+      "value": "Negro, Blanco, Azul y Rosa"
+    },
+    {
+      "label": "Respuesta de frecuencia",
+      "value": "20 Hz – 20 kHz"
+    },
+    {
+      "label": "Peso por audífono",
+      "value": "3.6 g"
+    },
+    {
+      "label": "Dimensiones por audífono",
+      "value": "20.6 × 14.5 × 22 mm"
+    },
+    {
+      "label": "Peso del estuche",
+      "value": "32.8 g"
+    },
+    {
+      "label": "Dimensiones del estuche",
+      "value": "53.9 × 53.9 × 27.4 mm"
+    },
+    {
+      "label": "Peso total",
+      "value": "40 g"
+    },
+    {
+      "label": "Batería de los audífonos",
+      "value": "57 mAh"
+    },
+    {
+      "label": "Batería del estuche",
+      "value": "600 mAh"
+    },
+    {
+      "label": "Puerto de carga",
+      "value": "USB-C"
+    },
+    {
+      "label": "Entrada de los audífonos",
+      "value": "5 V / 170 mA"
+    },
+    {
+      "label": "Entrada del estuche",
+      "value": "5 V / 800 mA"
+    },
+    {
+      "label": "Salida del estuche",
+      "value": "5 V / 340 mA"
+    },
+    {
+      "label": "Autonomía por carga",
+      "value": "7.5 horas"
+    },
+    {
+      "label": "Autonomía con estuche",
+      "value": "Hasta 36 horas"
+    },
+    {
+      "label": "Carga rápida",
+      "value": "10 minutos para 3 horas de música"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "5.4"
+    },
+    {
+      "label": "Protocolos",
+      "value": "BLE, HFP, A2DP y AVRCP"
+    },
+    {
+      "label": "Alcance",
+      "value": "10 m en espacio abierto"
+    },
+    {
+      "label": "Impedancia",
+      "value": "16 Ω"
+    },
+    {
+      "label": "Potencia nominal",
+      "value": "5 mW"
+    },
+    {
+      "label": "Potencia máxima",
+      "value": "10 mW"
+    },
+    {
+      "label": "Driver",
+      "value": "Dinámico de 10 mm"
+    },
+    {
+      "label": "Resistencia al agua",
+      "value": "IPX4 en los audífonos"
+    },
+    {
+      "label": "App",
+      "value": "Xiaomi Earbuds"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "Redmi Buds 6 Play ×1",
+    "Estuche de carga ×1",
+    "Manual de usuario ×1",
+    "Almohadillas talla S ×1",
+    "Almohadillas talla L ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "M2420E1",
+  "sourceUrl": "https://www.mi.com/global/product/redmi-buds-6-play/",
+  "images": [
+    "/store/img/products/redmi-buds-6-play/redmi-buds-6-play-hero.jpg",
+    "/store/img/products/redmi-buds-6-play/redmi-buds-6-play-01.png",
+    "/store/img/products/redmi-buds-6-play/redmi-buds-6-play-02.png",
+    "/store/img/products/redmi-buds-6-play/redmi-buds-6-play-03.png",
+    "/store/img/products/redmi-buds-6-play/redmi-buds-6-play-04.png"
+  ],
+  "variants": [
+    {
+      "id": "prd_redmi_buds_6_play_black",
+      "name": "Negro",
+      "sku": "NX-AU-RB6P-BK",
+      "price": 60000,
+      "stock": 10
+    },
+    {
+      "id": "prd_redmi_buds_6_play_white",
+      "name": "Blanco",
+      "sku": "NX-AU-RB6P-WH",
+      "price": 60000,
+      "stock": 10
+    },
+    {
+      "id": "prd_redmi_buds_6_play_blue",
+      "name": "Azul",
+      "sku": "NX-AU-RB6P-BL",
+      "price": 60000,
+      "stock": 10
+    },
+    {
+      "id": "prd_redmi_buds_6_play_pink",
+      "name": "Rosa",
+      "sku": "NX-AU-RB6P-PK",
+      "price": 60000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-19T17:08:05.145Z",
+  "updatedAt": "2026-11-24T17:13:26.730Z"
+}

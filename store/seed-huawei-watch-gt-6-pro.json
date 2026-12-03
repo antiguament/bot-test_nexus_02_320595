@@ -1,0 +1,147 @@
+{
+  "id": "prd_huawei_watch_gt_6_pro",
+  "sku": "NX-WE-GT6P",
+  "slug": "huawei-watch-gt-6-pro",
+  "name": "Huawei Watch GT 6 Pro",
+  "categoryId": "wearables",
+  "brand": "HUAWEI",
+  "price": 1200000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Smartwatch de titanio y zafiro con pantalla AMOLED de 1,47\", hasta 21 días de batería, GPS de doble banda, ECG y más de 100 modos deportivos.",
+  "description": "El Huawei Watch GT 6 Pro combina una caja de aleación de titanio de grado aeroespacial y cristal de zafiro con una pantalla AMOLED de 1,47 pulgadas y hasta 3.000 nits. Ofrece hasta 21 días de batería en uso ligero, posicionamiento GNSS de doble banda, potenciómetro y cadencia de muñeca para ciclismo, análisis de ECG, seguimiento avanzado del sueño, estrés, oxígeno y bienestar emocional. Incluye más de 100 modos deportivos, mapas de golf, carrera por senderos, esquí, buceo en apnea hasta 40 m y resistencia al agua 5ATM e IP69. Compatible con Android 9.0 o superior e iOS 13.0 o superior.",
+  "highlights": [
+    "Pantalla AMOLED de 1,47\" con 466 × 466 px y hasta 3.000 nits",
+    "Cristal de zafiro y caja de aleación de titanio de grado aeroespacial",
+    "Hasta 21 días de batería en uso ligero y 12 días en uso típico",
+    "GNSS de doble banda L1 + L5 con tecnología HUAWEI Sunflower",
+    "Potenciómetro y cadencia virtual de muñeca para ciclismo",
+    "Análisis de ECG, arritmias y onda de pulso",
+    "HUAWEI TruSense: sueño, estrés, SpO2, VFC y bienestar emocional",
+    "Resistencia 5ATM, IP69 y buceo en apnea hasta 40 m",
+    "Más de 100 modos deportivos, golf, trail running y esquí",
+    "Llamadas Bluetooth, NFC, captura remota y carga inalámbrica"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "HUAWEI WATCH GT 6 Pro"
+    },
+    {
+      "label": "Tipo",
+      "value": "Smartwatch"
+    },
+    {
+      "label": "Pantalla",
+      "value": "AMOLED de 1,47\", 466 × 466 px, 317 PPI, hasta 3.000 nits"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "45,6 × 45,6 × 11,25 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 54,7 g, sin correa"
+    },
+    {
+      "label": "Caja",
+      "value": "Aleación de titanio de grado aeroespacial"
+    },
+    {
+      "label": "Cristal",
+      "value": "Zafiro artificial"
+    },
+    {
+      "label": "Correa",
+      "value": "Caucho negro, tejido compuesto café o titanio; 140-210 mm"
+    },
+    {
+      "label": "Colores",
+      "value": "Negro, Café y Titanio"
+    },
+    {
+      "label": "Batería",
+      "value": "Hasta 21 días en uso ligero, 12 días típicos, 7 días con AOD y 40 horas en deporte al aire libre"
+    },
+    {
+      "label": "Carga",
+      "value": "Inalámbrica, 5-10 V CC / 2 A máx."
+    },
+    {
+      "label": "Sensores",
+      "value": "Acelerómetro, giroscopio, magnetómetro, frecuencia cardiaca óptica, barómetro, temperatura, luz ambiental, ECG y profundidad"
+    },
+    {
+      "label": "Posicionamiento",
+      "value": "Doble banda: L1 GPS + GLONASS + GALILEO + BDS + QZSS; L5 GPS + GALILEO + BDS + QZSS"
+    },
+    {
+      "label": "Conectividad",
+      "value": "Bluetooth 6.0 BR + BLE, 2,4 GHz, NFC, altavoz y micrófono"
+    },
+    {
+      "label": "Resistencia al agua",
+      "value": "5ATM, IP69 e inmersión hasta 40 m"
+    },
+    {
+      "label": "Deportes",
+      "value": "Más de 100 modos, ciclismo, golf, trail running, esquí, buceo en apnea y modo silla de ruedas"
+    },
+    {
+      "label": "Salud",
+      "value": "ECG, arritmias, SpO2, sueño, estrés, VFC y bienestar emocional"
+    },
+    {
+      "label": "Compatibilidad",
+      "value": "Android 9.0 o superior; iOS 13.0 o superior"
+    },
+    {
+      "label": "Temperatura de uso",
+      "value": "De -20 °C a 45 °C"
+    }
+  ],
+  "boxContents": [
+    "HUAWEI WATCH GT 6 Pro ×1",
+    "Base de carga inalámbrica con cable ×1",
+    "Guía de inicio rápido, seguridad y tarjeta de garantía ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "WATCH GT 6 Pro",
+  "sourceUrl": "https://consumer.huawei.com/co/wearables/watch-gt6-pro/",
+  "images": [
+    "/store/img/products/huawei-watch-gt-6-pro/huawei-watch-gt-6-pro-black.png",
+    "/store/img/products/huawei-watch-gt-6-pro/huawei-watch-gt-6-pro-brown.png",
+    "/store/img/products/huawei-watch-gt-6-pro/huawei-watch-gt-6-pro-titanium.png",
+    "/store/img/products/huawei-watch-gt-6-pro/huawei-watch-gt-6-pro-straps.png",
+    "/store/img/products/huawei-watch-gt-6-pro/huawei-watch-gt-6-pro-cycling.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_huawei_watch_gt_6_pro_black",
+      "name": "Negro",
+      "sku": "NX-WE-GT6P-BK",
+      "price": 1200000,
+      "stock": 10
+    },
+    {
+      "id": "prd_huawei_watch_gt_6_pro_brown",
+      "name": "Café",
+      "sku": "NX-WE-GT6P-BR",
+      "price": 1200000,
+      "stock": 10
+    },
+    {
+      "id": "prd_huawei_watch_gt_6_pro_titanium",
+      "name": "Titanio",
+      "sku": "NX-WE-GT6P-TI",
+      "price": 1200000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-20T16:40:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.701Z"
+}

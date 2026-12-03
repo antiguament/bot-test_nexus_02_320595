@@ -1,0 +1,151 @@
+{
+  "id": "prd_soundcore_q20i",
+  "sku": "NX-AU-Q20I",
+  "slug": "soundcore-q20i",
+  "name": "soundcore Q20i",
+  "categoryId": "audio",
+  "brand": "soundcore",
+  "price": 180000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Audífonos over-ear con cancelación activa de ruido híbrida, drivers de 40 mm, hasta 60 horas de batería, Bluetooth 5.0, conexión multipunto, app soundcore y entrada AUX.",
+  "description": "Los soundcore Q20i son audífonos over-ear con cancelación activa de ruido híbrida: dos micrófonos internos y dos externos detectan el ruido ambiental y lo reducen hasta en un 90 %. Sus drivers dinámicos de 40 mm con tecnología BassUp entregan graves potentes, y el modo Hi-Res se disfruta mediante el cable AUX de 3,5 mm. Ofrecen hasta 60 horas de reproducción con ANC desactivado y 40 horas con ANC activado; una carga rápida de 5 minutos aporta 4 horas adicionales. Se conectan a dos dispositivos al mismo tiempo, incluyen los modos ANC, Normal y Transparencia, y se personalizan desde la app soundcore con 22 ecualizaciones, ecualizador manual y ruido blanco. Disponibles en Negro, Azul, Blanco y Rosa.",
+  "highlights": [
+    "Cancelación activa de ruido híbrida con 2 micrófonos internos y 2 externos",
+    "Reducción de ruido de hasta 90 % en sonidos de baja frecuencia",
+    "Drivers dinámicos de 40 mm con tecnología BassUp",
+    "Hi-Res Audio mediante cable AUX de 3,5 mm",
+    "Hasta 60 horas sin ANC y 40 horas con ANC activado",
+    "Carga rápida: 5 minutos para 4 horas adicionales",
+    "Bluetooth 5.0 con conexión multipunto para dos dispositivos",
+    "Modos ANC, Normal y Transparencia",
+    "App soundcore con 22 ecualizaciones, EQ manual y ruido blanco",
+    "Incluye cable USB-C y cable AUX de 3,5 mm"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "A3004G11"
+    },
+    {
+      "label": "Tipo",
+      "value": "Audífonos over-ear inalámbricos"
+    },
+    {
+      "label": "Colores",
+      "value": "Negro, Azul, Blanco y Rosa"
+    },
+    {
+      "label": "Driver",
+      "value": "40 mm"
+    },
+    {
+      "label": "Respuesta de frecuencia",
+      "value": "20 Hz a 20 kHz; hasta 40 kHz en Hi-Res por AUX"
+    },
+    {
+      "label": "Impedancia",
+      "value": "16 ohmios"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 245 g"
+    },
+    {
+      "label": "Cancelación de ruido",
+      "value": "ANC híbrido con 2 micrófonos internos y 2 externos; hasta 90 %"
+    },
+    {
+      "label": "Modos",
+      "value": "ANC, Normal y Transparencia"
+    },
+    {
+      "label": "Batería",
+      "value": "800 mAh; hasta 60 h sin ANC y 40 h con ANC"
+    },
+    {
+      "label": "Carga",
+      "value": "USB-C, aproximadamente 2 h; 5 min para 4 h adicionales"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "5.0"
+    },
+    {
+      "label": "Alcance",
+      "value": "Hasta 15 m"
+    },
+    {
+      "label": "Conexión múltiple",
+      "value": "Sí, dos dispositivos simultáneos"
+    },
+    {
+      "label": "Micrófono",
+      "value": "Un micrófono integrado para llamadas"
+    },
+    {
+      "label": "Audio con cable",
+      "value": "AUX de 3,5 mm; la ANC se desactiva en modo cable"
+    },
+    {
+      "label": "Aplicación",
+      "value": "soundcore con 22 ecualizaciones, EQ manual, modos de sonido y ruido blanco"
+    },
+    {
+      "label": "Certificación",
+      "value": "Hi-Res Audio por cable y TCO Certified"
+    }
+  ],
+  "boxContents": [
+    "Audífonos soundcore Q20i ×1",
+    "Cable USB-C ×1",
+    "Cable AUX de 3,5 mm ×1",
+    "Guía rápida ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "A3004G11",
+  "sourceUrl": "https://www.soundcore.com/es/products/q20i-a3004g11?variant=46356503134435",
+  "images": [
+    "/store/img/products/soundcore-q20i/soundcore-q20i-city.jpg",
+    "/store/img/products/soundcore-q20i/soundcore-q20i-airplane.jpg",
+    "/store/img/products/soundcore-q20i/soundcore-q20i-white-airplane.jpg",
+    "/store/img/products/soundcore-q20i/soundcore-q20i-battery.jpg",
+    "/store/img/products/soundcore-q20i/soundcore-q20i-driver.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_soundcore_q20i_black",
+      "name": "Negro",
+      "sku": "NX-AU-Q20I-BK",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_soundcore_q20i_blue",
+      "name": "Azul",
+      "sku": "NX-AU-Q20I-BL",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_soundcore_q20i_white",
+      "name": "Blanco",
+      "sku": "NX-AU-Q20I-WH",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_soundcore_q20i_pink",
+      "name": "Rosa",
+      "sku": "NX-AU-Q20I-PK",
+      "price": 180000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T16:05:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.737Z"
+}

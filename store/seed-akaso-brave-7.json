@@ -1,0 +1,150 @@
+{
+  "id": "prd_akaso_brave_7",
+  "sku": "NX-CA-BRV7",
+  "slug": "akaso-brave-7",
+  "name": "AKASO Brave 7",
+  "categoryId": "camaras",
+  "brand": "AKASO",
+  "price": 750000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Cámara de acción 4K30FPS con doble pantalla, EIS 2.0, resistencia IPX8 hasta 10 m y fotos de 20 MP.",
+  "description": "La AKASO Brave 7 graba video en 4K a 30 fps y fotos de 20 MP con un diseño de doble pantalla para alternar entre vista frontal y selfie. Su estabilización EIS 2.0 reduce el movimiento, mientras la resistencia IPX8 hasta 10 metros y funciones como Hindsight, cámara lenta 8x y tomas verticales la preparan para cada aventura.",
+  "highlights": [
+    "Video 4K a 30 fps y fotos de 20 MP",
+    "Doble pantalla a color para vista frontal y selfie",
+    "Estabilización electrónica EIS 2.0",
+    "Resistencia al agua IPX8 hasta 10 m",
+    "Cámara lenta de hasta 8x y Hindsight de 15 segundos",
+    "Tomas verticales instantáneas y fotos rápidas",
+    "Control por voz, control remoto y app AKASO GO",
+    "Compatible con micrófono externo y batería de 1350 mAh"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "Brave 7"
+    },
+    {
+      "label": "Tipo",
+      "value": "Cámara de acción"
+    },
+    {
+      "label": "Video",
+      "value": "4K 30 fps, 2.7K 30 fps, 1080p 120/60/30 fps, 720p 240/120 fps"
+    },
+    {
+      "label": "Fotos",
+      "value": "20 MP / 16 MP / 12 MP / 10 MP / 8 MP"
+    },
+    {
+      "label": "Estabilización",
+      "value": "EIS 2.0"
+    },
+    {
+      "label": "Pantallas",
+      "value": "Doble pantalla a color"
+    },
+    {
+      "label": "Resistencia al agua",
+      "value": "IPX8 hasta 10 m"
+    },
+    {
+      "label": "Cámara lenta",
+      "value": "Hasta 8x"
+    },
+    {
+      "label": "Hindsight",
+      "value": "Captura hasta 15 segundos antes"
+    },
+    {
+      "label": "Tomas verticales",
+      "value": "Sí"
+    },
+    {
+      "label": "Ángulo de visión",
+      "value": "Gran angular ajustable"
+    },
+    {
+      "label": "Reducción de ruido de viento",
+      "value": "Sí"
+    },
+    {
+      "label": "Micrófono externo",
+      "value": "Compatible"
+    },
+    {
+      "label": "Control por voz",
+      "value": "Sí"
+    },
+    {
+      "label": "Control remoto",
+      "value": "Inalámbrico incluido"
+    },
+    {
+      "label": "Aplicación",
+      "value": "AKASO GO"
+    },
+    {
+      "label": "Batería",
+      "value": "1350 mAh extraíble"
+    },
+    {
+      "label": "Autonomía",
+      "value": "Hasta 140 minutos en 1080p"
+    },
+    {
+      "label": "Almacenamiento",
+      "value": "microSD (no incluida)"
+    },
+    {
+      "label": "Formatos",
+      "value": "Video MP4 / foto JPG + RAW"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "Cámara AKASO Brave 7 ×1",
+    "Marco para cámara ×1",
+    "Control remoto ×1",
+    "Cargador de batería ×1",
+    "Baterías de 1350 mAh ×2",
+    "Soportes ×7",
+    "Soportes para casco ×2",
+    "Paño para lente ×1",
+    "Soporte para manubrio ×1",
+    "Bandas ×4",
+    "Correas de seguridad ×5",
+    "Cable USB ×1",
+    "Cinta adhesiva doble faz ×2",
+    "Llave ×1",
+    "Guía rápida ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "Brave 7",
+  "sourceUrl": "https://www.akasotech.com/brave-7",
+  "images": [
+    "/store/img/products/akaso-brave-7/akaso-brave-7-product.jpg",
+    "/store/img/products/akaso-brave-7/akaso-brave-7-hero.jpg",
+    "/store/img/products/akaso-brave-7/akaso-brave-7-dive.jpg",
+    "/store/img/products/akaso-brave-7/akaso-brave-7-vertical.jpg",
+    "/store/img/products/akaso-brave-7/akaso-brave-7-fishing.jpg"
+  ],
+  "variants": [
+    {
+      "id": "prd_akaso_brave_7_standard",
+      "name": "Estándar",
+      "sku": "NX-CA-BRV7-ST",
+      "price": 750000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-20T02:00:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.688Z"
+}

@@ -1,0 +1,135 @@
+{
+  "id": "prd_redmi_watch_6",
+  "sku": "NX-WE-RW6",
+  "slug": "redmi-watch-6",
+  "name": "Redmi Watch 6",
+  "categoryId": "wearables",
+  "brand": "REDMI",
+  "price": 180000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Smartwatch con pantalla AMOLED de 2,07\", cuerpo de aluminio de 9,9 mm, hasta 24 días de batería, GNSS y más de 150 modos deportivos.",
+  "description": "El Redmi Watch 6 combina una pantalla AMOLED de 2,07 pulgadas y 60 Hz con un cuerpo de aluminio de 9,9 mm y hasta 24 días de batería. Ofrece más de 150 modos deportivos, posicionamiento GNSS de doble antena L1, seguimiento de frecuencia cardíaca, oxígeno en sangre, sueño y estrés, resistencia al agua 5ATM, Bluetooth 5.4, llamadas y funciones de Xiaomi HyperOS.",
+  "highlights": [
+    "Pantalla AMOLED de 2,07\" con 60 Hz y hasta 2000 nits",
+    "Cuerpo de aleación de aluminio de 9,9 mm y 31 g",
+    "Hasta 24 días de batería en uso ligero",
+    "GNSS de doble antena L1 y cinco sistemas",
+    "Más de 150 modos deportivos",
+    "Frecuencia cardíaca, oxígeno en sangre, sueño y estrés",
+    "Resistencia al agua 5ATM para natación",
+    "Bluetooth 5.4, llamadas y altavoz integrado",
+    "Corona giratoria y botón de acceso rápido",
+    "Xiaomi HyperOS, control de cámara y hogar inteligente"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "Redmi Watch 6"
+    },
+    {
+      "label": "Tipo",
+      "value": "Smartwatch"
+    },
+    {
+      "label": "Pantalla",
+      "value": "AMOLED de 2,07\", 432 × 514 px, 324 PPI, 60 Hz, hasta 2000 nits"
+    },
+    {
+      "label": "Cuerpo",
+      "value": "Aleación de aluminio, 46,45 × 40,03 × 9,94 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "31 g aproximadamente, sin correa"
+    },
+    {
+      "label": "Correa",
+      "value": "TPU de 135 a 205 mm, liberación rápida"
+    },
+    {
+      "label": "Colores",
+      "value": "Negro obsidiana, Gris plata y Azul glaciar"
+    },
+    {
+      "label": "Batería",
+      "value": "550 mAh; hasta 24 días en uso ligero, 12 días normal y 7 días intenso"
+    },
+    {
+      "label": "Sensores",
+      "value": "Frecuencia cardíaca y oxígeno en sangre, acelerómetro, giroscopio, luz ambiental y brújula"
+    },
+    {
+      "label": "Posicionamiento",
+      "value": "GNSS de doble antena L1: GPS, Galileo, GLONASS, BeiDou y QZSS"
+    },
+    {
+      "label": "Conectividad",
+      "value": "Bluetooth 5.4"
+    },
+    {
+      "label": "Resistencia al agua",
+      "value": "5ATM (50 m)"
+    },
+    {
+      "label": "Audio",
+      "value": "Altavoz, 1 micrófono y llamadas por Bluetooth"
+    },
+    {
+      "label": "Almacenamiento",
+      "value": "512 MB"
+    },
+    {
+      "label": "Compatibilidad",
+      "value": "Android 8.0 o superior; iOS 14.0 o superior"
+    },
+    {
+      "label": "Deportes",
+      "value": "Más de 150 modos, con seguimiento de frecuencia cardíaca en natación"
+    }
+  ],
+  "boxContents": [
+    "Redmi Watch 6 ×1",
+    "Cable de carga magnético ×1",
+    "Manual de usuario y aviso de garantía ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "Redmi Watch 6",
+  "sourceUrl": "https://www.mi.com/global/product/redmi-watch-6/",
+  "images": [
+    "/store/img/products/redmi-watch-6/redmi-watch-6-display.jpg",
+    "/store/img/products/redmi-watch-6/redmi-watch-6-colors.jpg",
+    "/store/img/products/redmi-watch-6/redmi-watch-6-faces.jpg",
+    "/store/img/products/redmi-watch-6/redmi-watch-6-lifestyle.jpg",
+    "/store/img/products/redmi-watch-6/redmi-watch-6-water.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_redmi_watch_6_obsidian",
+      "name": "Negro obsidiana",
+      "sku": "NX-WE-RW6-BK",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_redmi_watch_6_silver",
+      "name": "Gris plata",
+      "sku": "NX-WE-RW6-GY",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_redmi_watch_6_glacier",
+      "name": "Azul glaciar",
+      "sku": "NX-WE-RW6-BL",
+      "price": 180000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-20T13:21:34.386Z",
+  "updatedAt": "2026-11-24T17:13:26.729Z"
+}

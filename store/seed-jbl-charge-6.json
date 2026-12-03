@@ -1,0 +1,175 @@
+{
+  "id": "prd_jbl_charge_6",
+  "sku": "NX-AU-JBLC6",
+  "slug": "jbl-charge-6",
+  "name": "JBL Charge 6",
+  "categoryId": "audio",
+  "brand": "JBL",
+  "price": 580000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Parlante Bluetooth portátil de 45W RMS con banco de energía integrado, AI Sound Boost, IP68 y hasta 28 horas de reproducción.",
+  "description": "El JBL Charge 6 es la nueva generación del parlante portátil más icónico de JBL, ahora con sonido Pro y AI Sound Boost, una tecnología que analiza la música en tiempo real para ofrecer el máximo rendimiento acústico con menos distorsión. Su woofer de 53 × 93 mm y su tweeter de 20 mm entregan graves contundentes y agudos nítidos a cualquier volumen. Ofrece hasta 24 horas de reproducción y 4 horas adicionales con Playtime Boost, además de carga rápida: 10 minutos conectado al cargador dan hasta 150 minutos de música. Su banco de energía integrado permite cargar el celular mientras suena la música. Es resistente al polvo, al agua y a las caídas con certificación IP68, incluye una correa de asa extraíble y se conecta por Bluetooth 5.4 con Auracast para enlazar varios parlantes, audio sin pérdidas por USB-C y controles personalizables desde la app JBL Portable.",
+  "highlights": [
+    "Sonido Pro de JBL con AI Sound Boost y menos distorsión",
+    "Woofer de 53 × 93 mm y tweeter de 20 mm con 30 W + 15 W RMS",
+    "Hasta 24 horas de reproducción + 4 horas con Playtime Boost",
+    "Carga rápida: 10 minutos para hasta 150 minutos de música",
+    "Banco de energía integrado para cargar tu celular",
+    "Resistente al agua, al polvo y a las caídas con certificación IP68",
+    "Correa de asa extraíble incluida",
+    "Auracast para conectar varios parlantes JBL",
+    "Audio sin pérdidas por USB-C y app JBL Portable"
+  ],
+  "specs": [
+    {
+      "label": "Transductores",
+      "value": "Woofer 53 × 93 mm y tweeter 20 mm"
+    },
+    {
+      "label": "Potencia de salida",
+      "value": "30 W RMS (woofer) + 15 W RMS (tweeter)"
+    },
+    {
+      "label": "Respuesta de frecuencia",
+      "value": "56 Hz – 20 kHz (-6 dB)"
+    },
+    {
+      "label": "Relación señal/ruido",
+      "value": "> 80 dB"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "5.4; perfiles A2DP 1.4 y AVRCP 1.6"
+    },
+    {
+      "label": "Modulación Bluetooth",
+      "value": "GFSK, π/4 DQPSK, 8DPSK"
+    },
+    {
+      "label": "Frecuencia del transmisor",
+      "value": "2400 MHz – 2483,5 MHz"
+    },
+    {
+      "label": "Potencia del transmisor",
+      "value": "< 15 dBm (EIRP)"
+    },
+    {
+      "label": "Batería",
+      "value": "Polímero de litio 34 Wh (7,2 V / 4722 mAh)"
+    },
+    {
+      "label": "Entrada de energía",
+      "value": "5 – 20 V (5 V, 9 V, 12 V, 15 V, 20 V); 3 A máx."
+    },
+    {
+      "label": "Tiempo de carga",
+      "value": "3 horas"
+    },
+    {
+      "label": "Carga rápida",
+      "value": "10 minutos para hasta 150 minutos de reproducción"
+    },
+    {
+      "label": "Autonomía",
+      "value": "Hasta 24 horas + 4 horas con Playtime Boost"
+    },
+    {
+      "label": "Resistencia",
+      "value": "IP68 (polvo y agua) y resistente a caídas de 1 m"
+    },
+    {
+      "label": "Puertos",
+      "value": "USB-C de entrada y salida (banco de energía); cable no incluido"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "229 × 99 × 94 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "990 g"
+    },
+    {
+      "label": "Temperatura máxima de operación",
+      "value": "45 °C"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "Parlante JBL Charge 6 ×1",
+    "Correa de asa ×1",
+    "Guía de inicio rápido ×1",
+    "Tarjeta de garantía y ficha de seguridad ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "JBLCHARGE6",
+  "sourceUrl": "https://www.jbl.com.co/CHARGE-6.html",
+  "images": [
+    "/store/img/products/jbl-charge-6/jbl-charge-6-main.png",
+    "/store/img/products/jbl-charge-6/jbl-charge-6-front.png",
+    "/store/img/products/jbl-charge-6/jbl-charge-6-three-quarter.png",
+    "/store/img/products/jbl-charge-6/jbl-charge-6-back.png",
+    "/store/img/products/jbl-charge-6/jbl-charge-6-lifestyle.png"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_jbl_charge_6_black",
+      "name": "Negro",
+      "sku": "NX-AU-JBLC6-BK",
+      "price": 580000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_charge_6_blue",
+      "name": "Azul",
+      "sku": "NX-AU-JBLC6-BL",
+      "price": 580000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_charge_6_red",
+      "name": "Rojo",
+      "sku": "NX-AU-JBLC6-RD",
+      "price": 580000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_charge_6_pink",
+      "name": "Rosa",
+      "sku": "NX-AU-JBLC6-PK",
+      "price": 580000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_charge_6_turquoise",
+      "name": "Turquesa",
+      "sku": "NX-AU-JBLC6-TQ",
+      "price": 580000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_charge_6_purple",
+      "name": "Morado",
+      "sku": "NX-AU-JBLC6-PR",
+      "price": 580000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_charge_6_squad",
+      "name": "Squad",
+      "sku": "NX-AU-JBLC6-SQ",
+      "price": 580000,
+      "stock": 10
+    }
+  ],
+  "featured": false,
+  "active": true,
+  "createdAt": "2026-11-24T06:55:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.707Z"
+}

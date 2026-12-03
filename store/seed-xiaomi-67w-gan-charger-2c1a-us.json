@@ -1,0 +1,114 @@
+{
+  "id": "prd_xiaomi_67w_gan_charger_2c1a_us",
+  "sku": "NX-EN-XM67W",
+  "slug": "xiaomi-67w-gan-charger-2c1a-us",
+  "name": "Xiaomi 67W GaN Charger (2C1A) US",
+  "categoryId": "energia",
+  "brand": "Xiaomi",
+  "price": 100000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Cargador GaN de 67 W con dos puertos USB-C y uno USB-A, carga rápida PD de 65 W y cable de 6 A de 1,5 m incluido.",
+  "description": "El Xiaomi 67W GaN Charger (2C1A) US combina carga rápida de hasta 67 W con un diseño compacto gracias a la tecnología GaN de tercera generación. Sus dos puertos USB-C y un puerto USB-A permiten alimentar varios dispositivos al mismo tiempo, con compatibilidad para carga rápida PD de 65 W en laptops compatibles. Incluye un cable USB-C a USB-C de 6 A y 1,5 m. Su carcasa utiliza materiales ignífugos con clasificación UL 94 V-0 e incorpora protecciones contra sobretensión, sobrecorriente, cortocircuitos y sobrecalentamiento. Diseñado para funcionar incluso a 5.000 m de altitud y en climas tropicales.",
+  "highlights": [
+    "Carga rápida de hasta 67 W",
+    "Tecnología GaN de tercera generación",
+    "Dos puertos USB-C y un puerto USB-A",
+    "Compatible con carga rápida PD de 65 W para laptops compatibles",
+    "Cable USB-C a USB-C de 6 A y 1,5 m incluido",
+    "Diseño compacto de 53 × 28 × 53,9 mm sin pines plegables",
+    "Carga un Xiaomi 13 al 100 % en aproximadamente 38 minutos",
+    "Suministra 65 W estables a un RedmiBook 15 compatible",
+    "Carga un iPhone 14 Pro Max al 55 % en 30 minutos",
+    "Protecciones contra sobretensión, sobrecorriente, cortocircuito y sobrecalentamiento"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "A07ZMEU"
+    },
+    {
+      "label": "Tipo",
+      "value": "Cargador de pared GaN de 3 puertos"
+    },
+    {
+      "label": "Potencia",
+      "value": "67 W máximos; carga rápida PD de 65 W"
+    },
+    {
+      "label": "Puertos",
+      "value": "2 USB-C y 1 USB-A"
+    },
+    {
+      "label": "Entrada",
+      "value": "200-240 V ~ 50 Hz, 1,8 A"
+    },
+    {
+      "label": "Salida USB-C1/C2",
+      "value": "5 V=3 A, 9 V=3 A, 11 V=3 A, 12 V=3 A, 15 V=3 A, 20 V=3,25 A"
+    },
+    {
+      "label": "Salida USB-A",
+      "value": "5 V=3 A, 9 V=2,5 A, 10 V=2,25 A, 12 V=1,87 A"
+    },
+    {
+      "label": "Distribución multipuerto",
+      "value": "Inteligente; prioriza laptops y reparte potencia entre los dispositivos conectados"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "53 × 28 × 53,9 mm sin pines plegables"
+    },
+    {
+      "label": "Temperatura operativa",
+      "value": "0 °C a 35 °C"
+    },
+    {
+      "label": "Cable incluido",
+      "value": "USB-C a USB-C de 6 A, 1,5 m"
+    },
+    {
+      "label": "Color",
+      "value": "Blanco"
+    },
+    {
+      "label": "Seguridad",
+      "value": "Carcasa UL 94 V-0; protección contra sobretensión, sobrecorriente, cortocircuito y sobrecalentamiento"
+    },
+    {
+      "label": "Altitud",
+      "value": "Funciona hasta 5.000 m"
+    }
+  ],
+  "boxContents": [
+    "Xiaomi 67W GaN Charger (2C1A) ×1",
+    "Cable USB-C a USB-C de 6 A y 1,5 m ×1",
+    "Manual de usuario ×1",
+    "Aviso de garantía ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "A07ZMEU",
+  "sourceUrl": "https://www.mi.com/co/product/xiaomi-67w-gan-charger-2c1a-us/",
+  "images": [
+    "/store/img/products/xiaomi-67w-gan-charger-2c1a-us/xiaomi-67w-gan-charger-main.png",
+    "/store/img/products/xiaomi-67w-gan-charger-2c1a-us/xiaomi-67w-gan-charger-ports.png",
+    "/store/img/products/xiaomi-67w-gan-charger-2c1a-us/xiaomi-67w-gan-charger-gan.png",
+    "/store/img/products/xiaomi-67w-gan-charger-2c1a-us/xiaomi-67w-gan-charger-devices.png",
+    "/store/img/products/xiaomi-67w-gan-charger-2c1a-us/xiaomi-67w-gan-charger-power.png"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_xiaomi_67w_gan_charger_2c1a_us_white",
+      "name": "Blanco",
+      "sku": "NX-EN-XM67W-WH",
+      "price": 100000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T16:54:40.000Z",
+  "updatedAt": "2026-11-24T17:13:26.742Z"
+}

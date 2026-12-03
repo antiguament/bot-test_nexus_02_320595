@@ -1,0 +1,141 @@
+{
+  "id": "prd_ugreen_nexode_100w_20000",
+  "sku": "NX-EN-UG100W",
+  "slug": "ugreen-nexode-100w-20000mah",
+  "name": "UGREEN Nexode Power Bank 100W 20000mAh",
+  "categoryId": "energia",
+  "brand": "UGREEN",
+  "price": 400000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Batería portátil de 20.000 mAh (72 Wh) con salida de 100W por USB-C, recarga de 65W, tres puertos y pantalla LED de porcentaje.",
+  "description": "La UGREEN Nexode Power Bank 100W 20000mAh (SKU 25188, modelo PB205) combina una gran capacidad de 20.000 mAh (72 Wh) con carga de alto rendimiento para laptops, tablets y teléfonos. Su puerto USB-C1 entrega hasta 100W con Power Delivery, suficiente para cargar una MacBook Pro de 14\" al 50 % en unos 30 minutos, y admite recarga de hasta 65W para llenarse al 100 % en aproximadamente 1,6 horas. Dispone de dos puertos USB-C y un USB-A para cargar hasta tres dispositivos a la vez con reparto dinámico de potencia. Una pantalla LED digital muestra el porcentaje de batería restante. Usa celdas de litio de tipo 21700 y una carcasa ignífuga UL 94 V-0, con un sistema de protección que monitorea sobretensión, sobrecorriente, sobrecarga, sobredescarga, cortocircuito y temperatura. Con menos de 100 Wh, es apta para viajar en avión. Disponible en Gris. Incluye cable USB-C a USB-C de 100W.",
+  "highlights": [
+    "Capacidad de 20.000 mAh (72 Wh) para laptops, tablets y teléfonos",
+    "Salida de hasta 100W por USB-C1 con Power Delivery",
+    "Recarga de hasta 65W: 100 % en aproximadamente 1,6 horas",
+    "Carga tres dispositivos a la vez (2× USB-C + 1× USB-A) con reparto dinámico",
+    "USB-C2 de hasta 30W y USB-A de hasta 22,5W",
+    "Pantalla LED digital con el porcentaje de batería",
+    "Celdas de litio 21700 y carcasa ignífuga UL 94 V-0",
+    "Protección múltiple: sobretensión, sobrecorriente, sobrecarga, cortocircuito y temperatura",
+    "Apta para viajar en avión (menos de 100 Wh)",
+    "Incluye cable USB-C a USB-C de 100W"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "Nexode PB205 (SKU 25188)"
+    },
+    {
+      "label": "Tipo",
+      "value": "Batería portátil de alta capacidad"
+    },
+    {
+      "label": "Capacidad",
+      "value": "20.000 mAh / 3,6 V / 72 Wh"
+    },
+    {
+      "label": "Capacidad nominal",
+      "value": "Aproximadamente 11.300 mAh (5 V / 6 A)"
+    },
+    {
+      "label": "Celdas",
+      "value": "Litio tipo 21700"
+    },
+    {
+      "label": "Puertos",
+      "value": "2 × USB-C + 1 × USB-A"
+    },
+    {
+      "label": "Salida USB-C1",
+      "value": "Hasta 100 W (5V/3A, 9V/3A, 12V/3A, 15V/3A, 20V/5A)"
+    },
+    {
+      "label": "Entrada USB-C1",
+      "value": "Hasta 65 W (5V/3A, 9V/3A, 12V/3A, 15V/3A, 20V/3.25A)"
+    },
+    {
+      "label": "Salida USB-C2",
+      "value": "Hasta 30 W (5V/3A, 9V/3A, 12V/2.5A)"
+    },
+    {
+      "label": "Salida USB-A",
+      "value": "Hasta 22,5 W (5V/3A, 9V/2A, 10V/2.25A, 12V/1.5A)"
+    },
+    {
+      "label": "Salida total",
+      "value": "Hasta 100 W con reparto dinámico entre puertos"
+    },
+    {
+      "label": "Tiempo de recarga",
+      "value": "Aproximadamente 1,6 horas con cargador de 65W"
+    },
+    {
+      "label": "Pantalla",
+      "value": "LED digital con porcentaje de batería"
+    },
+    {
+      "label": "Protocolos",
+      "value": "PD3.0/PD2.0/PPS/QC3.0/QC2.0/FCP/AFC/SCP/Apple 5V2.4A/BC1.2"
+    },
+    {
+      "label": "Carcasa",
+      "value": "Plástico ignífugo UL 94 V-0"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "139 × 80 × 26,5 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 420 g"
+    },
+    {
+      "label": "Color",
+      "value": "Gris"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    },
+    {
+      "label": "Apto para avión",
+      "value": "Sí (menos de 100 Wh; solo equipaje de mano)"
+    },
+    {
+      "label": "Cable incluido",
+      "value": "USB-C a USB-C de 100W"
+    }
+  ],
+  "boxContents": [
+    "Batería UGREEN Nexode 100W 20000mAh ×1",
+    "Cable USB-C a USB-C de 100W ×1",
+    "Manual de usuario ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "Nexode PB205 (25188)",
+  "sourceUrl": "https://www.ugreen.com/es-es/products/es-25188",
+  "images": [
+    "/store/img/products/ugreen-nexode-100w-20000mah/ugreen-100w-main.webp",
+    "/store/img/products/ugreen-nexode-100w-20000mah/ugreen-100w-multi-device.jpg",
+    "/store/img/products/ugreen-nexode-100w-20000mah/ugreen-100w-fast-charge.jpg",
+    "/store/img/products/ugreen-nexode-100w-20000mah/ugreen-100w-capacity.jpg",
+    "/store/img/products/ugreen-nexode-100w-20000mah/ugreen-100w-airline.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_ugreen_nexode_100w_20000_grey",
+      "name": "Gris",
+      "sku": "NX-EN-UG100W-GY",
+      "price": 400000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T20:00:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.738Z"
+}

@@ -1,0 +1,157 @@
+{
+  "id": "prd_qcy_t13_pro",
+  "sku": "NX-AU-QCYT13P",
+  "slug": "qcy-t13-pro",
+  "name": "QCY T13 Pro",
+  "categoryId": "audio",
+  "brand": "QCY",
+  "price": 80000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Auriculares inalámbricos con ANC adaptativo de 50 dB, driver de 13 mm y hasta 47 horas de batería.",
+  "description": "Los QCY T13 Pro combinan cancelación activa de ruido adaptativa de hasta 50 dB con un driver dinámico de 13 mm y diafragma de PET. Ofrecen hasta 47 horas de reproducción con el estuche, cuatro micrófonos para llamadas claras, Bluetooth 6.0, conexión dual y resistencia IPX4 para acompañarte durante todo el día.",
+  "highlights": [
+    "Cancelación activa de ruido adaptativa de hasta 50 dB",
+    "Driver dinámico de 13 mm con diafragma de PET",
+    "Hasta 47 horas de reproducción con el estuche",
+    "Cuatro micrófonos para llamadas más claras",
+    "Bluetooth 6.0 con conexión dual a dos dispositivos",
+    "Modo de baja latencia de 0.045 s para juegos y video",
+    "Resistencia al agua y sudor IPX4",
+    "Ajustes personalizados desde la app QCY"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "QCY T13 Pro"
+    },
+    {
+      "label": "Tipo",
+      "value": "TWS in-ear"
+    },
+    {
+      "label": "Cancelación de ruido",
+      "value": "ANC adaptativa hasta 50 dB"
+    },
+    {
+      "label": "Driver",
+      "value": "13 mm dinámico con diafragma PET"
+    },
+    {
+      "label": "Micrófonos",
+      "value": "4 micrófonos"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "6.0"
+    },
+    {
+      "label": "Alcance",
+      "value": "10 m"
+    },
+    {
+      "label": "Perfiles",
+      "value": "HFP / A2DP / AVRCP"
+    },
+    {
+      "label": "Batería con ANC",
+      "value": "38 horas con estuche / 8.5 horas por carga"
+    },
+    {
+      "label": "Batería sin ANC",
+      "value": "47 horas con estuche / 10.5 horas por carga"
+    },
+    {
+      "label": "Batería de los audífonos",
+      "value": "40 mAh"
+    },
+    {
+      "label": "Carga",
+      "value": "USB-C"
+    },
+    {
+      "label": "Resistencia al agua",
+      "value": "IPX4"
+    },
+    {
+      "label": "Latencia baja",
+      "value": "0.045 s"
+    },
+    {
+      "label": "Conexión dual",
+      "value": "Sí"
+    },
+    {
+      "label": "Aplicación",
+      "value": "QCY"
+    },
+    {
+      "label": "Dimensiones del estuche",
+      "value": "57.8 × 51.7 × 26.5 mm"
+    },
+    {
+      "label": "Dimensiones de los audífonos",
+      "value": "33.6 × 23.9 mm"
+    },
+    {
+      "label": "Colores",
+      "value": "Negro, Blanco, Azul y Azul oscuro"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "QCY T13 Pro ×2 (izquierdo y derecho)",
+    "Estuche de carga ×1",
+    "Almohadillas ×2 pares",
+    "Cable de carga USB-C ×1",
+    "Manual de instrucciones ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "QCY T13 Pro",
+  "sourceUrl": "https://es.qcy.com/products/qcy-t13-pro",
+  "images": [
+    "/store/img/products/qcy-t13-pro/qcy-t13-pro-black.png",
+    "/store/img/products/qcy-t13-pro/qcy-t13-pro-black-case.png",
+    "/store/img/products/qcy-t13-pro/qcy-t13-pro-white.png",
+    "/store/img/products/qcy-t13-pro/qcy-t13-pro-blue.png",
+    "/store/img/products/qcy-t13-pro/qcy-t13-pro-dark-blue.png"
+  ],
+  "variants": [
+    {
+      "id": "prd_qcy_t13_pro_black",
+      "name": "Negro",
+      "sku": "NX-AU-QCYT13P-BK",
+      "price": 80000,
+      "stock": 10
+    },
+    {
+      "id": "prd_qcy_t13_pro_white",
+      "name": "Blanco",
+      "sku": "NX-AU-QCYT13P-WH",
+      "price": 80000,
+      "stock": 10
+    },
+    {
+      "id": "prd_qcy_t13_pro_blue",
+      "name": "Azul",
+      "sku": "NX-AU-QCYT13P-BL",
+      "price": 80000,
+      "stock": 10
+    },
+    {
+      "id": "prd_qcy_t13_pro_dark_blue",
+      "name": "Azul oscuro",
+      "sku": "NX-AU-QCYT13P-DB",
+      "price": 80000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-19T19:00:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.720Z"
+}

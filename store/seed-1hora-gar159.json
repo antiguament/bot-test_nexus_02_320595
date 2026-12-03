@@ -1,0 +1,108 @@
+{
+  "id": "prd_1hora_gar159",
+  "sku": "NX-EN-GAR159",
+  "slug": "1hora-gar159-20000mah",
+  "name": "1Hora GAR159 20000mAh Power Bank",
+  "categoryId": "energia",
+  "brand": "1HORA",
+  "price": 90000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Batería portátil de 20.000 mAh con 4 cables integrados, pantalla LED, dos linternas y carga segura para varios dispositivos.",
+  "description": "La 1Hora GAR159 es una batería portátil de 20.000 mAh con cuatro cables integrados: USB-C, USB-AM, Lightning y Micro-USB. Su pantalla LED permite consultar el nivel de carga y sus dos linternas integradas aportan iluminación en emergencias. Ofrece entrada USB-C de 5 V/2 A, salida USB de 5 V/2.1 A y protecciones contra cortocircuitos, sobrecorriente, sobretensión y sobrecalentamiento. Es compatible con teléfonos, tablets y otros dispositivos móviles. Disponible en Negro.",
+  "highlights": [
+    "Capacidad de 20.000 mAh",
+    "Cuatro cables integrados: USB-C, USB-AM, Lightning y Micro-USB",
+    "Pantalla LED para consultar el nivel de batería",
+    "Dos linternas LED integradas",
+    "Entrada USB-C de 5 V/2 A",
+    "Salida USB de 5 V/2.1 A",
+    "Protección contra cortocircuitos, sobrecorriente, sobretensión y sobrecalentamiento",
+    "Compatible con teléfonos, tablets y dispositivos móviles de distintas marcas",
+    "No requiere cables adicionales para sus conexiones integradas",
+    "Diseño portátil en color Negro"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "GAR159"
+    },
+    {
+      "label": "Tipo",
+      "value": "Batería portátil con cables integrados"
+    },
+    {
+      "label": "Capacidad",
+      "value": "20.000 mAh"
+    },
+    {
+      "label": "Color",
+      "value": "Negro"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 440 g"
+    },
+    {
+      "label": "Entrada USB-C",
+      "value": "5 V / 2 A"
+    },
+    {
+      "label": "Salida USB",
+      "value": "5 V / 2.1 A"
+    },
+    {
+      "label": "Cables integrados",
+      "value": "USB-C, USB-AM, Lightning y Micro-USB"
+    },
+    {
+      "label": "Pantalla",
+      "value": "LED con nivel de batería"
+    },
+    {
+      "label": "Iluminación",
+      "value": "Dos linternas LED integradas"
+    },
+    {
+      "label": "Protecciones",
+      "value": "Cortocircuito, sobrecorriente, sobretensión y sobrecalentamiento"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "15 × 10 × 3 cm"
+    },
+    {
+      "label": "Compatibilidad",
+      "value": "Teléfonos, tablets y dispositivos móviles compatibles"
+    }
+  ],
+  "boxContents": [
+    "Power bank 1Hora GAR159 ×1",
+    "Cables integrados USB-C, USB-AM, Lightning y Micro-USB ×4"
+  ],
+  "warranty": "12 meses",
+  "model": "GAR159",
+  "sourceUrl": "https://tienda1hora.com/product/bateria-portatil-20000mah-1hora-gar159-carga-rapida-color-negro/",
+  "images": [
+    "/store/img/products/1hora-gar159-20000mah/1hora-gar159-main.png",
+    "/store/img/products/1hora-gar159-20000mah/1hora-gar159-capacity.png",
+    "/store/img/products/1hora-gar159-20000mah/1hora-gar159-display.webp",
+    "/store/img/products/1hora-gar159-20000mah/1hora-gar159-cables.webp",
+    "/store/img/products/1hora-gar159-20000mah/1hora-gar159-ports.webp"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_1hora_gar159_black",
+      "name": "Negro",
+      "sku": "NX-EN-GAR159-BK",
+      "price": 90000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T18:50:18.000Z",
+  "updatedAt": "2026-11-24T17:13:26.684Z"
+}

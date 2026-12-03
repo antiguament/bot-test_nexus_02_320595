@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0d0f" />
+  <script>try{if(localStorage.getItem('nexus-rgb')==='1')document.documentElement.classList.add('rgb-on');}catch(e){}</script>
+  <!--seo-head-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/store/store.css" />
+  <!--seo-schema-->
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <img class="brand-mark brand-logo" src="/store/img/brand/logo.jpg" alt="N1 NEXUS" width="42" height="42" />
+      <span class="brand-copy">
+        <strong>NEXUS</strong>
+        <small>STORE / SELECTION 01</small>
+      </span>
+    </a>
+    <nav class="main-nav" id="mainNav"></nav>
+    <div class="header-actions">
+      <label class="search-box">
+        <span data-i18n="common.search">Buscar</span>
+        <input id="searchInput" type="search" data-i18n-placeholder="common.searchPlaceholder" placeholder="Producto, categoría..." autocomplete="off" />
+      </label>
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="View in English">EN</button>
+      <button class="rgb-toggle" id="rgbToggle" type="button" data-i18n-aria="theme.rgb" aria-label="Alternar tema claro RGB" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.7.5 1.1 1.15 1.1 1.9V16h4.8v-.2c0-.75.4-1.4 1.1-1.9A6 6 0 0 0 12 3z"/></svg>
+      </button>
+      <button class="cart-button" id="cartOpen" type="button" data-i18n-aria="common.openCart" aria-label="Abrir carrito">
+        <span data-i18n="common.cart">Carrito</span>
+        <b id="cartCount">0</b>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" class="app-shell"><h1 class="boot-h1">N1 NEXUS — Tecnología que se siente distinta</h1></main>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-group" data-i18n="marquee">NO TIENES QUE ESPERAR UN AÑO PARA TENER UN BUEN PRODUCTO · N1NEXUS.COM&nbsp;&nbsp;✳&nbsp;&nbsp;NO TIENES QUE ESPERAR UN AÑO PARA TENER UN BUEN PRODUCTO · N1NEXUS.COM&nbsp;&nbsp;✳&nbsp;&nbsp;NO TIENES QUE ESPERAR UN AÑO PARA TENER UN BUEN PRODUCTO · N1NEXUS.COM&nbsp;&nbsp;✳&nbsp;&nbsp;</span>
+      <span class="marquee-group" data-i18n="marquee">NO TIENES QUE ESPERAR UN AÑO PARA TENER UN BUEN PRODUCTO · N1NEXUS.COM&nbsp;&nbsp;✳&nbsp;&nbsp;NO TIENES QUE ESPERAR UN AÑO PARA TENER UN BUEN PRODUCTO · N1NEXUS.COM&nbsp;&nbsp;✳&nbsp;&nbsp;NO TIENES QUE ESPERAR UN AÑO PARA TENER UN BUEN PRODUCTO · N1NEXUS.COM&nbsp;&nbsp;✳&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div>
+        <img class="brand-mark brand-logo" src="/store/img/brand/logo.jpg" alt="N1 NEXUS" width="42" height="42" />
+        <strong>NEXUS STORE</strong>
+        <p id="footerTagline">Tecnología seleccionada. Sin ruido.</p>
+      </div>
+      <div class="footer-meta">
+        <span id="footerShipping">Envíos a toda Colombia</span>
+        <span id="footerWarranty">Garantía de 3, 6 y 12 meses</span>
+        <span id="footerDelivery">Entrega en 1, 8 y 15 días</span>
+        <a id="footerWhatsapp" href="#" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+        <a id="footerEmail" href="mailto:info@n1nexus.com">info@n1nexus.com</a>
+      </div>
+    </div>
+    <div class="footer-developer">
+      <div>
+        <p><strong id="footerDeveloper">Carlos Andrés Rodríguez Peña</strong><span id="footerRole"> · Responsable</span></p>
+        <p id="footerLocation">Ubicación principal: Medellín, Colombia</p>
+        <p><span data-i18n="footer.phoneLabel">Teléfono:</span> <a id="footerPhone" href="#" target="_blank" rel="noopener">573205956494</a></p>
+      </div>
+      <div class="footer-developer-right">
+        <p class="footer-legend" id="footerLegend">GRACIAS DIOS * TODO</p>
+        <p class="footer-copy">© <span id="footerCopyright">2027</span> N1 NEXUS</p>
+      </div>
+    </div>
+    <nav class="footer-legal">
+      <a href="/quienes-somos" data-i18n="footer.about">Quiénes somos</a>
+      <a href="/contacto" data-i18n="footer.contact">Contacto</a>
+      <a href="/terminos-y-condiciones" data-i18n="footer.terms">Términos y condiciones</a>
+    </nav>
+  </footer>
+
+  <a class="whatsapp-fab" id="whatsappFab" href="#" target="_blank" rel="noopener" data-i18n-aria="common.whatsapp" aria-label="Hablar por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zM12.05 20.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.23-.08-.39-.12-.56.12-.17.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.17 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.51.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-head">
+      <div>
+        <span class="eyebrow" data-i18n="cart.yourSelection">Tu selección</span>
+        <h2><span data-i18n="common.cart">Carrito</span> <span id="cartCountDrawer">0</span></h2>
+      </div>
+      <button class="icon-button" id="cartClose" type="button" data-i18n-aria="common.closeCart" aria-label="Cerrar carrito">×</button>
+    </div>
+    <div class="cart-body" id="cartBody"></div>
+    <div class="cart-foot">
+      <div class="cart-total"><span data-i18n="common.total">Total</span><strong id="cartTotal">$0</strong></div>
+      <p class="cart-note" data-i18n="cart.note">El pedido se confirma por WhatsApp. Sin pagos automáticos.</p>
+      <button class="primary-button full" id="checkoutOpen" type="button" data-i18n="cart.checkoutCta">Finalizar por WhatsApp</button>
+    </div>
+  </aside>
+
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="icon-button modal-close" id="checkoutClose" type="button" data-i18n-aria="common.close" aria-label="Cerrar">×</button>
+      <span class="eyebrow" data-i18n="checkout.eyebrow">Último paso</span>
+      <h2 data-i18n="checkout.title">Confirma tu pedido</h2>
+      <p class="muted" data-i18n="checkout.text">Déjanos tus datos y te llevaremos a WhatsApp con el resumen listo.</p>
+      <form id="checkoutForm">
+        <label><span data-i18n="checkout.name">Nombre completo</span><input name="name" required maxlength="80" data-i18n-placeholder="checkout.namePlaceholder" placeholder="Tu nombre" /></label>
+        <label><span data-i18n="checkout.phone">WhatsApp / teléfono</span><input name="phone" required maxlength="30" data-i18n-placeholder="checkout.phonePlaceholder" placeholder="Ej. 300 000 0000" /></label>
+        <label><span data-i18n="checkout.note">Nota opcional</span><textarea name="note" maxlength="500" rows="3" data-i18n-placeholder="checkout.notePlaceholder" placeholder="Color, dirección o alguna duda"></textarea></label>
+        <div class="checkout-summary" id="checkoutSummary"></div>
+        <button class="primary-button full" type="submit" id="checkoutSubmit" data-i18n="checkout.submit">Crear pedido y abrir WhatsApp</button>
+        <p class="form-status" id="checkoutStatus"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="/store/i18n.js"></script>
+  <script src="/store/store.js"></script>
+</body>
+</html>

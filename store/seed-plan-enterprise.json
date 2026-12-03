@@ -1,0 +1,87 @@
+{
+  "id": "prd_plan_enterprise",
+  "sku": "NX-SW-ENTERPRISE",
+  "slug": "plan-enterprise",
+  "name": "Plan Enterprise — Operación con IA",
+  "categoryId": "software",
+  "brand": "N1 Nexus",
+  "price": 1590000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Todo Pro más IA generativa, facturación y stock en tiempo real, roles, CRM y backups automáticos.",
+  "description": "El Plan Enterprise lleva tu operación al siguiente nivel: incluye todo lo del Plan Pro más IA generativa, facturación y control de stock en tiempo real, roles y permisos avanzados, CRM con reportes en Excel y PDF, y backups automáticos. Con hosting VIP, dominio y 12 meses de soporte VIP, es la base para equipos y empresas que necesitan datos, control y continuidad.",
+  "highlights": [
+    "Hosting VIP y dominio incluidos",
+    "Todo lo del Plan Pro + IA generativa",
+    "Facturación y stock en tiempo real",
+    "Roles y permisos avanzados",
+    "CRM + reportes en Excel y PDF",
+    "Backups automáticos",
+    "12 meses de soporte VIP"
+  ],
+  "specs": [
+    {
+      "label": "Plan",
+      "value": "Enterprise (Empresarial)"
+    },
+    {
+      "label": "Base",
+      "value": "Todo lo del Plan Pro"
+    },
+    {
+      "label": "Inteligencia artificial",
+      "value": "IA generativa incluida"
+    },
+    {
+      "label": "Operación",
+      "value": "Facturación y stock en tiempo real"
+    },
+    {
+      "label": "Accesos",
+      "value": "Roles y permisos avanzados"
+    },
+    {
+      "label": "CRM y reportes",
+      "value": "CRM + exportación Excel/PDF"
+    },
+    {
+      "label": "Respaldos",
+      "value": "Backups automáticos"
+    },
+    {
+      "label": "Hosting y dominio",
+      "value": "Hosting VIP + dominio"
+    },
+    {
+      "label": "Soporte",
+      "value": "12 meses de soporte VIP"
+    }
+  ],
+  "boxContents": [
+    "Plan Enterprise activado ×1",
+    "Hosting VIP + dominio",
+    "Configuración de facturación, stock y CRM",
+    "Capacitación del equipo y roles"
+  ],
+  "warranty": "12 meses de soporte VIP",
+  "model": "ENTERPRISE",
+  "sourceUrl": "",
+  "images": [
+    "/store/img/products/plan-enterprise/plan-enterprise-cover.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_plan_enterprise_base",
+      "name": "Plan único",
+      "sku": "NX-SW-ENTERPRISE-BASE",
+      "price": 1590000,
+      "stock": 99
+    }
+  ],
+  "featured": false,
+  "active": false,
+  "createdAt": "2026-11-24T05:00:00.000Z",
+  "updatedAt": "2026-11-24T05:00:00.000Z"
+}

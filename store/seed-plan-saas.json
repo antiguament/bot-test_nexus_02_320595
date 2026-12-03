@@ -1,0 +1,70 @@
+{
+  "id": "prd_plan_saas",
+  "sku": "NX-SW-SAAS",
+  "slug": "software-como-servicio",
+  "name": "Software como Servicio — Cotización a medida",
+  "categoryId": "software",
+  "brand": "N1 Nexus",
+  "price": 0,
+  "pricePending": true,
+  "stockPending": true,
+  "compareAtPrice": null,
+  "shortDescription": "Web, bot de WhatsApp con IA, base de datos y tienda por chat: un servicio a medida para lo que tu negocio necesita.",
+  "description": "No todos los negocios necesitan lo mismo. El Software como Servicio (SaaS) de N1 Nexus arma la solución exacta para ti: página web o tienda online, bot de WhatsApp con IA que atiende 24/7, base de datos de clientes y pedidos, tienda por chat y agenda de citas. Te escuchamos, diseñamos el alcance y te enviamos una cotización a medida con un plan mensual que crece contigo.",
+  "highlights": [
+    "Solución hecha a la medida de tu negocio",
+    "Web o tienda online según tu operación",
+    "Bot de WhatsApp con IA 24/7",
+    "Base de datos de clientes, pedidos y stock",
+    "Tienda por WhatsApp y agenda de citas",
+    "Automatización con IA incluida",
+    "Cotización sin costo ni compromiso"
+  ],
+  "specs": [
+    {
+      "label": "Modalidad",
+      "value": "Servicio mensual (SaaS)"
+    },
+    {
+      "label": "Alcance",
+      "value": "A medida, según tu negocio"
+    },
+    {
+      "label": "Precio",
+      "value": "Por cotizar"
+    },
+    {
+      "label": "Incluye",
+      "value": "Web, bot IA, base de datos, tienda por chat y agenda"
+    },
+    {
+      "label": "Soporte",
+      "value": "Continuo"
+    }
+  ],
+  "boxContents": [
+    "Diagnóstico de tu operación y necesidades",
+    "Propuesta de alcance a medida",
+    "Cotización con plan mensual"
+  ],
+  "warranty": "Soporte y acompañamiento continuo",
+  "model": "SAAS",
+  "sourceUrl": "",
+  "images": [
+    "/store/img/automation/automation-page.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_plan_saas_cotizar",
+      "name": "Cotización a medida",
+      "sku": "NX-SW-SAAS-COTIZAR",
+      "price": 0,
+      "stock": 0
+    }
+  ],
+  "featured": false,
+  "active": true,
+  "createdAt": "2026-11-30T05:00:00.000Z",
+  "updatedAt": "2026-11-30T05:00:00.000Z"
+}

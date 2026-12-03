@@ -1,0 +1,115 @@
+{
+  "id": "prd_samsung_25w_power_adapter",
+  "sku": "NX-EN-SW25W",
+  "slug": "samsung-25w-power-adapter",
+  "name": "Samsung 25W Power Adapter",
+  "categoryId": "energia",
+  "brand": "Samsung",
+  "price": 80000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Cargador Samsung de 25 W con USB-C, carga súper rápida, PD 3.0 PPS, tecnología GaN y consumo en espera menor a 5 mW.",
+  "description": "El Samsung 25W Power Adapter (EP-T2510NBEGCA) ofrece carga súper rápida de hasta 25 W para dispositivos Galaxy y equipos compatibles con USB-C. Es compatible con Power Delivery 3.0 y PPS, e incorpora tecnología GaN para reducir el tamaño y mejorar la eficiencia. Su consumo en espera es menor a 5 mW y parte de su plástico proviene de materiales reciclados validados por UL. Incluye protecciones contra sobrecorriente, cortocircuitos y altas temperaturas. Se entrega en Negro; el cable de carga no está incluido.",
+  "highlights": [
+    "Carga súper rápida de hasta 25 W",
+    "Compatible con Power Delivery 3.0 y PPS",
+    "Tecnología GaN para un diseño más compacto y eficiente",
+    "Consumo en espera menor a 5 mW",
+    "Al menos 20 % de plástico reciclado validado por UL",
+    "Protecciones contra sobrecorriente, cortocircuito y altas temperaturas",
+    "Interfaz USB Type-C",
+    "Compatible con Galaxy S10 5G, A80, A70 y dispositivos SFC compatibles",
+    "Diseño ligero de 58,9 g y 38,9 × 24,2 × 55,8 mm",
+    "Cable de carga no incluido"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "EP-T2510NBEGCA"
+    },
+    {
+      "label": "Tipo",
+      "value": "Cargador de pared USB-C"
+    },
+    {
+      "label": "Color",
+      "value": "Negro"
+    },
+    {
+      "label": "Potencia",
+      "value": "Carga súper rápida máx. 25 W; PD 3.0 PPS máx. 25 W"
+    },
+    {
+      "label": "Interfaz",
+      "value": "USB Type-C"
+    },
+    {
+      "label": "Entrada",
+      "value": "100-240 V"
+    },
+    {
+      "label": "Salida normal",
+      "value": "5 V máx., 3 A"
+    },
+    {
+      "label": "Salida rápida",
+      "value": "PDO 9 V / 2,77 A; PPS 3,3-5,9 V / 3 A o 3,3-11 V / 2,25 A"
+    },
+    {
+      "label": "Consumo en espera",
+      "value": "Menor a 5 mW"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "38,9 × 24,2 × 55,8 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "58,9 g"
+    },
+    {
+      "label": "Tecnología",
+      "value": "GaN"
+    },
+    {
+      "label": "Materiales",
+      "value": "Mínimo 20 % de plástico reciclado validado por UL"
+    },
+    {
+      "label": "Contenido de la caja",
+      "value": "Cargador de pared; cable no incluido"
+    },
+    {
+      "label": "Compatibilidad",
+      "value": "Galaxy S10 5G, A80, A70 y dispositivos compatibles con carga súper rápida por USB-C"
+    }
+  ],
+  "boxContents": [
+    "Cargador Samsung 25W Power Adapter ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "EP-T2510NBEGCA",
+  "sourceUrl": "https://www.samsung.com/co/mobile-accessories/25w-power-adapter-black-ep-t2510nbegca/",
+  "images": [
+    "/store/img/products/samsung-25w-power-adapter/samsung-25w-power-adapter-main.jpg",
+    "/store/img/products/samsung-25w-power-adapter/samsung-25w-power-adapter-angle.jpg",
+    "/store/img/products/samsung-25w-power-adapter/samsung-25w-power-adapter-top.jpg",
+    "/store/img/products/samsung-25w-power-adapter/samsung-25w-power-adapter-side.jpg",
+    "/store/img/products/samsung-25w-power-adapter/samsung-25w-power-adapter-detail.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_samsung_25w_power_adapter_black",
+      "name": "Negro",
+      "sku": "NX-EN-SW25W-BK",
+      "price": 80000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T16:54:40.000Z",
+  "updatedAt": "2026-11-24T17:13:26.732Z"
+}

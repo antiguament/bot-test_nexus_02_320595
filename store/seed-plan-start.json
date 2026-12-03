@@ -1,0 +1,87 @@
+{
+  "id": "prd_plan_start",
+  "sku": "NX-SW-START",
+  "slug": "plan-start",
+  "name": "Plan Start — Landing N1 con Tienda",
+  "categoryId": "software",
+  "brand": "N1 Nexus",
+  "price": 490000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Landing de 10 secciones con tienda de hasta 20 productos, WhatsApp y panel autoadministrable.",
+  "description": "El Plan Start es la opción más popular: una landing page N1 de 10 secciones que ya incluye tienda de categorías y productos (hasta 20 productos), integración con WhatsApp, galería de imágenes y videos, y hosting con dominio por 12 meses. La galería y la tienda son autoadministrables, así que puedes actualizar productos y contenido sin depender de nadie. Soporte 24h incluido.",
+  "highlights": [
+    "Hosting y dominio incluidos por 12 meses",
+    "Landing page N1 con 10 secciones clave",
+    "Tienda de categorías y productos (hasta 20 productos)",
+    "Integración con WhatsApp",
+    "Galería de imágenes y videos",
+    "Galería y tienda autoadministrables",
+    "Soporte 24h"
+  ],
+  "specs": [
+    {
+      "label": "Plan",
+      "value": "Start (Popular)"
+    },
+    {
+      "label": "Tipo de sitio",
+      "value": "Landing page N1 + tienda"
+    },
+    {
+      "label": "Secciones",
+      "value": "10 secciones clave"
+    },
+    {
+      "label": "Tienda",
+      "value": "Categorías y productos (hasta 20 productos)"
+    },
+    {
+      "label": "Integración",
+      "value": "WhatsApp"
+    },
+    {
+      "label": "Galería",
+      "value": "Imágenes y videos"
+    },
+    {
+      "label": "Autoadministrable",
+      "value": "Sí (galería y tienda)"
+    },
+    {
+      "label": "Hosting y dominio",
+      "value": "Incluidos por 12 meses"
+    },
+    {
+      "label": "Soporte",
+      "value": "24h"
+    }
+  ],
+  "boxContents": [
+    "Plan Start activado ×1",
+    "Hosting + dominio por 12 meses",
+    "Configuración de tienda y WhatsApp",
+    "Capacitación básica del panel"
+  ],
+  "warranty": "12 meses de hosting y soporte",
+  "model": "START",
+  "sourceUrl": "",
+  "images": [
+    "/store/img/products/plan-start/plan-start-cover.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_plan_start_base",
+      "name": "Plan único",
+      "sku": "NX-SW-START-BASE",
+      "price": 490000,
+      "stock": 99
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-24T05:00:00.000Z",
+  "updatedAt": "2026-11-24T05:00:00.000Z"
+}

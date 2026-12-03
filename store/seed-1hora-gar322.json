@@ -1,0 +1,104 @@
+{
+  "id": "prd_1hora_gar322",
+  "sku": "NX-EN-GAR322",
+  "slug": "1hora-gar322",
+  "name": "1Hora GAR322 65W GaN Charger",
+  "categoryId": "energia",
+  "brand": "1HORA",
+  "price": 90000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Cargador GaN de 65 W con dos puertos USB-C y uno USB-A, PD 3.1/PPS y cable USB-C a USB-C de 2 m incluido.",
+  "description": "El 1Hora GAR322 es un cargador de pared GaN de 65 W que permite cargar hasta tres dispositivos al mismo tiempo gracias a sus dos puertos USB-C y un puerto USB-A. Su tecnología GaN reduce el tamaño y el peso sin sacrificar potencia, y su compatibilidad con USB-C PD 3.1 y PPS le permite alimentar teléfonos, tablets y laptops compatibles. Incluye un cable USB-C a USB-C de 2 m y un cuerpo compacto de aproximadamente 207 g, pensado para viaje, escritorio o uso diario. Disponible en Negro.",
+  "highlights": [
+    "Potencia máxima de 65 W para cargar teléfonos, tablets y laptops compatibles",
+    "Dos puertos USB-C y un puerto USB-A para cargar hasta tres dispositivos a la vez",
+    "Tecnología GaN para un cuerpo más compacto y eficiente",
+    "Compatible con USB-C PD 3.1 y PPS para carga rápida adaptable",
+    "Incluye cable USB-C a USB-C de 2 m",
+    "Cuerpo compacto de 9,4 × 4 × 9,8 cm y aproximadamente 207 g",
+    "Entrada universal de 100-240 V para viaje",
+    "Distribución de potencia entre los puertos según el dispositivo conectado",
+    "Acabado Negro",
+    "Ideal para escritorio, viaje y estaciones de carga compartidas"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "GAR322"
+    },
+    {
+      "label": "Tipo",
+      "value": "Cargador de pared GaN de 3 puertos"
+    },
+    {
+      "label": "Potencia",
+      "value": "65 W máximos"
+    },
+    {
+      "label": "Puertos",
+      "value": "USB-C1, USB-C2 y USB-A"
+    },
+    {
+      "label": "Entrada",
+      "value": "100-240 V ~ 50/60 Hz, 1,5 A máx."
+    },
+    {
+      "label": "Salida",
+      "value": "65 W máx."
+    },
+    {
+      "label": "Protocolo",
+      "value": "USB-C PD 3.1 y PPS"
+    },
+    {
+      "label": "Cable incluido",
+      "value": "USB-C a USB-C, 2 m"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "9,4 × 4 × 9,8 cm"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 207 g"
+    },
+    {
+      "label": "Color",
+      "value": "Negro"
+    },
+    {
+      "label": "Enchufe",
+      "value": "US"
+    }
+  ],
+  "boxContents": [
+    "Cargador 1Hora GAR322 ×1",
+    "Cable USB-C a USB-C de 2 m ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "GAR322",
+  "sourceUrl": "https://1hora.com/products/1hora-65w-cargador-gan-con-3-puertos-gar322",
+  "images": [
+    "/store/img/products/1hora-gar322/1hora-gar322-main.png",
+    "/store/img/products/1hora-gar322/1hora-gar322-65w.png",
+    "/store/img/products/1hora-gar322/1hora-gar322-gan.png",
+    "/store/img/products/1hora-gar322/1hora-gar322-ports.png",
+    "/store/img/products/1hora-gar322/1hora-gar322-fast-charge.png"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_1hora_gar322_black",
+      "name": "Negro",
+      "sku": "NX-EN-GAR322-BK",
+      "price": 90000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T16:54:40.000Z",
+  "updatedAt": "2026-11-24T17:13:26.686Z"
+}

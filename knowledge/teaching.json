@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "pagina_web",
+      "tema": "página web",
+      "aliases": ["página web", "pagina web", "página", "landing", "sitio web"],
+      "concepto": "Una página web reúne tu propuesta, tus servicios y un canal de contacto claro.",
+      "ejemplo": "Si alguien busca tu negocio, encuentra qué haces, dónde estás y cómo escribirte en segundos.",
+      "beneficio": "Te da presencia profesional y reduce las preguntas repetidas.",
+      "siguiente_paso": "¿Quieres ver un ejemplo parecido a tu caso?",
+      "producto_relacionado": "",
+      "plan_sugerido": "Asesoría 30 min"
+    },
+    {
+      "id": "tienda_online",
+      "tema": "tienda online",
+      "aliases": ["tienda online", "ecommerce", "e-commerce", "carrito", "checkout", "vender online"],
+      "concepto": "Una tienda online ordena catálogo, pedidos y stock en un solo lugar.",
+      "ejemplo": "Si vendes 20 audífonos, el sistema te avisa cuando quedan 3 y no te deja vender más de lo que hay.",
+      "beneficio": "Dejas de perder ventas por no saber qué tienes ni por responder tarde.",
+      "siguiente_paso": "¿Quieres ver cómo se vería tu catálogo en una Demo?",
+      "producto_relacionado": "Redmi Buds 6 Play",
+      "plan_sugerido": "Asesoría 30 min"
+    },
+    {
+      "id": "whatsapp_business",
+      "tema": "WhatsApp Business",
+      "aliases": ["whatsapp business", "whatsapp api", "catálogo whatsapp", "catalogo whatsapp", "responder rápido"],
+      "concepto": "WhatsApp Business te permite responder rápido, ordenar conversaciones y compartir catálogo.",
+      "ejemplo": "Si un cliente pregunta por un producto, puedes enviarle la ficha sin salir del chat.",
+      "beneficio": "Atiendes mejor y conviertes más conversaciones en pedidos.",
+      "siguiente_paso": "¿Quieres que veamos cómo integrarlo a tu negocio?",
+      "producto_relacionado": "",
+      "plan_sugerido": "Demo 45 min"
+    },
+    {
+      "id": "seo",
+      "tema": "SEO",
+      "aliases": ["seo", "posicionamiento", "google", "aparecer en google", "marketing digital"],
+      "concepto": "SEO es aparecer cuando tu cliente busca lo que vendes.",
+      "ejemplo": "Si vendes audífonos, aparecer al buscar 'audífonos con cancelación de ruido'.",
+      "beneficio": "Te trae clientes con intención de compra sin pagar anuncios todo el tiempo.",
+      "siguiente_paso": "¿Te muestro cómo se aplica a tu negocio?",
+      "producto_relacionado": "",
+      "plan_sugerido": "Asesoría 30 min"
+    },
+    {
+      "id": "dominio_hosting",
+      "tema": "dominio y hosting",
+      "aliases": ["dominio", "hosting", "servidor", "correo profesional", "ssl"],
+      "concepto": "El dominio es tu nombre en internet y el hosting es el espacio donde vive tu web.",
+      "ejemplo": "Tu negocio puede tener tunegocio.com y un correo profesional con ese mismo nombre.",
+      "beneficio": "Te da confianza, estabilidad y una imagen más seria.",
+      "siguiente_paso": "¿Quieres que revisemos el dominio ideal para tu marca?",
+      "producto_relacionado": "",
+      "plan_sugerido": "Asesoría 30 min"
+    },
+    {
+      "id": "panel",
+      "tema": "panel autoadministrable",
+      "aliases": ["panel", "cms", "dashboard", "autoadministrable", "editar mi página"],
+      "concepto": "Un panel autoadministrable te deja cambiar textos, fotos y precios sin depender de un programador.",
+      "ejemplo": "Cambias el precio de un producto y se actualiza en la web al instante.",
+      "beneficio": "Ganas autonomía y reduces el tiempo de espera para cada cambio.",
+      "siguiente_paso": "¿Quieres ver el panel funcionando en una Demo?",
+      "producto_relacionado": "",
+      "plan_sugerido": "Demo 45 min"
+    },
+    {
+      "id": "pagos",
+      "tema": "pagos en línea",
+      "aliases": ["pagos", "pasarela", "tarjeta", "pse", "nequi", "checkout", "cobrar online"],
+      "concepto": "Una pasarela de pagos permite cobrar en línea con tarjeta, PSE o pagos locales.",
+      "ejemplo": "El cliente elige un producto, paga y el pedido entra con el pago confirmado.",
+      "beneficio": "Cobras más fácil y reduces la fricción de coordinar cada pago por chat.",
+      "siguiente_paso": "¿Quieres que revisemos qué pasarela te conviene?",
+      "producto_relacionado": "",
+      "plan_sugerido": "Asesoría 30 min"
+    },
+    {
+      "id": "catalogo_stock",
+      "tema": "catálogo y stock",
+      "aliases": ["catálogo", "catalogo", "inventario", "stock", "productos", "variantes"],
+      "concepto": "Un catálogo ordenado muestra productos, variantes y disponibilidad sin confusión.",
+      "ejemplo": "Si una variante se agota, el sistema la marca y evita que el cliente compre algo que no hay.",
+      "beneficio": "Evitas errores, sobreventas y mensajes de ida y vuelta.",
+      "siguiente_paso": "¿Te muestro cómo se vería tu catálogo?",
+      "producto_relacionado": "Redmi Buds 6 Play",
+      "plan_sugerido": "Demo 45 min"
+    },
+    {
+      "id": "audio",
+      "tema": "audio",
+      "aliases": ["audio", "audífonos", "audifonos", "parlante", "sonido", "redmi buds"],
+      "concepto": "El audio adecuado mejora la experiencia de trabajo, música y llamadas.",
+      "ejemplo": "Unos audífonos con cancelación reducen el ruido de fondo en reuniones.",
+      "beneficio": "Escuchas mejor, te concentras más y proyectas una imagen profesional.",
+      "siguiente_paso": "¿Quieres ver variantes y precios?",
+      "producto_relacionado": "Redmi Buds 6 Play",
+      "plan_sugerido": "Asesoría 30 min"
+    },
+    {
+      "id": "wearables",
+      "tema": "wearables",
+      "aliases": ["wearable", "reloj inteligente", "smartwatch", "banda", "anillo inteligente"],
+      "concepto": "Los wearables te ayudan a medir actividad, descanso y hábitos sin interrumpir tu día.",
+      "ejemplo": "Un reloj puede avisarte cuándo moverte y cómo va tu recuperación.",
+      "beneficio": "Tomas mejores decisiones sobre tu energía y tu rutina.",
+      "siguiente_paso": "¿Quieres ver modelos y disponibilidad?",
+      "producto_relacionado": "Redmi Watch 6",
+      "plan_sugerido": "Asesoría 30 min"
+    },
+    {
+      "id": "hogar",
+      "tema": "hogar inteligente",
+      "aliases": ["hogar inteligente", "domótica", "domotica", "cámara", "camara", "sensor", "smart home"],
+      "concepto": "El hogar inteligente automatiza tareas pequeñas para que tu espacio sea más cómodo y seguro.",
+      "ejemplo": "Una cámara te avisa cuando detecta movimiento mientras no estás.",
+      "beneficio": "Ganas tranquilidad y control sin complicarte.",
+      "siguiente_paso": "¿Quieres ver qué solución encaja con tu espacio?",
+      "producto_relacionado": "Cam Mini",
+      "plan_sugerido": "Asesoría 30 min"
+    },
+    {
+      "id": "gaming",
+      "tema": "gaming",
+      "aliases": ["gaming", "videojuegos", "control", "teclado", "mouse", "monitor", "streaming"],
+      "concepto": "Un equipo de gaming equilibrado mejora precisión, comodidad y experiencia.",
+      "ejemplo": "Un mouse ligero y una buena silla cambian más de lo que parece en sesiones largas.",
+      "beneficio": "Juegas mejor, te cansas menos y cuidas tu setup.",
+      "siguiente_paso": "¿Quieres ver opciones para tu tipo de juego?",
+      "producto_relacionado": "Pad Pro",
+      "plan_sugerido": "Asesoría 30 min"
+    },
+    {
+      "id": "energia",
+      "tema": "energía y accesorios",
+      "aliases": ["energía", "energia", "cargador", "power bank", "cable", "adaptador", "usb-c"],
+      "concepto": "Los accesorios de energía correctos mantienen tus equipos listos y protegidos.",
+      "ejemplo": "Un cargador GaN compacto reemplaza varios cargadores en viajes.",
+      "beneficio": "Cargas más rápido, llevas menos peso y evitas quedarte sin batería.",
+      "siguiente_paso": "¿Quieres ver opciones según tu equipo?",
+      "producto_relacionado": "GaN 65W",
+      "plan_sugerido": "Asesoría 30 min"
+    },
+    {
+      "id": "stack",
+      "tema": "tecnología",
+      "aliases": ["tecnología", "tecnologia", "stack", "con qué hacen", "con que hacen", "qué usan", "que usan"],
+      "concepto": "Usamos tecnología web moderna: rápida, adaptable a móvil y con panel para editar.",
+      "ejemplo": "Cambias un precio y se actualiza al instante, sin depender de un programador.",
+      "beneficio": "Tu web se mantiene ágil, segura y bajo tu control.",
+      "siguiente_paso": "¿Quieres ver el panel en una Demo?",
+      "producto_relacionado": "",
+      "plan_sugerido": "Demo 45 min"
+    }
+  ]
+}

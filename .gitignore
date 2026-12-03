@@ -1,7 +1,6 @@
 node_modules/
 auth_info/
 .env
-package-lock.json
 .wwebjs_auth/
 .wwebjs_cache/
 .wpp-node-simple/
@@ -15,8 +14,15 @@ package-lock.json
 
 # Sensitive data (client info, conversations, credentials)
 contacts.json
-conversations.json
+conversations.json*
+conversations/
+media/
 database/call-log.json
 database/settings.json
 database/saved-contacts.json
 database/predefined-texts.json
+database/appointments.json
+database/scheduled-replies.json
+database/store/orders.json
+database/store/chat-drafts.json
+public/store/uploads/

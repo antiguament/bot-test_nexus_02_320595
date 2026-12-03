@@ -1,0 +1,163 @@
+{
+  "id": "prd_jbl_flip_7",
+  "sku": "NX-AU-JBLF7",
+  "slug": "jbl-flip-7",
+  "name": "JBL Flip 7",
+  "categoryId": "audio",
+  "brand": "JBL",
+  "price": 390000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Parlante Bluetooth portátil con AI Sound Boost, 35W RMS, IP68 resistente a caídas y hasta 16 horas de reproducción.",
+  "description": "El JBL Flip 7 lleva el sonido JBL Pro a cualquier parte. Su woofer de 45 × 80 mm y su tweeter de 16 mm con nuevo diseño de cúpula entregan graves más potentes y agudos nítidos incluso a máximo volumen, mientras la tecnología AI Sound Boost analiza la música en tiempo real para maximizar el rendimiento acústico con menos distorsión. Ofrece hasta 14 horas de reproducción y 2 horas adicionales con Playtime Boost. Es resistente al polvo, al agua y a las caídas con certificación IP68, y su sistema PushLock con correa y mosquetón intercambiables permite llevarlo donde quieras. Se conecta por Bluetooth 5.4, admite Auracast para enlazar varios parlantes, reproduce audio sin pérdidas por USB-C, se personaliza desde la app JBL Portable y está fabricado con 77 % de plástico reciclado posconsumo y tejido 100 % reciclado.",
+  "highlights": [
+    "Sonido JBL Pro con AI Sound Boost y menos distorsión",
+    "Woofer de 45 × 80 mm y tweeter de 16 mm para graves potentes y agudos nítidos",
+    "Hasta 14 horas de reproducción + 2 horas con Playtime Boost",
+    "Resistente al agua, al polvo y a las caídas con certificación IP68",
+    "Sistema PushLock con correa y mosquetón intercambiables incluidos",
+    "Auracast para emparejar varios parlantes JBL",
+    "Audio sin pérdidas por USB-C",
+    "Bluetooth 5.4 y app JBL Portable",
+    "Fabricado con plástico y tejido reciclados"
+  ],
+  "specs": [
+    {
+      "label": "Transductores",
+      "value": "Woofer 45 × 80 mm (1,75 × 3\") y tweeter 16 mm (0,6\")"
+    },
+    {
+      "label": "Potencia de salida",
+      "value": "25 W RMS (woofer) + 10 W RMS (tweeter)"
+    },
+    {
+      "label": "Respuesta de frecuencia",
+      "value": "60 Hz – 20 kHz"
+    },
+    {
+      "label": "Relación señal/ruido",
+      "value": "> 80 dB"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "5.4; perfiles A2DP 1.4 y AVRCP 1.6"
+    },
+    {
+      "label": "Modulación Bluetooth",
+      "value": "GFSK, π/4 DQPSK, 8DPSK"
+    },
+    {
+      "label": "Frecuencia del transmisor",
+      "value": "2400 MHz – 2483,5 MHz"
+    },
+    {
+      "label": "Potencia del transmisor",
+      "value": "≤ 14 dBm (EIRP)"
+    },
+    {
+      "label": "Batería",
+      "value": "Polímero de litio 17,28 Wh (3,6 V / 4800 mAh)"
+    },
+    {
+      "label": "Tiempo de carga",
+      "value": "2,5 horas (5 V/3 A)"
+    },
+    {
+      "label": "Autonomía",
+      "value": "Hasta 14 horas + 2 horas con Playtime Boost"
+    },
+    {
+      "label": "Resistencia",
+      "value": "IP68 (polvo y agua) y resistente a caídas de 1 m"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "182,5 × 69,5 × 71,5 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "560 g"
+    },
+    {
+      "label": "Temperatura máxima de operación",
+      "value": "45 °C"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "Parlante JBL Flip 7 ×1",
+    "Mosquetón ×1",
+    "Guía de inicio rápido ×1",
+    "Tarjeta de garantía y ficha de seguridad ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "JBLFLIP7",
+  "sourceUrl": "https://www.jbl.com.co/FLIP-7.html",
+  "images": [
+    "/store/img/products/jbl-flip-7/jbl-flip-7-main.png",
+    "/store/img/products/jbl-flip-7/jbl-flip-7-three-quarter.png",
+    "/store/img/products/jbl-flip-7/jbl-flip-7-back.png",
+    "/store/img/products/jbl-flip-7/jbl-flip-7-pushlock.png",
+    "/store/img/products/jbl-flip-7/jbl-flip-7-xray.png"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_jbl_flip_7_black",
+      "name": "Negro",
+      "sku": "NX-AU-JBLF7-BK",
+      "price": 390000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_flip_7_blue",
+      "name": "Azul",
+      "sku": "NX-AU-JBLF7-BL",
+      "price": 390000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_flip_7_red",
+      "name": "Rojo",
+      "sku": "NX-AU-JBLF7-RD",
+      "price": 390000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_flip_7_purple",
+      "name": "Morado",
+      "sku": "NX-AU-JBLF7-PR",
+      "price": 390000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_flip_7_pink",
+      "name": "Rosa",
+      "sku": "NX-AU-JBLF7-PK",
+      "price": 390000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_flip_7_turquoise",
+      "name": "Turquesa",
+      "sku": "NX-AU-JBLF7-TQ",
+      "price": 390000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_flip_7_squad",
+      "name": "Squad",
+      "sku": "NX-AU-JBLF7-SQ",
+      "price": 390000,
+      "stock": 10
+    }
+  ],
+  "featured": false,
+  "active": true,
+  "createdAt": "2026-11-24T06:05:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.709Z"
+}

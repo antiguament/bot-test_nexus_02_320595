@@ -1,0 +1,149 @@
+{
+  "id": "prd_realme_buds_t200_lite",
+  "sku": "NX-AU-RT200L",
+  "slug": "realme-buds-t200-lite",
+  "name": "realme Buds T200 Lite",
+  "categoryId": "audio",
+  "brand": "realme",
+  "price": 120000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Audífonos inalámbricos con driver de graves de 12.4 mm, hasta 48 horas de batería y Bluetooth 5.4.",
+  "description": "Los realme Buds T200 Lite combinan un driver dinámico de graves de 12.4 mm con un diseño in-ear liviano. Ofrecen hasta 48 horas de reproducción con el estuche, cancelación de ruido en llamadas con IA y micrófono cuádruple, modo de baja latencia y resistencia IPX4 para acompañarte durante todo el día.",
+  "highlights": [
+    "Driver dinámico de graves de 12.4 mm",
+    "Hasta 48 horas de reproducción con el estuche",
+    "Carga rápida: 10 minutos para 5 horas de música",
+    "Cuatro micrófonos con cancelación de ruido IA en llamadas",
+    "Bluetooth 5.4 con conexión dual a dos dispositivos",
+    "Modo de baja latencia para juegos y video",
+    "Resistencia al agua y sudor IPX4",
+    "Controles táctiles y app realme Link"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "Buds T200 Lite"
+    },
+    {
+      "label": "Tipo",
+      "value": "TWS in-ear"
+    },
+    {
+      "label": "Driver",
+      "value": "12.4 mm dinámico de graves"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "5.4"
+    },
+    {
+      "label": "Alcance",
+      "value": "10 m"
+    },
+    {
+      "label": "Códecs",
+      "value": "SBC / AAC"
+    },
+    {
+      "label": "Batería de los audífonos",
+      "value": "7 horas (50% de volumen, AAC)"
+    },
+    {
+      "label": "Batería con estuche",
+      "value": "Hasta 48 horas"
+    },
+    {
+      "label": "Carga rápida",
+      "value": "10 minutos para 5 horas"
+    },
+    {
+      "label": "Carga completa",
+      "value": "120 minutos por USB-C"
+    },
+    {
+      "label": "Micrófonos",
+      "value": "4 micrófonos con cancelación IA"
+    },
+    {
+      "label": "Conexión dual",
+      "value": "Sí"
+    },
+    {
+      "label": "Baja latencia",
+      "value": "Sí"
+    },
+    {
+      "label": "Resistencia al agua",
+      "value": "IPX4"
+    },
+    {
+      "label": "Aplicación",
+      "value": "realme Link"
+    },
+    {
+      "label": "Respuesta de frecuencia",
+      "value": "20 Hz – 20 kHz"
+    },
+    {
+      "label": "Impedancia",
+      "value": "32 Ω"
+    },
+    {
+      "label": "Colores",
+      "value": "Negro, Gris y Morado"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "realme Buds T200 Lite ×2 (izquierdo y derecho)",
+    "Estuche de carga ×1",
+    "Almohadillas talla S ×1 par",
+    "Almohadillas talla M ×1 par (preinstaladas)",
+    "Almohadillas talla L ×1 par",
+    "Cable USB-C ×1",
+    "Guía de usuario ×1",
+    "Tarjeta de garantía ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "Buds T200 Lite",
+  "sourceUrl": "https://www.realme.com/co/more-products/realme-buds-t200-lite",
+  "images": [
+    "/store/img/products/realme-buds-t200-lite/realme-buds-t200-lite-hero.jpg",
+    "/store/img/products/realme-buds-t200-lite/realme-buds-t200-lite-purple.jpg",
+    "/store/img/products/realme-buds-t200-lite/realme-buds-t200-lite-driver.jpg",
+    "/store/img/products/realme-buds-t200-lite/realme-buds-t200-lite-black.jpg",
+    "/store/img/products/realme-buds-t200-lite/realme-buds-t200-lite-bluetooth.jpg"
+  ],
+  "variants": [
+    {
+      "id": "prd_realme_buds_t200_lite_black",
+      "name": "Negro",
+      "sku": "NX-AU-RT200L-BK",
+      "price": 120000,
+      "stock": 10
+    },
+    {
+      "id": "prd_realme_buds_t200_lite_grey",
+      "name": "Gris",
+      "sku": "NX-AU-RT200L-GY",
+      "price": 120000,
+      "stock": 10
+    },
+    {
+      "id": "prd_realme_buds_t200_lite_purple",
+      "name": "Morado",
+      "sku": "NX-AU-RT200L-PP",
+      "price": 120000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-19T17:30:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.723Z"
+}

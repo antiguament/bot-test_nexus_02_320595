@@ -1,0 +1,147 @@
+{
+  "id": "prd_jbl_clip_5",
+  "sku": "NX-AU-JBLC5",
+  "slug": "jbl-clip-5",
+  "name": "JBL Clip 5",
+  "categoryId": "audio",
+  "brand": "JBL",
+  "price": 220000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Parlante Bluetooth ultraportátil de 7W con mosquetón integrado, IP67 y hasta 15 horas con Playtime Boost.",
+  "description": "El JBL Clip 5 es un parlante Bluetooth ultraportátil que cabe en una mano pero suena grande: su potente transductor de 45 mm y su radiador pasivo entregan sonido JBL Pro y graves contundentes. El mosquetón ancho y totalmente integrado permite engancharlo a la mochila, la bicicleta o el cinturón, para llevarlo a cualquier parte. Una sola carga ofrece hasta 12 horas de reproducción, y con Playtime Boost sumas hasta 3 horas más y un sonido más alto y nítido. Su certificación IP67 lo hace resistente al polvo y al agua, ideal para piscina, camping o playa. Se conecta por Bluetooth 5.3, admite conexión multipunto, Auracast para enlazar varios parlantes y la app JBL Portable para ajustar el sonido. Fabricado con materiales reciclados.",
+  "highlights": [
+    "Sonido JBL Pro ultraportátil con transductor de 45 mm y radiador pasivo",
+    "Mosquetón ancho y totalmente integrado para engancharlo a cualquier parte",
+    "Hasta 12 horas de reproducción + 3 horas extra con Playtime Boost",
+    "Resistente al polvo y al agua con certificación IP67",
+    "Conexión de varios parlantes con Auracast",
+    "Aplicación JBL Portable para personalizar el sonido",
+    "Bluetooth 5.3 con conexión multipunto",
+    "Fabricado con materiales reciclados"
+  ],
+  "specs": [
+    {
+      "label": "Transductor",
+      "value": "45 mm (1,75\")"
+    },
+    {
+      "label": "Potencia de salida",
+      "value": "7 W RMS"
+    },
+    {
+      "label": "Respuesta de frecuencia",
+      "value": "95 Hz – 20 kHz"
+    },
+    {
+      "label": "Relación señal/ruido",
+      "value": "> 85 dB"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "5.3; perfiles A2DP 1.4 y AVRCP 1.6"
+    },
+    {
+      "label": "Modulación Bluetooth",
+      "value": "GFSK, π/4 DQPSK, 8DPSK"
+    },
+    {
+      "label": "Frecuencia del transmisor",
+      "value": "2400 MHz – 2483,5 MHz"
+    },
+    {
+      "label": "Potencia del transmisor",
+      "value": "≤ 10 dBm (EIRP)"
+    },
+    {
+      "label": "Batería",
+      "value": "Polímero de litio 5,32 Wh (3,8 V / 1400 mAh)"
+    },
+    {
+      "label": "Tiempo de carga",
+      "value": "3 horas (entrada 5 V/1 A)"
+    },
+    {
+      "label": "Autonomía",
+      "value": "Hasta 12 horas + 3 horas con Playtime Boost"
+    },
+    {
+      "label": "Resistencia",
+      "value": "IP67 (polvo y agua)"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "86,3 × 134,5 × 46 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "285 g"
+    },
+    {
+      "label": "Temperatura máxima de operación",
+      "value": "45 °C"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "Parlante JBL Clip 5 ×1",
+    "Cable de carga USB-C ×1",
+    "Guía de inicio rápido ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "JBLCLIP5",
+  "sourceUrl": "https://www.jbl.com.co/CLIP-5.html",
+  "images": [
+    "/store/img/products/jbl-clip-5/jbl-clip-5-main.png",
+    "/store/img/products/jbl-clip-5/jbl-clip-5-three-quarter.png",
+    "/store/img/products/jbl-clip-5/jbl-clip-5-back.png",
+    "/store/img/products/jbl-clip-5/jbl-clip-5-xray.png",
+    "/store/img/products/jbl-clip-5/jbl-clip-5-lifestyle.png"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_jbl_clip_5_black",
+      "name": "Negro",
+      "sku": "NX-AU-JBLC5-BK",
+      "price": 220000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_clip_5_blue",
+      "name": "Azul",
+      "sku": "NX-AU-JBLC5-BL",
+      "price": 220000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_clip_5_red",
+      "name": "Rojo",
+      "sku": "NX-AU-JBLC5-RD",
+      "price": 220000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_clip_5_purple",
+      "name": "Morado",
+      "sku": "NX-AU-JBLC5-PR",
+      "price": 220000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_clip_5_white",
+      "name": "Blanco",
+      "sku": "NX-AU-JBLC5-WH",
+      "price": 220000,
+      "stock": 10
+    }
+  ],
+  "featured": false,
+  "active": true,
+  "createdAt": "2026-11-24T05:40:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.708Z"
+}

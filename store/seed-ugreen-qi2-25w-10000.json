@@ -1,0 +1,129 @@
+{
+  "id": "prd_ugreen_qi2_25w_10000",
+  "sku": "NX-EN-UG65958",
+  "slug": "ugreen-power-bank-magnetico-qi2-25w",
+  "name": "UGREEN Power Bank Magnética 10.000mAh 25W Qi2.2",
+  "categoryId": "energia",
+  "brand": "UGREEN",
+  "price": 400000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Batería magnética de 10.000 mAh (36 Wh) con carga inalámbrica Qi 2.2 de 25W, cable-correa USB-C de 30W y pantalla LED.",
+  "description": "La UGREEN Power Bank Magnética 10.000mAh 25W Qi2.2 (modelo 65958) lleva la carga inalámbrica a la última generación. Su certificación Qi 2.2 ofrece hasta 25W, un 67 % más de potencia que el estándar anterior, cargando un iPhone 17 Pro Max al 50 % en aproximadamente 38 minutos. Integra un cable-correa USB-C reforzado de 30W que carga tus dispositivos y, a la vez, sirve como asa de muñeca para transportarla con seguridad. Su sistema magnético de 17 imanes N52 brinda una sujeción firme y una alineación precisa con el teléfono. La pantalla LED digital muestra el porcentaje de batería en tiempo real, y su carcasa PC+ABS de grado ignífugo V-0 con superficie anti-rayones resiste el uso diario. Incluye refrigeración inteligente (Thermal Guard) con disipador metálico y 13 niveles de protección, más detección de objetos extraños (FOD). Compatible con iPhone 17/16/15/14/13/12, Samsung Galaxy S25/S24 y cualquier smartphone con carga inalámbrica Qi. La batería no incluye cargador de pared; para una recarga óptima en ~2,5 horas se recomienda un adaptador USB-C de 30W.",
+  "highlights": [
+    "Carga inalámbrica magnética de 25W con certificación Qi 2.2",
+    "Cable-correa USB-C integrado de 30W que también sirve como asa de muñeca",
+    "Capacidad de 10.000 mAh / 36 Wh para hasta dos cargas completas",
+    "Pantalla LED digital con porcentaje de batería en tiempo real",
+    "17 imanes N52 para una sujeción firme y alineación precisa",
+    "Carga hasta 3 dispositivos a la vez (2 USB-C + 1 inalámbrico)",
+    "Carcasa PC+ABS ignífuga V-0 y superficie anti-rayones",
+    "Refrigeración inteligente con disipador metálico y 13 niveles de protección",
+    "Detección de objetos extraños (FOD)",
+    "Compatible con iPhone 12–17, Samsung Galaxy S25/S24 y Android con Qi"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "65958"
+    },
+    {
+      "label": "Tipo",
+      "value": "Batería portátil magnética con cable integrado"
+    },
+    {
+      "label": "Capacidad",
+      "value": "10.000 mAh / 36 Wh"
+    },
+    {
+      "label": "Carga inalámbrica",
+      "value": "Qi 2.2 certificada, 25W máx. (BPP 5W, EPP 7.5W, MPP 15W, MPP 25W)"
+    },
+    {
+      "label": "Entrada USB-C",
+      "value": "5V/3A, 9V/3A, 12V/2.5A, 15V/2A — 30W máx."
+    },
+    {
+      "label": "Salida con cable",
+      "value": "5V/3A, 9V/3A, 10V/2.25A, 12V/2.5A, 15V/2A, 20V/1.5A — 30W máx.; PPS 5–11V/3A"
+    },
+    {
+      "label": "Puertos",
+      "value": "Cable USB-C integrado + puerto USB-C"
+    },
+    {
+      "label": "Recarga",
+      "value": "Aproximadamente 2,5 horas con cargador USB-C de 30W (no incluido)"
+    },
+    {
+      "label": "Protocolos",
+      "value": "Entrada: PD3.0/PD2.0/QC/FCP/AFC/Apple 2.4A/BC1.2 — Salida: UFCS 33W, PD3.0/PD2.0, QC3.0/QC2.0, PPS, SCP, FCP, AFC, Apple 2.4A, BC1.2"
+    },
+    {
+      "label": "Sistema magnético",
+      "value": "17 imanes N52, ~8 N de fuerza de atracción"
+    },
+    {
+      "label": "Pantalla",
+      "value": "LED digital blanca con porcentaje de batería"
+    },
+    {
+      "label": "Seguridad",
+      "value": "13 niveles de protección + detección de objetos extraños (FOD); Thermal Guard 200 comprobaciones/s"
+    },
+    {
+      "label": "Material",
+      "value": "PC + ABS ignífugo V-0 con superficie anti-rayones"
+    },
+    {
+      "label": "Cable integrado",
+      "value": "USB-C reforzado, más de 10.000 flexiones"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "110,8 × 70 × 21 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 254 g"
+    },
+    {
+      "label": "Color",
+      "value": "Plateado"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "Batería UGREEN Power Bank Qi 2.2 10.000mAh ×1",
+    "Cable USB-C integrado ×1",
+    "Guía de inicio rápido ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "65958",
+  "sourceUrl": "https://ugreencolombia.com/products/power-bank-magentica-10-000mah-25w-qi2-2",
+  "images": [
+    "/store/img/products/ugreen-power-bank-magnetico-qi2-25w/ugreen-qi2-25w-main.webp",
+    "/store/img/products/ugreen-power-bank-magnetico-qi2-25w/ugreen-qi2-25w-charging.webp",
+    "/store/img/products/ugreen-power-bank-magnetico-qi2-25w/ugreen-qi2-25w-three-devices.webp",
+    "/store/img/products/ugreen-power-bank-magnetico-qi2-25w/ugreen-qi2-25w-strap.webp",
+    "/store/img/products/ugreen-power-bank-magnetico-qi2-25w/ugreen-qi2-25w-magnets.webp"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_ugreen_qi2_25w_10000_silver",
+      "name": "Plateado",
+      "sku": "NX-EN-UG65958-SV",
+      "price": 400000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T21:00:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.739Z"
+}

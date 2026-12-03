@@ -1,0 +1,192 @@
+{
+  "id": "prd_google_pixel_watch_5",
+  "sku": "NX-WE-GPW5",
+  "slug": "google-pixel-watch-5",
+  "name": "Google Pixel Watch 5",
+  "categoryId": "wearables",
+  "brand": "GOOGLE",
+  "price": 2200000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Smartwatch con Gemini, pantalla Actua 360 LTPO de hasta 3.000 nits, GPS de doble frecuencia, ECG, LTE eSIM y SOS por satélite en 41 y 45 mm.",
+  "description": "El Google Pixel Watch 5 combina diseño ligero y salud avanzada en dos tamaños, 41 y 45 mm. Su pantalla Actua 360 AMOLED LTPO alcanza hasta 3.000 nits, se adapta de 1 a 60 Hz y está protegida por Gorilla Glass 5 en 3D. La caja de aluminio 100 % reciclado pesa 31 g en 41 mm y 36,7 g en 45 mm, sin correa. Integra Gemini para ayuda personalizada, Snapdragon W5 Gen 2, Wear OS 7.0 y 64 GB de almacenamiento. Ofrece LTE eSIM, SOS por satélite, GPS de doble frecuencia, NFC, UWB, ECG, SpO2, temperatura cutánea, cEDA y detección de ausencia de pulso. La batería dura hasta 30 h (41 mm) o 40 h (45 mm) con AOD, y 48/72 h en ahorro, con carga rápida al 50 % en unos 15 minutos. Resistencia 5ATM e IP68. Incluye 3 meses de Google Health Premium.",
+  "highlights": [
+    "Dos tamaños: 41 mm (31 g) y 45 mm (36,7 g), con caja de aluminio 100 % reciclado",
+    "Pantalla Actua 360 AMOLED LTPO de 320 ppp y hasta 3.000 nits, adaptativa de 1 a 60 Hz",
+    "Cristal Corning Gorilla Glass 5 en 3D y resistencia al agua 5ATM + IP68",
+    "Gemini integrado y un 20 % más de rendimiento con Snapdragon W5 Gen 2",
+    "SOS por satélite y LTE eSIM para emergencias y llamadas sin teléfono",
+    "GPS de doble frecuencia, NFC, UWB y 64 GB de almacenamiento",
+    "ECG, SpO2, temperatura cutánea, cEDA y detección de ausencia de pulso",
+    "Tendencias de presión arterial y signos de resistencia a la insulina",
+    "Hasta 30 h (41 mm) o 40 h (45 mm) con AOD; 48/72 h en ahorro",
+    "Carga rápida: 15 min para el 50 %; 3 meses de Google Health Premium"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "Google Pixel Watch 5 (41 mm y 45 mm)"
+    },
+    {
+      "label": "Tipo",
+      "value": "Smartwatch con Wear OS, LTE y salud avanzada"
+    },
+    {
+      "label": "Pantalla",
+      "value": "Actua 360 AMOLED LTPO, 320 ppp, DCI-P3, hasta 3.000 nits, mínimo 1 nit, adaptativa 1-60 Hz y AOD"
+    },
+    {
+      "label": "Protección",
+      "value": "Corning Gorilla Glass 5 en 3D a medida"
+    },
+    {
+      "label": "Tamaño",
+      "value": "41 mm y 45 mm; altura de 12,3 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "31,0 g (41 mm) y 36,7 g (45 mm), sin correa"
+    },
+    {
+      "label": "Caja",
+      "value": "Aluminio 100 % reciclado"
+    },
+    {
+      "label": "Acabados",
+      "value": "Negro mate, plata pulida, pirita satinada y oro champagne; correas obsidiana, gris niebla, verde oliva y arenisca"
+    },
+    {
+      "label": "Correa",
+      "value": "Correa deportiva de 2.ª generación de HNBR, tallas pequeña y grande"
+    },
+    {
+      "label": "Batería",
+      "value": "332 mAh (41 mm) y 465 mAh (45 mm); hasta 30/40 h con AOD y 48/72 h en ahorro"
+    },
+    {
+      "label": "Carga",
+      "value": "Base de carga rápida; 15 min al 50 %, 25/30 min al 80 % y 45/60 min al 100 %"
+    },
+    {
+      "label": "Chip",
+      "value": "Qualcomm Snapdragon W5 Gen 2 Accelerated con coprocesador Cortex-M55"
+    },
+    {
+      "label": "Sistema",
+      "value": "Wear OS 7.0"
+    },
+    {
+      "label": "Almacenamiento",
+      "value": "eMMC de 64 GB"
+    },
+    {
+      "label": "Sensores",
+      "value": "ECG, SpO2 rojo/IR, frecuencia cardiaca multirruta, acelerómetro, giroscopio, luz ambiental, cEDA, temperatura cutánea, barómetro, magnetómetro, brújula y altímetro"
+    },
+    {
+      "label": "Posicionamiento",
+      "value": "GPS de doble frecuencia con GPS, Galileo, GLONASS, BeiDou y QZSS"
+    },
+    {
+      "label": "Conectividad",
+      "value": "4G LTE y UMTS, Bluetooth 6.0, Wi-Fi 802.11a/b/g/n/ac/ax 2,4/5 GHz, NFC, UWB y SOS por satélite"
+    },
+    {
+      "label": "Audio",
+      "value": "Micrófono y altavoz integrados"
+    },
+    {
+      "label": "Interacción",
+      "value": "Gestos con una mano, botón lateral, corona háptica y vibración premium de 3.ª generación"
+    },
+    {
+      "label": "Resistencia",
+      "value": "5ATM e IP68"
+    },
+    {
+      "label": "Salud",
+      "value": "Tendencias de presión arterial, signos de resistencia a la insulina, detección de ausencia de pulso, ECG, SpO2, sueño, estrés, temperatura y cEDA"
+    },
+    {
+      "label": "Compatibilidad",
+      "value": "Android 12.0 o posterior, cuenta de Google y app Google Pixel Watch"
+    },
+    {
+      "label": "Sostenibilidad",
+      "value": "Carcasa de aluminio 100 % reciclado, cobalto 100 % reciclado en la batería y embalaje 100 % sin plástico"
+    }
+  ],
+  "boxContents": [
+    "Google Pixel Watch 5 ×1",
+    "Correa deportiva de 2.ª generación en talla pequeña y grande ×2",
+    "Base de carga rápida de Google Pixel Watch ×1",
+    "Guía de inicio rápido ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "Pixel Watch 5",
+  "sourceUrl": "https://store.google.com/es/product/pixel_watch_5?hl=es",
+  "images": [
+    "/store/img/products/google-pixel-watch-5/google-pixel-watch-5-obsidian.png",
+    "/store/img/products/google-pixel-watch-5/google-pixel-watch-5-fog.png",
+    "/store/img/products/google-pixel-watch-5/google-pixel-watch-5-olive.png",
+    "/store/img/products/google-pixel-watch-5/google-pixel-watch-5-canyon.png",
+    "/store/img/products/google-pixel-watch-5/google-pixel-watch-5-charging.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_google_pixel_watch_5_41_obsidian",
+      "name": "41 mm · Obsidiana",
+      "sku": "NX-WE-GPW5-41-OB",
+      "price": 2200000,
+      "stock": 10
+    },
+    {
+      "id": "prd_google_pixel_watch_5_41_fog",
+      "name": "41 mm · Gris niebla",
+      "sku": "NX-WE-GPW5-41-FG",
+      "price": 2200000,
+      "stock": 10
+    },
+    {
+      "id": "prd_google_pixel_watch_5_41_olive",
+      "name": "41 mm · Verde oliva",
+      "sku": "NX-WE-GPW5-41-OL",
+      "price": 2200000,
+      "stock": 10
+    },
+    {
+      "id": "prd_google_pixel_watch_5_41_gold",
+      "name": "41 mm · Oro champagne",
+      "sku": "NX-WE-GPW5-41-GD",
+      "price": 2200000,
+      "stock": 10
+    },
+    {
+      "id": "prd_google_pixel_watch_5_45_obsidian",
+      "name": "45 mm · Obsidiana",
+      "sku": "NX-WE-GPW5-45-OB",
+      "price": 2200000,
+      "stock": 10
+    },
+    {
+      "id": "prd_google_pixel_watch_5_45_fog",
+      "name": "45 mm · Gris niebla",
+      "sku": "NX-WE-GPW5-45-FG",
+      "price": 2200000,
+      "stock": 10
+    },
+    {
+      "id": "prd_google_pixel_watch_5_45_olive",
+      "name": "45 mm · Verde oliva",
+      "sku": "NX-WE-GPW5-45-OL",
+      "price": 2200000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-21T19:40:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.697Z"
+}

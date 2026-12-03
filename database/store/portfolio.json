@@ -1,0 +1,100 @@
+{
+  "title": "Diseños que ya están funcionando",
+  "subtitle": "Ejemplos reales de páginas web por tipo de negocio. Ábrelos y mira cómo se ven.",
+  "groups": [
+    {
+      "id": "restaurantes",
+      "name": "Restaurantes",
+      "items": [
+        {
+          "label": "Sabores del Rolo",
+          "url": "https://saboresdelrolo.com/"
+        },
+        {
+          "label": "Restaurante demo",
+          "url": "https://software.n1nexus.com/restaurante.php",
+          "labelEn": "Restaurant demo"
+        }
+      ],
+      "nameEn": "Restaurants"
+    },
+    {
+      "id": "domicilios",
+      "name": "Domicilios",
+      "items": [
+        {
+          "label": "Domi San Carlos",
+          "url": "https://domisancarlos.com/"
+        }
+      ],
+      "nameEn": "Food delivery"
+    },
+    {
+      "id": "barberia",
+      "name": "Barberías y belleza",
+      "items": [
+        {
+          "label": "Barbería",
+          "url": "https://software.n1nexus.com/barberia.php",
+          "labelEn": "Barbershop"
+        },
+        {
+          "label": "Belleza",
+          "url": "https://software.n1nexus.com/belleza.php",
+          "labelEn": "Beauty"
+        }
+      ],
+      "nameEn": "Barbershops & beauty"
+    },
+    {
+      "id": "tecnologia",
+      "name": "Tecnología",
+      "items": [
+        {
+          "label": "Tecnología",
+          "url": "https://software.n1nexus.com/tecnologia.php",
+          "labelEn": "Technology"
+        }
+      ],
+      "nameEn": "Technology"
+    },
+    {
+      "id": "moda",
+      "name": "Moda",
+      "items": [
+        {
+          "label": "Moda",
+          "url": "https://software.n1nexus.com/moda.php",
+          "labelEn": "Fashion"
+        }
+      ],
+      "nameEn": "Fashion"
+    },
+    {
+      "id": "viveres",
+      "name": "Víveres",
+      "items": [
+        {
+          "label": "Víveres",
+          "url": "https://software.n1nexus.com/viveres.php",
+          "labelEn": "Groceries"
+        }
+      ],
+      "nameEn": "Groceries"
+    },
+    {
+      "id": "portafolios",
+      "name": "Portafolios",
+      "items": [
+        {
+          "label": "Tatuajes",
+          "url": "https://software.n1nexus.com/tatuajes.php",
+          "labelEn": "Tattoos"
+        }
+      ],
+      "nameEn": "Portfolios"
+    }
+  ],
+  "titleEn": "Designs already working",
+  "subtitleEn": "Real website examples by type of business. Open them and see how they look."
+}

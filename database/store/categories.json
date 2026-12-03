@@ -1,0 +1,93 @@
+[
+  {
+    "id": "audio",
+    "code": "AU",
+    "name": "Audio",
+    "description": "Sonido envolvente y equipos para escuchar cada detalle.",
+    "accent": "#d9ff57",
+    "order": 1,
+    "active": true,
+    "image": "/store/img/categories/audio.jpg",
+    "slug": "audio",
+    "nameEn": "Audio",
+    "descriptionEn": "Immersive sound and gear to hear every detail."
+  },
+  {
+    "id": "wearables",
+    "code": "WE",
+    "name": "Wearables",
+    "description": "Tecnología que acompaña tu ritmo sin estorbarte.",
+    "accent": "#8ed8ff",
+    "order": 2,
+    "active": true,
+    "image": "/store/img/categories/wearables.jpg",
+    "slug": "wearables",
+    "nameEn": "Wearables",
+    "descriptionEn": "Technology that keeps up with your pace without getting in the way."
+  },
+  {
+    "id": "hogar",
+    "code": "HO",
+    "name": "Hogar inteligente",
+    "description": "Automatiza tu espacio con piezas discretas y útiles.",
+    "accent": "#ffb56b",
+    "order": 3,
+    "active": false,
+    "image": "",
+    "slug": "hogar-inteligente",
+    "nameEn": "Smart home",
+    "descriptionEn": "Automate your space with discreet, useful pieces."
+  },
+  {
+    "id": "gaming",
+    "code": "GA",
+    "name": "Gaming",
+    "description": "Equipos precisos para jugar, crear y transmitir.",
+    "accent": "#d3a6ff",
+    "order": 4,
+    "active": false,
+    "image": "",
+    "slug": "gaming",
+    "nameEn": "Gaming",
+    "descriptionEn": "Precise gear to play, create and stream."
+  },
+  {
+    "id": "energia",
+    "code": "EN",
+    "name": "Energía y accesorios",
+    "description": "Carga, conecta y mantén todo listo para seguir.",
+    "accent": "#7dffc4",
+    "order": 5,
+    "active": true,
+    "image": "/store/img/categories/energia.jpg",
+    "slug": "energia-y-accesorios",
+    "nameEn": "Power & accessories",
+    "descriptionEn": "Charge, connect and keep everything ready to go."
+  },
+  {
+    "id": "camaras",
+    "code": "CA",
+    "name": "Cámaras de acción",
+    "description": "Captura cada aventura con imagen estable y resistencia al agua.",
+    "accent": "#ff8a5c",
+    "order": 6,
+    "active": true,
+    "image": "/store/img/categories/camaras.jpg",
+    "slug": "camaras",
+    "nameEn": "Action cameras",
+    "descriptionEn": "Capture every adventure with stable image and water resistance."
+  },
+  {
+    "id": "software",
+    "code": "SW",
+    "name": "Software",
+    "description": "Planes de hosting, dominio y desarrollo web para lanzar tu proyecto.",
+    "accent": "#9db4ff",
+    "order": 7,
+    "active": true,
+    "image": "/store/img/categories/software.jpg",
+    "slug": "software",
+    "nameEn": "Software",
+    "descriptionEn": "Hosting, domain and web development plans to launch your project."
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "id": "prd_jbl_go_5",
+  "sku": "NX-AU-JBLGO5",
+  "slug": "jbl-go-5",
+  "name": "JBL Go 5",
+  "categoryId": "audio",
+  "brand": "JBL",
+  "price": 220000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Altavoz Bluetooth ultraportátil de 4,8 W RMS con sonido JBL, iluminación ambiental, IP68, AirTouch y hasta 10 horas con Playtime Boost.",
+  "description": "El JBL Go 5 lleva el sonido JBL a un formato ultraportátil de 230 g. Su transductor de 45 mm y 4,8 W RMS ofrecen graves profundos y un volumen superior al de su predecesor, mientras que la iluminación ambiental del borde añade efectos visuales para encendido, emparejamiento, batería baja y Auracast. Disfruta hasta 8 horas de reproducción y 2 horas adicionales con Playtime Boost. Su resistencia IP68 al agua y al polvo, junto con la protección ante caídas, lo acompañan en exteriores. Incluye Bluetooth 6.0, audio USB-C sin pérdidas, AirTouch para estéreo instantáneo, Auracast, la app JBL Portable y compatibilidad con JBL EasySing Mic Mini. Fabricado con plástico reciclado, sin PVC y con embalaje de papel FSC. Disponible en Negro, Azul y Rojo.",
+  "highlights": [
+    "Sonido JBL con transductor de 45 mm y 4,8 W RMS",
+    "Respuesta de frecuencia de 87 Hz a 20 kHz y relación señal/ruido >85 dB",
+    "Hasta 8 horas de batería más 2 horas con Playtime Boost",
+    "Carga completa en aproximadamente 3 horas por USB-C",
+    "Bluetooth 6.0 con SBC, AAC y LC3",
+    "Audio USB-C sin pérdidas para contenido compatible",
+    "Resistencia IP68 al agua y al polvo, más protección ante caídas",
+    "AirTouch para emparejamiento estéreo instantáneo y Auracast",
+    "Iluminación ambiental y ecualizador de 7 bandas en JBL Portable",
+    "Fabricado con plástico reciclado, sin PVC y embalaje FSC"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "JBL Go 5"
+    },
+    {
+      "label": "Tipo",
+      "value": "Altavoz Bluetooth ultraportátil"
+    },
+    {
+      "label": "Colores",
+      "value": "Negro, Azul y Rojo"
+    },
+    {
+      "label": "Potencia de salida",
+      "value": "4,8 W RMS"
+    },
+    {
+      "label": "Transductor",
+      "value": "45 mm / 1,75\""
+    },
+    {
+      "label": "Respuesta de frecuencia",
+      "value": "87 Hz a 20 kHz (-6 dB)"
+    },
+    {
+      "label": "Relación señal/ruido",
+      "value": ">85 dB"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "101 × 77,4 × 43 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "0,23 kg"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "6.0"
+    },
+    {
+      "label": "Perfiles",
+      "value": "A2DP V1.4 y AVRCP V1.6"
+    },
+    {
+      "label": "Frecuencia Bluetooth",
+      "value": "2,4 a 2,4835 GHz"
+    },
+    {
+      "label": "Modulación",
+      "value": "GFSK, π/4 DQPSK y 8DPSK"
+    },
+    {
+      "label": "Potencia Bluetooth",
+      "value": "≤16 dBm (EIRP)"
+    },
+    {
+      "label": "Formatos",
+      "value": "SBC, AAC y LC3"
+    },
+    {
+      "label": "Batería",
+      "value": "Li-ion de 3,85 Wh (equivalente a 3,85 V / 1000 mAh)"
+    },
+    {
+      "label": "Autonomía",
+      "value": "Hasta 8 horas; 10 horas con Playtime Boost"
+    },
+    {
+      "label": "Carga",
+      "value": "USB-C, 5 V ⎓ 1 A; aproximadamente 3 horas"
+    },
+    {
+      "label": "Resistencia",
+      "value": "IP68 al polvo y al agua; resistente a caídas"
+    },
+    {
+      "label": "Funciones",
+      "value": "AirTouch, Auracast, Playtime Boost, iluminación ambiental y app JBL Portable"
+    },
+    {
+      "label": "Puerto",
+      "value": "USB-C con audio sin pérdidas"
+    },
+    {
+      "label": "Sostenibilidad",
+      "value": "Plástico reciclado, sin PVC y embalaje de papel con certificación FSC"
+    },
+    {
+      "label": "Compatible con",
+      "value": "JBL EasySing Mic Mini (se vende por separado)"
+    }
+  ],
+  "boxContents": [
+    "Altavoz JBL Go 5 ×1",
+    "Guía de inicio rápido ×1",
+    "Tarjeta de garantía y ficha de seguridad ×1",
+    "Cable USB no incluido"
+  ],
+  "warranty": "12 meses",
+  "model": "JBL Go 5",
+  "sourceUrl": "https://www.jbl.com.co/GO-5.html",
+  "images": [
+    "/store/img/products/jbl-go-5/jbl-go-5-main.jpg",
+    "/store/img/products/jbl-go-5/jbl-go-5-black.jpg",
+    "/store/img/products/jbl-go-5/jbl-go-5-colors.jpg",
+    "/store/img/products/jbl-go-5/jbl-go-5-lifestyle.jpg",
+    "/store/img/products/jbl-go-5/jbl-go-5-red.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_jbl_go_5_black",
+      "name": "Negro",
+      "sku": "NX-AU-JBLGO5-BK",
+      "price": 220000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_go_5_blue",
+      "name": "Azul",
+      "sku": "NX-AU-JBLGO5-BL",
+      "price": 220000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_go_5_red",
+      "name": "Rojo",
+      "sku": "NX-AU-JBLGO5-RD",
+      "price": 220000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T14:00:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.711Z"
+}

@@ -1,0 +1,144 @@
+{
+  "id": "prd_redmi_20000mah_fast_charge",
+  "sku": "NX-EN-RD20K",
+  "slug": "redmi-20000mah-fast-charge",
+  "name": "Redmi 20000mAh Fast Charge Power Bank",
+  "categoryId": "energia",
+  "brand": "Redmi",
+  "price": 130000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Batería portátil de 20.000 mAh (74 Wh) con carga rápida bidireccional de 18W, dos salidas USB-A y entradas USB-C y Micro-USB.",
+  "description": "La Redmi 20000mAh Fast Charge Power Bank (modelo PB200LZM) ofrece una gran capacidad de 20.000 mAh (74 Wh) con batería de polímero de iones de litio de alta densidad y un controlador USB inteligente incorporado. Es compatible con la mayoría de teléfonos y dispositivos digitales: su capacidad alcanza para cargar cuatro Mi 9 por completo y aún quedar con energía. Su carga rápida bidireccional de 18W agiliza tanto la recarga de tus dispositivos como la de la propia batería. Cuenta con dos salidas USB-A, cada una de hasta 18W por separado (salida combinada de 5.1V/3.6A), y dos entradas, USB-C y Micro-USB, para recargarla con el cable que tengas a mano. Sus circuitos de alta precisión brindan múltiples protecciones: sobrecarga, sobredescarga, sobrecalentamiento, cortocircuitos y más. También admite el modo de carga de baja corriente de 2 horas para audífonos Bluetooth y smart bands. Con capacidad inferior a 100 Wh, cumple los estándares de aviación para llevarla de viaje. Disponible en Negro y Blanco.",
+  "highlights": [
+    "Capacidad de 20.000 mAh (74 Wh) para cargar 4 teléfonos completos",
+    "Carga rápida bidireccional de 18W",
+    "Dos salidas USB-A de hasta 18W cada una (5.1V/3.6A combinado)",
+    "Dos entradas: USB-C y Micro-USB",
+    "Batería de polímero de iones de litio de alta densidad",
+    "Múltiples protecciones de seguridad",
+    "Modo de carga de baja corriente de 2 horas para audífonos y smart bands",
+    "Apta para viajes en avión (menos de 100 Wh)",
+    "Recarga completa en ~7,5 h con cargador de 9V/2A o 12V/1,5A",
+    "Diseño compacto de 154 × 73,6 × 27,3 mm"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "PB200LZM"
+    },
+    {
+      "label": "Tipo",
+      "value": "Batería portátil de alta capacidad"
+    },
+    {
+      "label": "Capacidad",
+      "value": "20.000 mAh / 74 Wh / 3,7 V"
+    },
+    {
+      "label": "Capacidad nominal",
+      "value": "12.000 mAh (5.1 V / 3.6 A)"
+    },
+    {
+      "label": "Batería",
+      "value": "Polímero de iones de litio"
+    },
+    {
+      "label": "Potencia de carga",
+      "value": "18W (bidireccional)"
+    },
+    {
+      "label": "Salidas",
+      "value": "2 × USB-A"
+    },
+    {
+      "label": "Salida un puerto",
+      "value": "5.1 V=2.4 A / 9 V=2 A máx. / 12 V=1.5 A máx."
+    },
+    {
+      "label": "Salida dos puertos",
+      "value": "5.1 V=3.6 A"
+    },
+    {
+      "label": "Entradas",
+      "value": "Micro-USB / USB-C"
+    },
+    {
+      "label": "Entrada",
+      "value": "5 V=2.1 A / 9 V=2.1 A / 12 V=1.5 A"
+    },
+    {
+      "label": "Tiempo de recarga",
+      "value": "~7,5 h (9V/2A o 12V/1.5A) / ~10,6 h (5V/2A)"
+    },
+    {
+      "label": "Carga de baja corriente",
+      "value": "2 horas para audífonos Bluetooth y smart bands"
+    },
+    {
+      "label": "Carga de teléfonos",
+      "value": "Redmi Note 7 (3.5 veces), Redmi K20 (3.5 veces), Mi 9 (4.5 veces), iPhone XS (4.7 veces)"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "154 × 73,6 × 27,3 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 447 g"
+    },
+    {
+      "label": "Color",
+      "value": "Negro y Blanco"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    },
+    {
+      "label": "Apto para avión",
+      "value": "Sí (menos de 100 Wh)"
+    },
+    {
+      "label": "Cable incluido",
+      "value": "Cable de carga (Micro-USB)"
+    }
+  ],
+  "boxContents": [
+    "Batería Redmi 20000mAh ×1",
+    "Cable de carga ×1",
+    "Manual de instrucciones ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "PB200LZM",
+  "sourceUrl": "https://www.mi.com/co/product/20000mah-redmi-fast-charge-power-bank/",
+  "images": [
+    "/store/img/products/redmi-20000mah-fast-charge/redmi-20000mah-main.png",
+    "/store/img/products/redmi-20000mah-fast-charge/redmi-20000mah-black.jpg",
+    "/store/img/products/redmi-20000mah-fast-charge/redmi-20000mah-dual-output.jpg",
+    "/store/img/products/redmi-20000mah-fast-charge/redmi-20000mah-internal.jpg",
+    "/store/img/products/redmi-20000mah-fast-charge/redmi-20000mah-lifestyle.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_redmi_20000mah_fast_charge_black",
+      "name": "Negro",
+      "sku": "NX-EN-RD20K-BK",
+      "price": 130000,
+      "stock": 10
+    },
+    {
+      "id": "prd_redmi_20000mah_fast_charge_white",
+      "name": "Blanco",
+      "sku": "NX-EN-RD20K-WH",
+      "price": 130000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T20:00:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.724Z"
+}

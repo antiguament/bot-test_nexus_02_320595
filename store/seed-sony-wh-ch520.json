@@ -1,0 +1,164 @@
+{
+  "id": "prd_sony_wh_ch520",
+  "sku": "NX-AU-WHCH520",
+  "slug": "sony-wh-ch520",
+  "name": "Sony WH-CH520",
+  "categoryId": "audio",
+  "brand": "SONY",
+  "price": 180000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Audífonos inalámbricos on-ear con hasta 50 horas de batería, DSEE, Bluetooth 5.2, conexión multipunto, micrófono y carga rápida USB-C.",
+  "description": "Los Sony WH-CH520 son audífonos inalámbricos on-ear con un diseño ligero de 147 g, diadema ajustable, almohadillas suaves y auriculares giratorios. Su batería ofrece hasta 50 horas de reproducción con AAC y 45 horas con SBC; una carga rápida de 3 minutos entrega 1,5 horas de música y 10 minutos entregan 5,5 horas. Incluyen DSEE para restaurar los detalles del audio comprimido, Bluetooth 5.2, conexión multipunto para dos dispositivos, micrófono integrado para llamadas y controles en la almohadilla. La app Sony | Sound Connect permite ajustar el ecualizador y personalizar el sonido. Disponibles en Rosa, Amarillo, Azul, Beige, Blanco y Negro.",
+  "highlights": [
+    "Hasta 50 horas de música con AAC y 45 horas con SBC",
+    "Carga rápida USB-C: 3 minutos para 1,5 horas y 10 minutos para 5,5 horas",
+    "Carga completa en aproximadamente 3 horas",
+    "DSEE restaura los detalles que se pierden en la compresión",
+    "Bluetooth 5.2 con SBC, AAC y conexión multipunto",
+    "Driver de 30 mm y respuesta de 20 Hz a 20 kHz",
+    "Diseño on-ear de 147 g con diadema ajustable y auriculares giratorios",
+    "Micrófono integrado para llamadas manos libres y asistente de voz",
+    "Ecualizador y personalización desde Sony | Sound Connect",
+    "Disponibles en Rosa, Amarillo, Azul, Beige, Blanco y Negro"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "WH-CH520 / YY2958"
+    },
+    {
+      "label": "Tipo",
+      "value": "Audífonos on-ear cerrados inalámbricos"
+    },
+    {
+      "label": "Colores",
+      "value": "Rosa, Amarillo, Azul, Beige, Blanco y Negro"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 147 g"
+    },
+    {
+      "label": "Driver",
+      "value": "30 mm"
+    },
+    {
+      "label": "Respuesta de frecuencia",
+      "value": "20 Hz a 20.000 Hz (muestreo de 44,1 kHz)"
+    },
+    {
+      "label": "Batería",
+      "value": "Hasta 50 h de música con AAC, 45 h con SBC, 40 h de comunicación y 200 h en espera"
+    },
+    {
+      "label": "Carga",
+      "value": "USB-C, aproximadamente 3 h; 3 min para 1,5 h y 10 min para 5,5 h"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "5.2"
+    },
+    {
+      "label": "Alcance",
+      "value": "Hasta 10 m"
+    },
+    {
+      "label": "Perfiles",
+      "value": "A2DP, AVRCP, HFP y HSP"
+    },
+    {
+      "label": "Códecs",
+      "value": "SBC y AAC"
+    },
+    {
+      "label": "Multipunto",
+      "value": "Sí, dos dispositivos simultáneos"
+    },
+    {
+      "label": "DSEE",
+      "value": "Sí"
+    },
+    {
+      "label": "Micrófono",
+      "value": "Integrado para llamadas manos libres"
+    },
+    {
+      "label": "Controles",
+      "value": "Volumen, reproducción, llamadas y asistente de voz en la almohadilla"
+    },
+    {
+      "label": "Aplicación",
+      "value": "Sony | Sound Connect con ecualizador y ajustes de sonido"
+    },
+    {
+      "label": "Diseño",
+      "value": "On-ear ligero con diadema ajustable, almohadillas suaves y auriculares giratorios"
+    }
+  ],
+  "boxContents": [
+    "Audífonos Sony WH-CH520 ×1",
+    "Cable USB-C (USB-A a USB-C, aproximadamente 20 cm) ×1",
+    "Guía de referencia y tarjeta de garantía ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "WH-CH520 / YY2958",
+  "sourceUrl": "https://www.sony.com.co/headphones/products/wh-ch520",
+  "images": [
+    "/store/img/products/sony-wh-ch520/sony-wh-ch520-main.png",
+    "/store/img/products/sony-wh-ch520/sony-wh-ch520-pink.png",
+    "/store/img/products/sony-wh-ch520/sony-wh-ch520-lifestyle.jpg",
+    "/store/img/products/sony-wh-ch520/sony-wh-ch520-black.jpg",
+    "/store/img/products/sony-wh-ch520/sony-wh-ch520-call.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_sony_wh_ch520_yellow",
+      "name": "Amarillo",
+      "sku": "NX-AU-WHCH520-YL",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_sony_wh_ch520_black",
+      "name": "Negro",
+      "sku": "NX-AU-WHCH520-BK",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_sony_wh_ch520_white",
+      "name": "Blanco",
+      "sku": "NX-AU-WHCH520-WH",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_sony_wh_ch520_beige",
+      "name": "Beige",
+      "sku": "NX-AU-WHCH520-BG",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_sony_wh_ch520_blue",
+      "name": "Azul",
+      "sku": "NX-AU-WHCH520-BL",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_sony_wh_ch520_pink",
+      "name": "Rosa",
+      "sku": "NX-AU-WHCH520-PK",
+      "price": 180000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T14:30:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.735Z"
+}

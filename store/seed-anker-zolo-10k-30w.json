@@ -1,0 +1,116 @@
+{
+  "id": "prd_anker_zolo_10k_30w",
+  "sku": "NX-EN-A1685",
+  "slug": "anker-zolo-10k-30w",
+  "name": "Anker Zolo Power Bank 10K 30W (Magnetic, Cable Integrado)",
+  "categoryId": "energia",
+  "brand": "Anker",
+  "price": 180000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Batería magnética de 10.000 mAh (37 Wh) con cable USB-C integrado de 30W, carga inalámbrica de 7,5W y soporte ajustable.",
+  "description": "La Anker Zolo Power Bank 10K (modelo A1685) combina carga magnética inalámbrica y un cable USB-C integrado de doble dirección para adaptarse a cada situación. Con el cable obtienes carga rápida de hasta 30W (un iPhone 17 llega al 66 % en 30 minutos); sin cable, la carga magnética inalámbrica ofrece 5W/7,5W de comodidad. Su batería de 10.000 mAh / 37 Wh permite cargar por completo un iPhone 15 dos veces y cubrir el día con holgura. El cable en ángulo recto, trenzado y de doble dirección está diseñado para resistir más de 10.000 flexiones, mientras que el soporte ajustable permite ver la pantalla en ángulos de 35° a 45° en vertical y de 55° a 65° en horizontal. Su imán de 13 N mantiene el teléfono firme y el sistema ActiveShield 2.0 realiza 35 comprobaciones de temperatura por segundo. Disponible en Negro.",
+  "highlights": [
+    "Capacidad de 10.000 mAh / 37 Wh para cargar un iPhone 15 dos veces",
+    "Cable USB-C integrado en ángulo recto con carga rápida de hasta 30W",
+    "Carga inalámbrica magnética de 5W / 7,5W para mayor comodidad",
+    "Cable trenzado de doble dirección resistente a más de 10.000 flexiones",
+    "Soporte ajustable: 35°–45° en vertical y 55°–65° en horizontal",
+    "Imán de 13 N para una fijación segura",
+    "ActiveShield 2.0 con 35 comprobaciones de temperatura por segundo",
+    "Entrada USB-C de hasta 20W",
+    "Diseño compacto de 105,5 × 69,2 × 20,7 mm y ~240 g",
+    "Incluye guía de inicio rápido"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "A1685"
+    },
+    {
+      "label": "Tipo",
+      "value": "Batería portátil magnética con cable USB-C integrado"
+    },
+    {
+      "label": "Capacidad",
+      "value": "10.000 mAh / 37 Wh"
+    },
+    {
+      "label": "Salida USB-C (cable/puerto)",
+      "value": "Hasta 30 W (5V/3A, 9V/3A, 10V/2.25A, 12V/2.5A, 15V/2A, 20V/1.5A)"
+    },
+    {
+      "label": "Entrada USB-C (cable/puerto)",
+      "value": "Hasta 20 W (5V/3A, 9V/2.22A, 12V/1.66A)"
+    },
+    {
+      "label": "Salida inalámbrica",
+      "value": "5 W / 7,5 W"
+    },
+    {
+      "label": "Salida total",
+      "value": "5V/3A (15 W máx.)"
+    },
+    {
+      "label": "Cable integrado",
+      "value": "USB-C trenzado en ángulo recto, doble dirección, >10.000 flexiones"
+    },
+    {
+      "label": "Soporte",
+      "value": "Ajustable: 35°–45° vertical y 55°–65° horizontal"
+    },
+    {
+      "label": "Imán",
+      "value": "13 N de fuerza de sujeción"
+    },
+    {
+      "label": "Protección",
+      "value": "ActiveShield 2.0 con 35 comprobaciones de temperatura por segundo"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "105,5 × 69,2 × 20,7 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 240 g"
+    },
+    {
+      "label": "Color",
+      "value": "Negro"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "Batería Anker Zolo 10K ×1",
+    "Guía de inicio rápido ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "A1685",
+  "sourceUrl": "https://www.anker.com/es/products/a1685-anker-zolo-bateria-externa-magnetica-10k-30w",
+  "images": [
+    "/store/img/products/anker-zolo-10k-30w/anker-zolo-10k-main.png",
+    "/store/img/products/anker-zolo-10k-30w/anker-zolo-10k-charging.jpg",
+    "/store/img/products/anker-zolo-10k-30w/anker-zolo-10k-capacity.jpg",
+    "/store/img/products/anker-zolo-10k-30w/anker-zolo-10k-stand.jpg",
+    "/store/img/products/anker-zolo-10k-30w/anker-zolo-10k-colors.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_anker_zolo_10k_30w_black",
+      "name": "Negro",
+      "sku": "NX-EN-A1685-BK",
+      "price": 180000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T20:00:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.691Z"
+}

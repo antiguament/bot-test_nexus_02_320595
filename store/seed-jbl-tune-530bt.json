@@ -1,0 +1,182 @@
+{
+  "id": "prd_jbl_tune_530bt",
+  "sku": "NX-AU-TUNE530",
+  "slug": "jbl-tune-530bt",
+  "name": "JBL Tune 530BT",
+  "categoryId": "audio",
+  "brand": "JBL",
+  "price": 190000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Audífonos inalámbricos on-ear con JBL Pure Bass, driver de 33 mm, hasta 76 horas de batería, Bluetooth 6.0, conexión multipunto, dos micrófonos y diseño plegable.",
+  "description": "Los JBL Tune 530BT son audífonos inalámbricos on-ear con sonido JBL Pure Bass y drivers de 33 mm. Ofrecen hasta 76 horas de reproducción y carga rápida: 5 minutos dan hasta 5 horas de música, mientras que la carga completa toma aproximadamente 2 horas. Incorporan Bluetooth 6.0, conexión multipunto para dos dispositivos, dos micrófonos con formación de haces para llamadas, Voice Aware y la app JBL Headphones para ajustar el ecualizador con modos equilibrado, graves o vocal. Su diseño es ligero, cómodo y plegable, con un peso de 152 g. Disponibles en Negro, Azul, Blanco, Beige y Lavanda. El cable de carga no está incluido.",
+  "highlights": [
+    "Sonido JBL Pure Bass con drivers de 33 mm",
+    "Hasta 76 horas de reproducción y 45 horas de conversación",
+    "Carga rápida: 5 minutos para hasta 5 horas de música",
+    "Carga completa en aproximadamente 2 horas",
+    "Dos micrófonos con formación de haces para llamadas más claras",
+    "Bluetooth 6.0 con conexión multipunto para dos dispositivos",
+    "Ecualización personalizable desde la app JBL Headphones",
+    "Voice Aware para escuchar tu propia voz durante las llamadas",
+    "Diseño ligero, cómodo y plegable de 152 g",
+    "Fast Pair de Google y Swift Pair de Microsoft"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "JBL Tune 530BT"
+    },
+    {
+      "label": "Item de referencia",
+      "value": "JBLT530BTBLKAM (Negro)"
+    },
+    {
+      "label": "Tipo",
+      "value": "Audífonos on-ear inalámbricos"
+    },
+    {
+      "label": "Colores",
+      "value": "Negro, Azul, Blanco, Beige y Lavanda"
+    },
+    {
+      "label": "Driver",
+      "value": "33 mm"
+    },
+    {
+      "label": "Sensibilidad",
+      "value": "102 dB a 1 kHz / 1 mW"
+    },
+    {
+      "label": "Respuesta de frecuencia",
+      "value": "20 Hz a 20.000 Hz"
+    },
+    {
+      "label": "Impedancia",
+      "value": "30 ohmios"
+    },
+    {
+      "label": "Peso",
+      "value": "152 g"
+    },
+    {
+      "label": "Almohadillas",
+      "value": "71 × 71 × 18 mm; interior de 30 × 30 mm"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "6.0"
+    },
+    {
+      "label": "Perfiles",
+      "value": "A2DP V1.4, AVRCP V1.6.3 y HFP V1.8"
+    },
+    {
+      "label": "Frecuencia Bluetooth",
+      "value": "2,4 GHz a 2,4835 GHz"
+    },
+    {
+      "label": "Modulación",
+      "value": "GFSK y π/4-DQPSK"
+    },
+    {
+      "label": "Potencia de transmisión",
+      "value": "Menos de 10 dBm (EIRP)"
+    },
+    {
+      "label": "Batería",
+      "value": "Litio-ion 3,7 V / 450 mAh"
+    },
+    {
+      "label": "Autonomía",
+      "value": "Hasta 76 h de música y 45 h de conversación"
+    },
+    {
+      "label": "Carga",
+      "value": "Aproximadamente 2 h; 5 min para hasta 5 h de música"
+    },
+    {
+      "label": "Micrófonos",
+      "value": "2 micrófonos con formación de haces"
+    },
+    {
+      "label": "Multipunto",
+      "value": "Sí, dos dispositivos Bluetooth"
+    },
+    {
+      "label": "Aplicación",
+      "value": "JBL Headphones con ecualizador y avisos de voz"
+    },
+    {
+      "label": "Voice Aware",
+      "value": "Sí"
+    },
+    {
+      "label": "Plegable",
+      "value": "Sí"
+    },
+    {
+      "label": "Cancelación activa de ruido",
+      "value": "No; aislamiento pasivo"
+    }
+  ],
+  "boxContents": [
+    "Audífonos JBL Tune 530BT ×1",
+    "Garantía y advertencias ×1",
+    "Guía rápida y ficha técnica ×1",
+    "Cable de carga no incluido"
+  ],
+  "warranty": "12 meses",
+  "model": "Tune 530BT",
+  "sourceUrl": "https://www.jbl.com.co/JBLT530BTBLKAM.html",
+  "images": [
+    "/store/img/products/jbl-tune-530bt/jbl-tune-530bt-main.png",
+    "/store/img/products/jbl-tune-530bt/jbl-tune-530bt-front.png",
+    "/store/img/products/jbl-tune-530bt/jbl-tune-530bt-folded.png",
+    "/store/img/products/jbl-tune-530bt/jbl-tune-530bt-white.jpg",
+    "/store/img/products/jbl-tune-530bt/jbl-tune-530bt-lavender.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_jbl_tune_530bt_black",
+      "name": "Negro",
+      "sku": "NX-AU-TUNE530-BK",
+      "price": 190000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_tune_530bt_blue",
+      "name": "Azul",
+      "sku": "NX-AU-TUNE530-BL",
+      "price": 190000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_tune_530bt_white",
+      "name": "Blanco",
+      "sku": "NX-AU-TUNE530-WH",
+      "price": 190000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_tune_530bt_beige",
+      "name": "Beige",
+      "sku": "NX-AU-TUNE530-BG",
+      "price": 190000,
+      "stock": 10
+    },
+    {
+      "id": "prd_jbl_tune_530bt_lavender",
+      "name": "Lavanda",
+      "sku": "NX-AU-TUNE530-LV",
+      "price": 190000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T14:55:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.714Z"
+}

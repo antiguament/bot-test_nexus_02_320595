@@ -1,0 +1,150 @@
+{
+  "id": "prd_huawei_watch_ultimate_2",
+  "sku": "NX-WE-HWU2",
+  "slug": "huawei-watch-ultimate-2",
+  "name": "Huawei Watch Ultimate 2",
+  "categoryId": "wearables",
+  "brand": "HUAWEI",
+  "price": 2500000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Reloj de aventura con caja de circonio metal líquido, cristal de zafiro, pantalla LTPO AMOLED de 1,5\", buceo hasta 150 m, LTE eSIM y hasta 4,5 días de batería.",
+  "description": "El Huawei Watch Ultimate 2 está diseñado para aventuras extremas: caja de metal líquido a base de circonio, bisel de cerámica nanocristalina y cristal de zafiro. Su pantalla LTPO AMOLED de 1,5 pulgadas alcanza 3.500 nits. Certifica buceo hasta 150 m, comunicación subacuática por sonar hasta 30 m, llamadas eSIM, golf profesional, modo Expedición con mapas offline y GNSS de doble banda. Incluye X-TAP para un panorama de salud en 60 segundos, ECG, SpO2, sueño, estrés y bienestar emocional. Batería de hasta 4,5 días en Android (3 con AOD) y carga rápida inalámbrica. Disponible en Negro, Azul y Verde.",
+  "highlights": [
+    "Pantalla LTPO AMOLED de 1,5\" con 466 × 466 px, 310 PPI y hasta 3.500 nits",
+    "Caja de metal líquido a base de circonio, bisel de cerámica nanocristalina y cristal de zafiro",
+    "Resistencia 20ATM, IP68, IP69 e IP6X con buceo hasta 150 m",
+    "Comunicación subacuática por sonar hasta 30 m y SOS hasta 60 m",
+    "LTE eSIM para llamadas sin teléfono y cancelación de ruido con IA",
+    "Golf profesional con más de 17.000 mapas, análisis de swing y vista de green",
+    "X-TAP para un panorama de salud en 60 segundos, ECG y medición de temperatura",
+    "Modo Expedición con mapas offline y GNSS de doble banda L1 + L5",
+    "Hasta 4,5 días de batería en Android y 3 días con AOD",
+    "Carga rápida inalámbrica: 15 minutos para un día de uso con el SuperCharger incluido"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "HUAWEI WATCH Ultimate 2"
+    },
+    {
+      "label": "Tipo",
+      "value": "Smartwatch de aventura y buceo con LTE"
+    },
+    {
+      "label": "Pantalla",
+      "value": "LTPO AMOLED de 1,5\" (3,81 cm), 466 × 466 px, 310 PPI y hasta 3.500 nits"
+    },
+    {
+      "label": "Protección",
+      "value": "Cristal de zafiro"
+    },
+    {
+      "label": "Tamaño de caja",
+      "value": "48,5 mm (Negro); 47,8 mm (Azul y Verde)"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 80,5 g, sin correa"
+    },
+    {
+      "label": "Caja",
+      "value": "Metal líquido a base de circonio con bisel de cerámica nanocristalina"
+    },
+    {
+      "label": "Colores",
+      "value": "Negro, Azul y Verde"
+    },
+    {
+      "label": "Correa",
+      "value": "Fluoroelastómero; Negro estándar y extralarga; Azul azul/blanco y Verde verde, con correa de titanio y eslabón extra"
+    },
+    {
+      "label": "Batería",
+      "value": "Hasta 4,5 días en Android y 3,5 días en iOS; 3 días con AOD; 11 días en ahorro; 18 h en buceo; 40 h en expedición; 24 h en golf; 22 h en trail"
+    },
+    {
+      "label": "Carga",
+      "value": "Inalámbrica con HUAWEI WATCH SuperCharger de 2.ª generación; 15 min para un día de uso; 5-10 V CC / 2 A máx."
+    },
+    {
+      "label": "Sensores",
+      "value": "Acelerómetro, giroscopio, magnetómetro, frecuencia cardiaca óptica, barómetro, luz ambiental, temperatura, ECG, profundidad y X-TAP"
+    },
+    {
+      "label": "Posicionamiento",
+      "value": "Doble banda L1 + L5 con GPS, GLONASS, Galileo, BDS y QZSS"
+    },
+    {
+      "label": "Conectividad",
+      "value": "LTE eSIM, Bluetooth 5.2 BR + BLE, Wi-Fi 6 2,4/5 GHz, NFC, NearLink, altavoz y micrófono"
+    },
+    {
+      "label": "Resistencia",
+      "value": "20ATM, IP68, IP69, IP6X y buceo hasta 150 m"
+    },
+    {
+      "label": "Deportes",
+      "value": "Más de 100 modos, golf con 17.000+ mapas, trail, expedición, buceo, natación y entrenamiento de fuerza"
+    },
+    {
+      "label": "Salud",
+      "value": "X-TAP con panorama de salud en 60 s, ECG, SpO2, sueño, estrés, VFC, bienestar emocional y temperatura"
+    },
+    {
+      "label": "Compatibilidad",
+      "value": "Android 9.0 o superior; iOS 13.0 o superior"
+    },
+    {
+      "label": "Temperatura de uso",
+      "value": "De 0 °C a 35 °C; medición de piel de -20 °C a 55 °C; buceo de 0 °C a 38 °C"
+    }
+  ],
+  "boxContents": [
+    "HUAWEI WATCH Ultimate 2 ×1",
+    "HUAWEI WATCH SuperCharger inalámbrico de 2.ª generación ×1",
+    "Negro: correas de fluoroelastómero estándar y extralarga",
+    "Azul: correa azul/blanca de fluoroelastómero, correa de titanio y eslabón extra",
+    "Verde: correas verde estándar y extralarga de fluoroelastómero, correa de titanio y eslabón extra",
+    "Guía de inicio rápido, seguridad y tarjeta de garantía ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "WATCH Ultimate 2",
+  "sourceUrl": "https://consumer.huawei.com/co/wearables/watch-ultimate-2/",
+  "images": [
+    "/store/img/products/huawei-watch-ultimate-2/huawei-watch-ultimate-2-black.png",
+    "/store/img/products/huawei-watch-ultimate-2/huawei-watch-ultimate-2-blue.png",
+    "/store/img/products/huawei-watch-ultimate-2/huawei-watch-ultimate-2-green.png",
+    "/store/img/products/huawei-watch-ultimate-2/huawei-watch-ultimate-2-lifestyle.jpg",
+    "/store/img/products/huawei-watch-ultimate-2/huawei-watch-ultimate-2-detail.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_huawei_watch_ultimate_2_black",
+      "name": "Negro",
+      "sku": "NX-WE-HWU2-BK",
+      "price": 2500000,
+      "stock": 10
+    },
+    {
+      "id": "prd_huawei_watch_ultimate_2_blue",
+      "name": "Azul",
+      "sku": "NX-WE-HWU2-BL",
+      "price": 2500000,
+      "stock": 10
+    },
+    {
+      "id": "prd_huawei_watch_ultimate_2_green",
+      "name": "Verde",
+      "sku": "NX-WE-HWU2-GR",
+      "price": 2500000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-21T07:10:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.703Z"
+}

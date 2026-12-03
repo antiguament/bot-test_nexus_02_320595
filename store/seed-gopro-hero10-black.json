@@ -1,0 +1,126 @@
+{
+  "id": "prd_gopro_hero10_black",
+  "sku": "NX-CA-H10",
+  "slug": "gopro-hero10-black",
+  "name": "GoPro HERO10 Black",
+  "categoryId": "camaras",
+  "brand": "GoPro",
+  "price": 1600000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Cámara de acción con procesador GP2, video 5,3K60, 4K120, fotos de 23 MP, HyperSmooth 4.0 y resistencia al agua hasta 10 m.",
+  "description": "La GoPro HERO10 Black combina el procesador GP2 con un sensor de 23 MP para grabar video 5,3K a 60 fps, 4K a 120 fps y cámara lenta 2,7K a 240 fps. Ofrece estabilización HyperSmooth 4.0 con nivelación de horizonte, fotos de 23 MP, pantalla LCD frontal y táctil trasera, resistencia al agua hasta 10 m y carga automática a la nube. Es compatible con más de 30 soportes y accesorios.",
+  "highlights": [
+    "Procesador GP2 para mayor velocidad y respuesta",
+    "Video 5,3K a 60 fps, 4K a 120 fps y 2,7K a 240 fps",
+    "Fotos de 23 MP y extracción de 19,6 MP desde video 5,3K",
+    "Estabilización HyperSmooth 4.0 con Boost",
+    "Nivelación de horizonte de hasta 45°",
+    "Resistente y sumergible hasta 10 m sin carcasa",
+    "Pantalla LCD frontal y pantalla táctil trasera",
+    "TimeWarp 3.0, cámara lenta 8x y LiveBurst",
+    "Transmisión en directo en 1080p y modo webcam",
+    "Carga automática a la nube con suscripción GoPro"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "HERO10 Black"
+    },
+    {
+      "label": "Tipo",
+      "value": "Cámara de acción"
+    },
+    {
+      "label": "Procesador",
+      "value": "GP2"
+    },
+    {
+      "label": "Sensor",
+      "value": "23,6 MP"
+    },
+    {
+      "label": "Video",
+      "value": "5,3K 60 fps; 4K 120 fps; 2,7K 240 fps"
+    },
+    {
+      "label": "Fotos",
+      "value": "23 MP; RAW en todos los modos"
+    },
+    {
+      "label": "Estabilización",
+      "value": "HyperSmooth 4.0 con Boost y nivelación de horizonte hasta 45°"
+    },
+    {
+      "label": "Pantalla",
+      "value": "LCD frontal y táctil trasera"
+    },
+    {
+      "label": "Resistencia al agua",
+      "value": "Hasta 10 m sin carcasa"
+    },
+    {
+      "label": "Batería",
+      "value": "Recargable de 1720 mAh, extraíble"
+    },
+    {
+      "label": "Almacenamiento",
+      "value": "microSD Clase 10/UHS-1, no incluida"
+    },
+    {
+      "label": "Formato de video",
+      "value": "MP4 H.264/AVC y H.265/HEVC, hasta 100 Mbps"
+    },
+    {
+      "label": "Conectividad",
+      "value": "Wi-Fi, Bluetooth y GPS"
+    },
+    {
+      "label": "Audio",
+      "value": "3 micrófonos con reducción de viento"
+    },
+    {
+      "label": "Modos destacados",
+      "value": "TimeWarp 3.0, cámara lenta 8x, LiveBurst, HindSight y captura programada"
+    }
+  ],
+  "boxContents": [
+    "Cámara HERO10 Black ×1",
+    "Batería recargable ×1",
+    "Soporte adhesivo curvo ×1",
+    "Hebilla de montaje ×1",
+    "Tornillo ×1",
+    "Cable USB-C ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "HERO10 Black",
+  "sourceUrl": "https://gopro.com/es/co/shop/cameras/hero10-black/CHDHX-101-master.html",
+  "images": [
+    "/store/img/products/gopro-hero10-black/gopro-hero10-black-bundle.png",
+    "/store/img/products/gopro-hero10-black/gopro-hero10-black-side.png",
+    "/store/img/products/gopro-hero10-black/gopro-hero10-black-back.png",
+    "/store/img/products/gopro-hero10-black/gopro-hero10-black-moto.jpg",
+    "/store/img/products/gopro-hero10-black/gopro-hero10-black-surf.jpg"
+  ],
+  "videos": [
+    {
+      "title": "Video oficial",
+      "url": "https://www.youtube.com/watch?v=jGmiYzCPnSE",
+      "poster": ""
+    }
+  ],
+  "variants": [
+    {
+      "id": "prd_gopro_hero10_black_standard",
+      "name": "Estándar",
+      "sku": "NX-CA-H10-ST",
+      "price": 1600000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-20T05:22:03.283Z",
+  "updatedAt": "2026-11-24T17:13:26.698Z"
+}

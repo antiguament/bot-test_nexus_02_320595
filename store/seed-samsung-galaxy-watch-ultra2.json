@@ -1,0 +1,138 @@
+{
+  "id": "prd_samsung_galaxy_watch_ultra2",
+  "sku": "NX-WE-GWU2",
+  "slug": "samsung-galaxy-watch-ultra2",
+  "name": "Samsung Galaxy Watch Ultra2",
+  "categoryId": "wearables",
+  "brand": "SAMSUNG",
+  "price": 1600000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Smartwatch LTE de titanio con pantalla Super AMOLED de 1,52\", 5.000 nits, batería de 800 mAh, GPS de doble banda y resistencia 10ATM.",
+  "description": "El Samsung Galaxy Watch Ultra2 en gris titanio combina una caja de titanio de grado 4 y cristal de zafiro con una pantalla Super AMOLED de 1,52 pulgadas y hasta 5.000 nits. Su batería de 800 mAh ofrece hasta 80 horas sin AOD y 60 horas con AOD, con carga rápida al 40% en unos 30 minutos. Incluye LTE con eSIM, Snapdragon Wear Elite, 2 GB de RAM, 64 GB de almacenamiento, GPS de doble banda L1+L5, ECG, impedancia biométrica, temperatura y seguimiento avanzado de salud y entrenamiento. Resistencia 10ATM, IP69K, MIL-STD-810H y EN13319 para buceo. Compatible con Android 13 o superior con más de 1,5 GB de RAM.",
+  "highlights": [
+    "Pantalla Super AMOLED de 1,52\" con 498 × 498 px y hasta 5.000 nits",
+    "Caja de titanio de grado 4 y cristal de zafiro",
+    "Diseño de 47 mm, 10,7 mm de grosor y 61,5 g",
+    "Snapdragon Wear Elite de 5 núcleos, 2 GB de RAM y 64 GB",
+    "Batería de 800 mAh: hasta 80 horas sin AOD y 60 horas con AOD",
+    "Carga rápida al 40% en aproximadamente 30 minutos",
+    "LTE con eSIM, Bluetooth 6.0, Wi-Fi, NFC y GPS L1+L5",
+    "Resistencia 10ATM, IP69K, MIL-STD-810H y EN13319",
+    "ECG, impedancia biométrica, frecuencia cardiaca, SpO2 y temperatura",
+    "Wear OS 7 con One UI 9 Watch y Samsung Health"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "SM-L715FZKACOO"
+    },
+    {
+      "label": "Tipo",
+      "value": "Smartwatch con LTE"
+    },
+    {
+      "label": "Tamaño",
+      "value": "47 mm"
+    },
+    {
+      "label": "Pantalla",
+      "value": "Super AMOLED de 1,52\" (3,85 cm), 498 × 498 px, hasta 5.000 nits"
+    },
+    {
+      "label": "Protección",
+      "value": "Cristal de zafiro"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "47,4 × 47,1 × 10,7 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "61,5 g"
+    },
+    {
+      "label": "Caja",
+      "value": "Titanio de grado 4"
+    },
+    {
+      "label": "Correa",
+      "value": "Marine Band de silicona incluida"
+    },
+    {
+      "label": "Colores",
+      "value": "Gris titanio y Plateado titanio; esta ficha: Gris titanio"
+    },
+    {
+      "label": "Procesador",
+      "value": "Snapdragon Wear Elite de 5 núcleos, hasta 2,1 GHz"
+    },
+    {
+      "label": "Memoria RAM",
+      "value": "2 GB"
+    },
+    {
+      "label": "Almacenamiento",
+      "value": "64 GB, 49,3 GB disponibles"
+    },
+    {
+      "label": "Sistema",
+      "value": "Wear OS 7 con One UI 9 Watch"
+    },
+    {
+      "label": "Batería",
+      "value": "800 mAh; hasta 80 horas sin AOD y 60 horas con AOD"
+    },
+    {
+      "label": "Carga",
+      "value": "Inalámbrica rápida WPC; 40% en aproximadamente 30 minutos"
+    },
+    {
+      "label": "Sensores",
+      "value": "Acelerómetro, barómetro, impedancia biométrica, ECG, giroscopio, geomagnético, luz, frecuencia cardiaca óptica y temperatura"
+    },
+    {
+      "label": "Conectividad",
+      "value": "LTE eSIM, Bluetooth 6.0, Wi-Fi 2,4/5 GHz, NFC y GPS de doble banda L1+L5"
+    },
+    {
+      "label": "Resistencia",
+      "value": "10ATM, IP69K, MIL-STD-810H, EN13319 y buceo hasta 40 m"
+    },
+    {
+      "label": "Compatibilidad",
+      "value": "Android 13 o superior con más de 1,5 GB de RAM; no compatible con iOS"
+    }
+  ],
+  "boxContents": [
+    "Samsung Galaxy Watch Ultra2 ×1",
+    "Marine Band ×1",
+    "Cargador inalámbrico rápido ×1",
+    "Guía de inicio rápido y documentación ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "SM-L715FZKACOO",
+  "sourceUrl": "https://www.samsung.com/co/watches/galaxy-watch/galaxy-watch-ultra2-titanium-gray-lte-sm-l715fzkacoo/buy/",
+  "images": [
+    "/store/img/products/samsung-galaxy-watch-ultra2/samsung-galaxy-watch-ultra2-front.png",
+    "/store/img/products/samsung-galaxy-watch-ultra2/samsung-galaxy-watch-ultra2-front-straight.png",
+    "/store/img/products/samsung-galaxy-watch-ultra2/samsung-galaxy-watch-ultra2-perspective.png",
+    "/store/img/products/samsung-galaxy-watch-ultra2/samsung-galaxy-watch-ultra2-back.png",
+    "/store/img/products/samsung-galaxy-watch-ultra2/samsung-galaxy-watch-ultra2-side.png"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_samsung_galaxy_watch_ultra2_gray",
+      "name": "Gris titanio · LTE",
+      "sku": "NX-WE-GWU2-GY",
+      "price": 1600000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-21T05:20:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.734Z"
+}

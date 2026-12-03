@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "resumen": "Web moderna, rápida y adaptable, con panel autoadministrable.",
+  "tecnologias": [
+    "Node.js y Express",
+    "Frontend adaptable a móvil",
+    "Panel de administración",
+    "Catálogo, pedidos y stock",
+    "Integración con WhatsApp",
+    "Hosting, dominio y SSL"
+  ],
+  "beneficio": "Puedes editar tu contenido sin depender de un programador y mantener una experiencia rápida para tus clientes.",
+  "siguiente_paso": "¿Quieres ver el panel funcionando en una Demo?"
+}

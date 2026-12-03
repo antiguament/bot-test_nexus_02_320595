@@ -1,0 +1,92 @@
+{
+  "id": "prd_plan_diamante",
+  "sku": "NX-SW-DIAMANTE",
+  "slug": "plan-diamante",
+  "name": "Plan Diamante — Experiencia N1 a medida",
+  "categoryId": "software",
+  "brand": "N1 Nexus",
+  "price": 249000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Sitio a medida de 20 páginas, tienda con pasarelas de pago, SEO, email marketing y gerente dedicado.",
+  "description": "El Plan Diamante es la experiencia completa de N1 Nexus: todo lo del Plan Enterprise más un sitio a medida de hasta 20 páginas, tienda online con pasarelas de pago, SEO avanzado con Google Analytics 4, email marketing y blog. Incluye hosting Ultra, dominio y un gerente dedicado 24/7. Puedes pagarlo una sola vez por $2.490.000 o mes a mes por $249.000.",
+  "highlights": [
+    "Todo lo del Plan Enterprise +",
+    "Sitio a medida de hasta 20 páginas",
+    "Tienda online con pasarelas de pago",
+    "SEO avanzado + Google Analytics 4",
+    "Email marketing + Blog",
+    "Gerente dedicado 24/7",
+    "Hosting Ultra + dominio",
+    "Pago único de $2.490.000 o $249.000/mes"
+  ],
+  "specs": [
+    {
+      "label": "Plan",
+      "value": "Diamante (Nexus)"
+    },
+    {
+      "label": "Base",
+      "value": "Todo lo del Plan Enterprise"
+    },
+    {
+      "label": "Sitio a medida",
+      "value": "Hasta 20 páginas"
+    },
+    {
+      "label": "Comercio",
+      "value": "Tienda online con pasarelas de pago"
+    },
+    {
+      "label": "Marketing",
+      "value": "SEO avanzado + GA4, email marketing y blog"
+    },
+    {
+      "label": "Acompañamiento",
+      "value": "Gerente dedicado 24/7"
+    },
+    {
+      "label": "Hosting y dominio",
+      "value": "Hosting Ultra + dominio"
+    },
+    {
+      "label": "Modalidad de pago",
+      "value": "Pago único o mensual"
+    }
+  ],
+  "boxContents": [
+    "Plan Diamante activado ×1",
+    "Hosting Ultra + dominio",
+    "Diseño y desarrollo del sitio a medida",
+    "Estrategia de SEO, email marketing y blog",
+    "Gerente dedicado 24/7"
+  ],
+  "warranty": "Acompañamiento y soporte continuo",
+  "model": "DIAMANTE",
+  "sourceUrl": "",
+  "images": [
+    "/store/img/products/plan-diamante/plan-diamante-cover.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_plan_diamante_unico",
+      "name": "Pago único",
+      "sku": "NX-SW-DIAMANTE-UNICO",
+      "price": 2490000,
+      "stock": 99
+    },
+    {
+      "id": "prd_plan_diamante_mensual",
+      "name": "Mensual",
+      "sku": "NX-SW-DIAMANTE-MES",
+      "price": 249000,
+      "stock": 99
+    }
+  ],
+  "featured": false,
+  "active": false,
+  "createdAt": "2026-11-24T05:00:00.000Z",
+  "updatedAt": "2026-11-24T05:00:00.000Z"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "prd_1hora_gar158",
+  "sku": "NX-EN-GAR158",
+  "slug": "1hora-gar158-20000mah",
+  "name": "1Hora GAR158 20000mAh Power Bank 22.5W",
+  "categoryId": "energia",
+  "brand": "1HORA",
+  "price": 90000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Batería portátil de 20.000 mAh con carga rápida de 22,5 W, USB-C IN&OUT, pantalla LED, linterna y hasta tres dispositivos.",
+  "description": "La 1Hora GAR158 ofrece 20.000 mAh y carga rápida de hasta 22,5 W con Power Delivery. Sus dos puertos USB-C funcionan como entrada y salida, y su puerto USB-A completa tres salidas para cargar varios dispositivos al mismo tiempo. Incluye pantalla LED con nivel de batería y linterna integrada. Es compatible con iPhone 15, Samsung, Motorola, Huawei, Xiaomi, OPPO y HONOR, entre otras marcas. Su cuerpo mide 145,2 × 69 × 28,6 mm y pesa aproximadamente 430 g. Disponible en Negro.",
+  "highlights": [
+    "Capacidad de 20.000 mAh",
+    "Carga rápida de hasta 22,5 W con Power Delivery",
+    "Dos puertos USB-C con función IN&OUT",
+    "Un puerto USB-A adicional",
+    "Carga hasta tres dispositivos al mismo tiempo",
+    "Pantalla LED con nivel de batería",
+    "Linterna LED integrada",
+    "Carga un iPhone 15 Pro aproximadamente 3,8 veces",
+    "Compatible con iPhone 15, Samsung, Motorola, Huawei, Xiaomi, OPPO y HONOR",
+    "Cuerpo de 145,2 × 69 × 28,6 mm y aproximadamente 430 g"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "GAR158"
+    },
+    {
+      "label": "Tipo",
+      "value": "Batería portátil de alta capacidad"
+    },
+    {
+      "label": "Capacidad",
+      "value": "20.000 mAh"
+    },
+    {
+      "label": "Color",
+      "value": "Negro"
+    },
+    {
+      "label": "Potencia",
+      "value": "Hasta 22,5 W; uso simultáneo de dos o más puertos limitado a 22,5 W"
+    },
+    {
+      "label": "Entrada USB-C",
+      "value": "5 V/3 A, 9 V/2 A"
+    },
+    {
+      "label": "Salida USB-A",
+      "value": "5 V/3 A, 9 V/2 A, 12 V/1,5 A, 10 V/2,25 A; hasta 22,5 W"
+    },
+    {
+      "label": "Salida USB-C",
+      "value": "5 V/3 A, 9 V/2,22 A, 12 V/1,67 A, 10 V/2,25 A; hasta 22,5 W"
+    },
+    {
+      "label": "Puertos",
+      "value": "2 USB-C IN&OUT y 1 USB-A"
+    },
+    {
+      "label": "Pantalla",
+      "value": "LED con nivel de batería"
+    },
+    {
+      "label": "Iluminación",
+      "value": "Linterna LED integrada"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "145,2 × 69 × 28,6 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 430 g"
+    },
+    {
+      "label": "Compatibilidad",
+      "value": "iPhone 15, Samsung, Motorola, Huawei, Xiaomi, OPPO, HONOR y dispositivos USB compatibles"
+    }
+  ],
+  "boxContents": [
+    "Power bank 1Hora GAR158 ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "GAR158",
+  "sourceUrl": "https://tienda1hora.com/product/bateria-portatil-20000mah-1hora-gar158-carga-rapida-color-negro/",
+  "images": [
+    "/store/img/products/1hora-gar158-20000mah/1hora-gar158-main.png",
+    "/store/img/products/1hora-gar158-20000mah/1hora-gar158-usbc.png",
+    "/store/img/products/1hora-gar158-20000mah/1hora-gar158-capacity.png",
+    "/store/img/products/1hora-gar158-20000mah/1hora-gar158-outputs.png",
+    "/store/img/products/1hora-gar158-20000mah/1hora-gar158-fast-charge.png"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_1hora_gar158_black",
+      "name": "Negro",
+      "sku": "NX-EN-GAR158-BK",
+      "price": 90000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T18:50:18.000Z",
+  "updatedAt": "2026-11-24T17:13:26.683Z"
+}

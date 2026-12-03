@@ -1,0 +1,153 @@
+{
+  "id": "prd_huawei_watch_fit_3",
+  "sku": "NX-WE-HWF3",
+  "slug": "huawei-watch-fit-3",
+  "name": "Huawei Watch Fit 3",
+  "categoryId": "wearables",
+  "brand": "HUAWEI",
+  "price": 340000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Smartwatch ultradelgado con pantalla AMOLED de 1,82\", hasta 10 días de batería, GPS integrado, 5ATM y más de 100 modos deportivos.",
+  "description": "El Huawei Watch Fit 3 combina una pantalla AMOLED de 1,82 pulgadas y hasta 1.500 nits con un cuerpo de aluminio de 9,9 mm y solo 26 g. Ofrece hasta 10 días de batería, GPS integrado, más de 100 modos deportivos, llamadas Bluetooth, resistencia al agua 5ATM y monitoreo de frecuencia cardíaca, oxígeno en sangre, sueño y estrés. Es compatible con Android 8.0 o superior e iOS 13.0 o superior.",
+  "highlights": [
+    "Pantalla AMOLED de 1,82\" con 480 × 408 px y 347 PPI",
+    "Hasta 1500 nits y brillo automático",
+    "Cuerpo de aluminio de 9,9 mm y solo 26 g",
+    "Hasta 10 días de batería en uso máximo",
+    "GPS integrado para entrenar sin el teléfono",
+    "Más de 100 modos deportivos y TruSport",
+    "Frecuencia cardíaca, oxígeno en sangre, sueño y estrés",
+    "Resistencia al agua 5ATM para natación",
+    "Llamadas Bluetooth 5.2 y notificaciones",
+    "Corona giratoria y botón de función"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "HUAWEI WATCH FIT 3"
+    },
+    {
+      "label": "Tipo",
+      "value": "Smartwatch"
+    },
+    {
+      "label": "Pantalla",
+      "value": "AMOLED de 1,82\", 480 × 408 px, 347 PPI, 60 Hz, hasta 1500 nits"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "43,2 × 36,3 × 9,9 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "26 g aproximadamente, sin correa"
+    },
+    {
+      "label": "Cuerpo",
+      "value": "Aleación de aluminio"
+    },
+    {
+      "label": "Correa",
+      "value": "Nylon en Gris; fluoroelastómero en Negro, Blanco, Verde y Rosa"
+    },
+    {
+      "label": "Colores",
+      "value": "Negro, Gris, Blanco, Verde y Rosa"
+    },
+    {
+      "label": "Batería",
+      "value": "Hasta 10 días máximo, 7 días típicos y 4 días con AOD"
+    },
+    {
+      "label": "Carga",
+      "value": "Pin de carga magnético, 5V/1A"
+    },
+    {
+      "label": "Sensores",
+      "value": "IMU de 9 ejes (acelerómetro, giroscopio y magnetómetro), frecuencia cardíaca óptica y luz ambiental"
+    },
+    {
+      "label": "Posicionamiento",
+      "value": "GPS integrado"
+    },
+    {
+      "label": "Conectividad",
+      "value": "Bluetooth 5.2 BR y BLE, 2,4 GHz"
+    },
+    {
+      "label": "Resistencia al agua",
+      "value": "5ATM (50 m), apto para natación en aguas poco profundas"
+    },
+    {
+      "label": "Deportes",
+      "value": "Más de 100 modos deportivos, TruSport y calentamiento guiado"
+    },
+    {
+      "label": "Compatibilidad",
+      "value": "Android 8.0 o superior; iOS 13.0 o superior"
+    },
+    {
+      "label": "Temperatura de uso",
+      "value": "De -10 °C a 45 °C"
+    }
+  ],
+  "boxContents": [
+    "HUAWEI WATCH FIT 3 ×1",
+    "Cable de carga ×1",
+    "Guía de usuario, seguridad y tarjeta de garantía ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "WATCH FIT 3",
+  "sourceUrl": "https://consumer.huawei.com/co/offer/offer-wearable/watch-fit3-buy/",
+  "images": [
+    "/store/img/products/huawei-watch-fit-3/huawei-watch-fit-3-black.png",
+    "/store/img/products/huawei-watch-fit-3/huawei-watch-fit-3-green.png",
+    "/store/img/products/huawei-watch-fit-3/huawei-watch-fit-3-white.png",
+    "/store/img/products/huawei-watch-fit-3/huawei-watch-fit-3-pink.png",
+    "/store/img/products/huawei-watch-fit-3/huawei-watch-fit-3-lifestyle.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_huawei_watch_fit_3_black",
+      "name": "Negro",
+      "sku": "NX-WE-HWF3-BK",
+      "price": 340000,
+      "stock": 10
+    },
+    {
+      "id": "prd_huawei_watch_fit_3_grey",
+      "name": "Gris",
+      "sku": "NX-WE-HWF3-GY",
+      "price": 340000,
+      "stock": 10
+    },
+    {
+      "id": "prd_huawei_watch_fit_3_white",
+      "name": "Blanco",
+      "sku": "NX-WE-HWF3-WH",
+      "price": 340000,
+      "stock": 10
+    },
+    {
+      "id": "prd_huawei_watch_fit_3_green",
+      "name": "Verde",
+      "sku": "NX-WE-HWF3-GN",
+      "price": 340000,
+      "stock": 10
+    },
+    {
+      "id": "prd_huawei_watch_fit_3_pink",
+      "name": "Rosa",
+      "sku": "NX-WE-HWF3-PK",
+      "price": 340000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-20T15:27:53.008Z",
+  "updatedAt": "2026-11-24T17:13:26.700Z"
+}

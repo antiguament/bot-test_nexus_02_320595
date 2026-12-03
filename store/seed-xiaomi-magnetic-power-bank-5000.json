@@ -1,0 +1,125 @@
+{
+  "id": "prd_xiaomi_magnetic_power_bank_5000",
+  "sku": "NX-EN-XM5000MB",
+  "slug": "xiaomi-magnetic-power-bank-5000",
+  "name": "Xiaomi Magnetic Power Bank 5000mAh",
+  "categoryId": "energia",
+  "brand": "Xiaomi",
+  "price": 280000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Batería magnética de 5000 mAh (18,5 Wh) con 7,5W inalámbricos, 18W por cable y cuerpo de solo 12 mm.",
+  "description": "La Xiaomi Magnetic Power Bank 5000 (modelo WPB0507) es una batería portátil magnética diseñada para iPhone 12 y posteriores con MagSafe. Se adhiere con una fuerza de 10 N, se alinea de forma precisa y comienza a cargar sin pulsar ningún botón: solo se coloca detrás del teléfono. Su cuerpo mide apenas 12 mm y es más compacto que un iPhone, sin cubrir la cámara, para seguir usando el teléfono mientras se carga. Ofrece 5000 mAh (18,5 Wh) y capacidad nominal de 2800 mAh (5V/2.4A), suficientes para una carga completa de un iPhone 15. Carga rápido de forma bidireccional por USB-C: hasta 20W de entrada (recarga completa en unas 2,2 horas con adaptador PD de 20W) y hasta 18W de salida por cable. La salida inalámbrica es de 7,5W y puede cargar de forma simultánea por cable e inalámbrica (10W máx.), e incluso funciona como base de carga mientras la batería se recarga. Incluye dos termistores NTC con control térmico inteligente, nueve protecciones de seguridad y detección de objetos extraños (FOD). Con 18,5 Wh es apta para viajar en avión.",
+  "highlights": [
+    "Carga inalámbrica magnética de 7,5W con alineación MagSafe de 10 N",
+    "Sin botones: solo se coloca detrás del iPhone y empieza a cargar",
+    "Cuerpo ultra delgado de 12 mm, más compacto que un iPhone",
+    "Capacidad de 5000 mAh / 18,5 Wh para una carga completa de un iPhone 15",
+    "Carga bidireccional USB-C: 20W de entrada y 18W de salida",
+    "Recarga completa en aproximadamente 2,2 horas",
+    "Carga simultánea por cable e inalámbrica (10W máx.)",
+    "Compatible con carga en paso: sirve como base mientras se recarga",
+    "Control térmico NTC, 9 protecciones y detección de objetos extraños (FOD)",
+    "Apta para viajar en avión (18,5 Wh)"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "WPB0507"
+    },
+    {
+      "label": "Tipo",
+      "value": "Batería portátil magnética inalámbrica"
+    },
+    {
+      "label": "Capacidad",
+      "value": "5000 mAh / 18,5 Wh"
+    },
+    {
+      "label": "Capacidad nominal",
+      "value": "2800 mAh (5V/2.4A)"
+    },
+    {
+      "label": "Carga inalámbrica",
+      "value": "7,5W máx."
+    },
+    {
+      "label": "Entrada USB-C",
+      "value": "5V/3A, 9V/2.22A — 20W máx."
+    },
+    {
+      "label": "Salida USB-C",
+      "value": "5V/2.4A, 9V/2A — 18W máx."
+    },
+    {
+      "label": "Carga simultánea",
+      "value": "Cable + inalámbrica: 10W máx."
+    },
+    {
+      "label": "Recarga",
+      "value": "Aproximadamente 2,2 horas con adaptador PD de 20W (no incluido)"
+    },
+    {
+      "label": "Sistema magnético",
+      "value": "10 N de fuerza de atracción, compatible con MagSafe"
+    },
+    {
+      "label": "Control térmico",
+      "value": "Dos termistores NTC con ajuste automático de potencia"
+    },
+    {
+      "label": "Seguridad",
+      "value": "9 protecciones de seguridad + detección de objetos extraños (FOD)"
+    },
+    {
+      "label": "Material",
+      "value": "Carcasa PC + ABS con superficie mate"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "103,7 × 68,3 × 12 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 140 g"
+    },
+    {
+      "label": "Color",
+      "value": "Blanco"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "Xiaomi Magnetic Power Bank 5000mAh ×1",
+    "Cable USB-C ×1",
+    "Manual de usuario ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "WPB0507",
+  "sourceUrl": "https://www.mi.com/co/product/xiaomi-magnetic-power-bank-5000/",
+  "images": [
+    "/store/img/products/xiaomi-magnetic-power-bank-5000/xiaomi-magnetic-5000-main.jpg",
+    "/store/img/products/xiaomi-magnetic-power-bank-5000/xiaomi-magnetic-5000-magnets.jpg",
+    "/store/img/products/xiaomi-magnetic-power-bank-5000/xiaomi-magnetic-5000-charging.png",
+    "/store/img/products/xiaomi-magnetic-power-bank-5000/xiaomi-magnetic-5000-capacity.jpg",
+    "/store/img/products/xiaomi-magnetic-power-bank-5000/xiaomi-magnetic-5000-ports.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_xiaomi_magnetic_power_bank_5000_white",
+      "name": "Blanco",
+      "sku": "NX-EN-XM5000MB-WH",
+      "price": 280000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-24T04:36:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.745Z"
+}

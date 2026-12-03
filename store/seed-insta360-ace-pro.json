@@ -1,0 +1,130 @@
+{
+  "id": "prd_insta360_ace_pro",
+  "sku": "NX-CA-AP",
+  "slug": "insta360-ace-pro",
+  "name": "Insta360 Ace Pro",
+  "categoryId": "camaras",
+  "brand": "Insta360",
+  "price": 1500000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Cámara de acción co-diseñada con Leica, sensor de 1/1.3\", video 8K, PureVideo para poca luz y pantalla abatible de 2,4\".",
+  "description": "La Insta360 Ace Pro es una cámara de acción co-diseñada con Leica que combina un sensor de 1/1.3 pulgadas, un chip de IA de 5 nm y video hasta 8K a 24 fps. Incluye PureVideo para escenas con poca luz, HDR Activo, estabilización FlowState, Horizon Lock 360 y una pantalla táctil abatible de 2,4 pulgadas. Resistente al agua hasta 10 m, con carga rápida, montaje magnético y controles por gestos y voz.",
+  "highlights": [
+    "Co-diseñada con Leica y sensor de 1/1.3\"",
+    "Video hasta 8K a 24 fps y 4K a 120 fps",
+    "PureVideo y HDR Activo para grabación día y noche",
+    "Estabilización FlowState y Horizon Lock 360",
+    "Pantalla táctil abatible de 2,4\"",
+    "Resistente al agua hasta 10 m sin estuche",
+    "Hasta 100 minutos de batería y carga rápida",
+    "Asistente de momentos destacados con IA",
+    "Control por gestos y voz, montaje magnético",
+    "Fotos de 48 MP y soporte microSD hasta 1 TB"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "Ace Pro"
+    },
+    {
+      "label": "Tipo",
+      "value": "Cámara de acción"
+    },
+    {
+      "label": "Sensor",
+      "value": "CMOS de 1/1.3 pulgadas"
+    },
+    {
+      "label": "Lente",
+      "value": "Leica SUMMARIT, f/2.6, 16 mm equivalentes"
+    },
+    {
+      "label": "Video",
+      "value": "8K 24 fps; 4K 120 fps; 2.7K 120 fps; 1080p 240 fps"
+    },
+    {
+      "label": "Video con poca luz",
+      "value": "PureVideo hasta 4K 30 fps"
+    },
+    {
+      "label": "Fotos",
+      "value": "48 MP (8064 × 6048), JPG / DNG RAW"
+    },
+    {
+      "label": "Formato de video",
+      "value": "MP4, H.265 y H.264"
+    },
+    {
+      "label": "Estabilización",
+      "value": "FlowState y Horizon Lock 360 en FreeFrame"
+    },
+    {
+      "label": "Pantalla",
+      "value": "Táctil abatible de 2,4 pulgadas"
+    },
+    {
+      "label": "Resistencia al agua",
+      "value": "10 m sin estuche; 60 m con Dive Case"
+    },
+    {
+      "label": "Batería",
+      "value": "1650 mAh, hasta 100 minutos; carga completa en 46 min"
+    },
+    {
+      "label": "Almacenamiento",
+      "value": "microSD hasta 1 TB"
+    },
+    {
+      "label": "Conectividad",
+      "value": "Wi-Fi 2.4/5 GHz, Bluetooth 5.2 y USB-C"
+    },
+    {
+      "label": "Peso",
+      "value": "179,8 g"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "71,9 × 52,15 × 38,5 mm"
+    }
+  ],
+  "boxContents": [
+    "Insta360 Ace Pro ×1",
+    "Batería recargable ×1",
+    "Montura de liberación rápida ×1",
+    "Montura estándar ×1",
+    "Cable USB-C ×1",
+    "Guía rápida ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "Ace Pro",
+  "sourceUrl": "https://www.insta360.com/es/product/insta360-ace-pro",
+  "images": [
+    "/store/img/products/insta360-ace-pro/insta360-ace-pro-hero.jpg",
+    "/store/img/products/insta360-ace-pro/insta360-ace-pro-product.png",
+    "/store/img/products/insta360-ace-pro/insta360-ace-pro-vlog.jpg",
+    "/store/img/products/insta360-ace-pro/insta360-ace-pro-water.jpg",
+    "/store/img/products/insta360-ace-pro/insta360-ace-pro-moto.jpg"
+  ],
+  "videos": [
+    {
+      "title": "Video oficial",
+      "url": "https://www.youtube.com/watch?v=6FbuQnuRiMc",
+      "poster": ""
+    }
+  ],
+  "variants": [
+    {
+      "id": "prd_insta360_ace_pro_standard",
+      "name": "Estándar",
+      "sku": "NX-CA-AP-ST",
+      "price": 1500000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-20T05:02:05.870Z",
+  "updatedAt": "2026-11-24T17:13:26.705Z"
+}

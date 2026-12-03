@@ -1,0 +1,147 @@
+{
+  "id": "prd_akaso_360",
+  "sku": "NX-CA-A360",
+  "slug": "akaso-360",
+  "name": "AKASO 360",
+  "categoryId": "camaras",
+  "brand": "AKASO",
+  "price": 1300000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Cámara 360° con doble sensor de 48 MP, video 5.7K, fotos de 72 MP, Horizon Steady y pantalla táctil de 2,29\".",
+  "description": "La AKASO 360 es una cámara de acción 360° con dos sensores de 1/2 pulgada y 48 MP que graba video inmersivo hasta 5.7K a 30 fps y fotos de hasta 72 MP, para capturar todo y elegir el encuadre después. Su estabilización 360° SuperSmooth, el Horizon Steady y el View Lock Steady mantienen las tomas fluidas y el horizonte nivelado sin gimbal, incluso en moto o viajes. Incluye selfie stick invisible para tomas en tercera persona, seguimiento de sujeto con IA, Smart Clip con efectos automáticos, modo DNG8 RAW para escenas con poca luz, audio estéreo con dos micrófonos y diseño cortavientos, pantalla táctil de 2,29 pulgadas, Wi-Fi dual de 2.4 y 5 GHz y montaje de 1/4 pulgada. Es resistente a salpicaduras, lluvia y nieve, pero no sumergible. La app AKASO 360 y el software AKASO 360 Studio permiten reencuadrar y editar sin registro.",
+  "highlights": [
+    "Doble sensor de 1/2 pulgada y 48 MP por lente",
+    "Video 360° hasta 5.7K a 30 fps y 4K a 60 fps",
+    "Fotos 360° de 72 MP y modo DNG8 RAW multidispositivo",
+    "360° Horizon Steady, View Lock Steady y SuperSmooth",
+    "Selfie stick invisible para tomas en tercera persona",
+    "Seguimiento de sujeto con IA y edición Smart Clip",
+    "Pantalla táctil de 2,29 pulgadas (480 × 800)",
+    "Audio estéreo con dos micrófonos y cortavientos",
+    "Wi-Fi dual 2.4/5 GHz y Bluetooth BLE 4.2"
+  ],
+  "specs": [
+    {
+      "label": "Tipo",
+      "value": "Cámara de acción 360°"
+    },
+    {
+      "label": "Sensor",
+      "value": "Doble CMOS de 1/2 pulgada y 48 MP"
+    },
+    {
+      "label": "Apertura",
+      "value": "f/2.25"
+    },
+    {
+      "label": "Distancia focal",
+      "value": "7,6 mm (equivalente a 35 mm)"
+    },
+    {
+      "label": "Video 360°",
+      "value": "5.7K 30/25/24 fps; 4K 60/50/30/25/24 fps"
+    },
+    {
+      "label": "Video lente única",
+      "value": "2.8K 60/50/30/25/24 fps"
+    },
+    {
+      "label": "Fotos 360°",
+      "value": "72 MP / 18 MP; JPG y JPG+DNG"
+    },
+    {
+      "label": "Modos de video",
+      "value": "Video 360°, video lente única, timelapse y grabación en bucle"
+    },
+    {
+      "label": "Modos de foto",
+      "value": "Foto, intervalo, DNG8, TimeFusion y AEB"
+    },
+    {
+      "label": "Estabilización",
+      "value": "360° Horizon Steady, View Lock Steady y SuperSmooth"
+    },
+    {
+      "label": "Pantalla",
+      "value": "Táctil de 2,29 pulgadas (480 × 800)"
+    },
+    {
+      "label": "Batería",
+      "value": "1350 mAh (5,22 Wh, 3,87 V); 60 min en 5.7K 30 fps"
+    },
+    {
+      "label": "Tiempo de carga",
+      "value": "Aproximadamente 100 min con adaptador de 5 V/3 A"
+    },
+    {
+      "label": "Almacenamiento",
+      "value": "microSD hasta 512 GB (UHS-I V30)"
+    },
+    {
+      "label": "Conectividad",
+      "value": "Wi-Fi 802.11a/b/g/n/ac de 2.4/5 GHz y Bluetooth BLE 4.2"
+    },
+    {
+      "label": "Giroscopio",
+      "value": "6 ejes"
+    },
+    {
+      "label": "Resistencia",
+      "value": "Resistente a salpicaduras, lluvia y nieve; no sumergible"
+    },
+    {
+      "label": "Montaje",
+      "value": "Rosca de 1/4 pulgada"
+    },
+    {
+      "label": "Peso",
+      "value": "180 g"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "109,8 × 46,9 × 30,8 mm"
+    },
+    {
+      "label": "Temperatura de operación",
+      "value": "0 °C a 40 °C"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "Cámara AKASO 360 ×1",
+    "Baterías ×2",
+    "Cable USB-C ×1",
+    "Paño para lentes ×1",
+    "Funda protectora ×1",
+    "Guía de inicio rápido ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "AKASO 360",
+  "sourceUrl": "https://www.akasotech.com/akaso-360-action-camera",
+  "images": [
+    "/store/img/products/akaso-360/akaso-360-main.jpg",
+    "/store/img/products/akaso-360/akaso-360-three-quarter.jpg",
+    "/store/img/products/akaso-360/akaso-360-angle.jpg",
+    "/store/img/products/akaso-360/akaso-360-side.jpg",
+    "/store/img/products/akaso-360/akaso-360-box.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_akaso_360_standard",
+      "name": "Standard Combo",
+      "sku": "NX-CA-A360-ST",
+      "price": 1300000,
+      "stock": 10
+    }
+  ],
+  "featured": false,
+  "active": true,
+  "createdAt": "2026-11-24T08:10:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.686Z"
+}

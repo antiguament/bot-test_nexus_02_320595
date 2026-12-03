@@ -1,0 +1,168 @@
+{
+  "id": "prd_redmi_buds_8_active",
+  "sku": "NX-AU-RB8A",
+  "slug": "redmi-buds-8-active",
+  "name": "Redmi Buds 8 Active",
+  "categoryId": "audio",
+  "brand": "Xiaomi / Redmi",
+  "price": 100000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Audífonos semi-in-ear con driver de 14.2 mm, Bluetooth 5.4 y hasta 37 horas de batería.",
+  "description": "Los Redmi Buds 8 Active combinan un diseño semi-in-ear cómodo y liviano con un driver dinámico de 14.2 mm y diafragma de titanio. Ofrecen hasta 37 horas de reproducción con el estuche, cancelación de ruido con IA de doble micrófono, Bluetooth 5.4, conexión dual y resistencia IP54 para acompañarte durante todo el día.",
+  "highlights": [
+    "Driver dinámico de 14.2 mm con diafragma de titanio",
+    "Hasta 37 horas de reproducción con el estuche",
+    "Carga rápida: 10 minutos para 2 horas de música",
+    "Cancelación de ruido con IA de doble micrófono",
+    "Bluetooth 5.4 con conexión dual a dos dispositivos",
+    "5 modos de ecualización y ajuste personalizado",
+    "Resistencia al agua y polvo IP54 en los audífonos",
+    "Google Fast Pair y app Xiaomi Earbuds"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "M2537E1"
+    },
+    {
+      "label": "Tipo",
+      "value": "TWS semi-in-ear"
+    },
+    {
+      "label": "Driver",
+      "value": "14.2 mm dinámico con diafragma de titanio"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "5.4"
+    },
+    {
+      "label": "Códecs",
+      "value": "SBC / AAC"
+    },
+    {
+      "label": "Protocolos",
+      "value": "BLE, HFP, A2DP y AVRCP"
+    },
+    {
+      "label": "Alcance",
+      "value": "10 m"
+    },
+    {
+      "label": "Respuesta de frecuencia",
+      "value": "20 Hz – 20 kHz"
+    },
+    {
+      "label": "Impedancia",
+      "value": "32 Ω"
+    },
+    {
+      "label": "Batería de los audífonos",
+      "value": "37 mAh / 7 horas"
+    },
+    {
+      "label": "Batería con estuche",
+      "value": "Hasta 37 horas"
+    },
+    {
+      "label": "Carga rápida",
+      "value": "10 minutos para 2 horas"
+    },
+    {
+      "label": "Batería del estuche",
+      "value": "475 mAh"
+    },
+    {
+      "label": "Carga",
+      "value": "USB-C"
+    },
+    {
+      "label": "Micrófonos",
+      "value": "Doble micrófono con cancelación IA"
+    },
+    {
+      "label": "Reducción de viento",
+      "value": "Hasta 6 m/s"
+    },
+    {
+      "label": "Resistencia",
+      "value": "IP54 en los audífonos"
+    },
+    {
+      "label": "Conexión dual",
+      "value": "Sí"
+    },
+    {
+      "label": "Aplicación",
+      "value": "Xiaomi Earbuds"
+    },
+    {
+      "label": "Peso de un audífono",
+      "value": "3.8 g"
+    },
+    {
+      "label": "Peso del estuche",
+      "value": "28 g"
+    },
+    {
+      "label": "Dimensiones del audífono",
+      "value": "32.04 × 17.87 × 18.49 mm"
+    },
+    {
+      "label": "Dimensiones del estuche",
+      "value": "50 × 50 × 24.2 mm"
+    },
+    {
+      "label": "Colores",
+      "value": "Azul, Negro y Blanco"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "Redmi Buds 8 Active ×2 (izquierdo y derecho)",
+    "Estuche de carga ×1",
+    "Manual de usuario ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "M2537E1",
+  "sourceUrl": "https://www.mi.com/global/product/redmi-buds-8-active/",
+  "images": [
+    "/store/img/products/redmi-buds-8-active/redmi-buds-8-active-blue.jpg",
+    "/store/img/products/redmi-buds-8-active/redmi-buds-8-active-black.png",
+    "/store/img/products/redmi-buds-8-active/redmi-buds-8-active-white.png",
+    "/store/img/products/redmi-buds-8-active/redmi-buds-8-active-hero.jpg",
+    "/store/img/products/redmi-buds-8-active/redmi-buds-8-active-lifestyle.jpg"
+  ],
+  "variants": [
+    {
+      "id": "prd_redmi_buds_8_active_blue",
+      "name": "Azul",
+      "sku": "NX-AU-RB8A-BL",
+      "price": 100000,
+      "stock": 10
+    },
+    {
+      "id": "prd_redmi_buds_8_active_black",
+      "name": "Negro",
+      "sku": "NX-AU-RB8A-BK",
+      "price": 100000,
+      "stock": 10
+    },
+    {
+      "id": "prd_redmi_buds_8_active_white",
+      "name": "Blanco",
+      "sku": "NX-AU-RB8A-WH",
+      "price": 100000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-19T21:00:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.726Z"
+}

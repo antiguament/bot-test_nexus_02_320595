@@ -1,0 +1,164 @@
+{
+  "id": "prd_dji_osmo_action_4",
+  "sku": "NX-CA-OA4",
+  "slug": "dji-osmo-action-4",
+  "name": "DJI Osmo Action 4",
+  "categoryId": "camaras",
+  "brand": "DJI",
+  "price": 900000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Cámara de acción con sensor de 1/1.3\", video 4K/120fps, 10-bit D-Log M y resistencia al agua hasta 18 m.",
+  "description": "La DJI Osmo Action 4 combina un sensor de 1/1.3 pulgadas con video 4K a 120 fps y color de 10 bits D-Log M para capturar cada aventura con detalle. Ofrece estabilización RockSteady 3.0 y HorizonSteady, resistencia al agua hasta 18 metros sin estuche, doble pantalla táctil, batería para hasta 160 minutos y montaje magnético con grabación vertical nativa.",
+  "highlights": [
+    "Sensor de 1/1.3\" y excelente rendimiento con poca luz",
+    "Video 4K a 120 fps y fotos de 10 MP",
+    "Color de 10 bits y D-Log M",
+    "RockSteady 3.0 y HorizonSteady de 360°",
+    "Resistente al agua hasta 18 m sin estuche",
+    "Batería para hasta 160 minutos y resistencia al frío",
+    "Montaje magnético y video vertical nativo",
+    "Doble pantalla táctil a color"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "Osmo Action 4"
+    },
+    {
+      "label": "Tipo",
+      "value": "Cámara de acción"
+    },
+    {
+      "label": "Sensor",
+      "value": "CMOS de 1/1.3 pulgadas"
+    },
+    {
+      "label": "Lente",
+      "value": "FOV 155°, apertura f/2.8, enfoque desde 0.4 m"
+    },
+    {
+      "label": "Video",
+      "value": "4K 120/100/60/50/48/30/25/24 fps; 2.7K y 1080p hasta 240 fps"
+    },
+    {
+      "label": "Fotos",
+      "value": "10 MP (3648 × 2736), JPEG / RAW"
+    },
+    {
+      "label": "Color",
+      "value": "10 bits y D-Log M"
+    },
+    {
+      "label": "Estabilización",
+      "value": "RockSteady 3.0, HorizonBalancing y HorizonSteady"
+    },
+    {
+      "label": "Resistencia al agua",
+      "value": "18 m sin estuche / 60 m con estuche"
+    },
+    {
+      "label": "Pantallas",
+      "value": "Frontal de 1.4\" y trasera táctil de 2.25\""
+    },
+    {
+      "label": "Micrófonos",
+      "value": "3 micrófonos"
+    },
+    {
+      "label": "Batería",
+      "value": "1770 mAh LiPo 1S"
+    },
+    {
+      "label": "Autonomía",
+      "value": "Hasta 160 minutos en 1080p/24 fps"
+    },
+    {
+      "label": "Temperatura de operación",
+      "value": "-20 °C a 45 °C"
+    },
+    {
+      "label": "Almacenamiento",
+      "value": "microSD hasta 512 GB (no incluida)"
+    },
+    {
+      "label": "Puertos",
+      "value": "USB-C"
+    },
+    {
+      "label": "Wi-Fi",
+      "value": "2.4 / 5.1 / 5.8 GHz, 802.11 a/b/g/n/ac"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "BLE 5.0"
+    },
+    {
+      "label": "Bitrate máximo",
+      "value": "130 Mbps"
+    },
+    {
+      "label": "Formato de video",
+      "value": "MP4 (H.264 / HEVC)"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "70.5 × 44.2 × 32.8 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "145 g"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "DJI Osmo Action 4 ×1",
+    "Batería extrema ×1",
+    "Adaptador de liberación rápida horizontal/vertical ×1",
+    "Base adhesiva curva ×1",
+    "Tornillo de bloqueo ×1",
+    "Cubierta de lente de vidrio ×1",
+    "Protector de lente ×1",
+    "Cable USB-C ×1",
+    "Almohadilla antideslizante ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "Osmo Action 4",
+  "sourceUrl": "https://www.dji.com/osmo-action-4",
+  "images": [
+    "/store/img/products/dji-osmo-action-4/dji-osmo-action-4-product.png",
+    "/store/img/products/dji-osmo-action-4/dji-osmo-action-4-water.jpg",
+    "/store/img/products/dji-osmo-action-4/dji-osmo-action-4-bike.jpg",
+    "/store/img/products/dji-osmo-action-4/dji-osmo-action-4-hand.jpg",
+    "/store/img/products/dji-osmo-action-4/dji-osmo-action-4-vertical.png"
+  ],
+  "videos": [
+    {
+      "title": "Introducción",
+      "url": "https://us-cms-videos.dji.net/video_trans/87a951d4da2e4246bc0697c491fd0d0c/720.mp4",
+      "poster": "/store/img/products/dji-osmo-action-4/dji-osmo-action-4-video-intro.jpg"
+    },
+    {
+      "title": "Primeros pasos",
+      "url": "https://us-cms-videos.dji.net/video_trans/6fb19a39f4214aedb4bea170c50346d7/720.mp4",
+      "poster": "/store/img/products/dji-osmo-action-4/dji-osmo-action-4-video-firstuse.jpg"
+    }
+  ],
+  "variants": [
+    {
+      "id": "prd_dji_osmo_action_4_standard",
+      "name": "Estándar",
+      "sku": "NX-CA-OA4-ST",
+      "price": 900000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-20T03:30:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.695Z"
+}

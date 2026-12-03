@@ -1,0 +1,132 @@
+{
+  "id": "prd_xiaomi_33w_powerbank_integrated_cable",
+  "sku": "NX-EN-XM33WI",
+  "slug": "xiaomi-33w-powerbank-integrated-cable",
+  "name": "Xiaomi 33W Power Bank 20000mAh (Cable Integrado)",
+  "categoryId": "energia",
+  "brand": "Xiaomi",
+  "price": 130000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Batería portátil de 20000 mAh con carga rápida de hasta 33W, cable integrado y múltiples puertos.",
+  "description": "La Xiaomi 33W Power Bank 20000mAh (con cable integrado) ofrece una capacidad nominal de 12000mAh (5V/3A) para una experiencia de carga completa. Su cable de alimentación integrado te evita cargar con múltiples cables. Incluye dos celdas de 10000mAh de alta calidad con chip inteligente que ajusta la corriente según el dispositivo conectado. Permite cargar smartphones, tablets, audífonos Bluetooth y Smart Bands. Con una potencia máxima de 33W, carga un Xiaomi 13 Pro al 71% en 30 minutos y un iPhone 15 Pro al 55% en 30 minutos. Cuenta con tres salidas que funcionan simultáneamente: puerto de alimentación USB-C con cable integrado, y dos puertos USB-C y USB-A adicionales. Incluye nueve capas de protección para una mayor seguridad: protección contra temperatura, cortocircuitos, sobrecarga, sobredescarga, etc. Apta para viajes en avión debido a su capacidad menor a 100 Wh. Disponible en colores Morandi Tan y Azul.",
+  "highlights": [
+    "Capacidad nominal de 12000mAh (5V/3A) con total de 20000mAh",
+    "Cable de alimentación integrado USB-C para mayor comodidad",
+    "Carga rápida de hasta 33W para dispositivos Xiaomi",
+    "Carga bidireccional de hasta 30W",
+    "Tres salidas que funcionan simultáneamente",
+    "Nueve capas de protección integral",
+    "Diseño minimalista de doble tono PC + ABS",
+    "Apta para viajes en avión (menos de 100 Wh)",
+    "Compatible con audífonos Bluetooth y Smart Bands",
+    "Botón de batería para activar modo de carga de baja corriente"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "BM4B8AEE"
+    },
+    {
+      "label": "Tipo",
+      "value": "Batería portátil con cable integrado"
+    },
+    {
+      "label": "Capacidad",
+      "value": "12000mAh nominal (20000mAh total)"
+    },
+    {
+      "label": "Color",
+      "value": "Morandi Tan y Azul"
+    },
+    {
+      "label": "Potencia máxima",
+      "value": "33W"
+    },
+    {
+      "label": "Carga bidireccional",
+      "value": "Hasta 30W"
+    },
+    {
+      "label": "Salidas",
+      "value": "3 salidas simultáneas (USB-C con cable integrado, 2× USB-C, 1× USB-A)"
+    },
+    {
+      "label": "Entrada",
+      "value": "USB-C 5V/3A, 9V/2A"
+    },
+    {
+      "label": "Salida USB-C",
+      "value": "5V/3A, 9V/2A, 12V/2.25A, 20V/1.65A (Hasta 33W)"
+    },
+    {
+      "label": "Salida USB-A",
+      "value": "5V/2.4A"
+    },
+    {
+      "label": "Cable incluido",
+      "value": "USB-C de carga rápida bidireccional de 1.5 m"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "147 × 69 × 24.3 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 420 g"
+    },
+    {
+      "label": "Material",
+      "value": "PC + ABS con bordes redondeados"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    },
+    {
+      "label": "Apto para avión",
+      "value": "Sí (menos de 100 Wh)"
+    },
+    {
+      "label": "Modo de carga de baja corriente",
+      "value": "Presiona dos veces el botón de batería (2 horas)"
+    }
+  ],
+  "boxContents": [
+    "Batería Xiaomi 33W 20000mAh ×1",
+    "Cable USB-C integrado ×1",
+    "Manual de usuario ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "BM4B8AEE",
+  "sourceUrl": "https://www.mi.com/co/product/xiaomi-33w-power-bank-20000mah-integrated-cable/",
+  "images": [
+    "/store/img/products/xiaomi-33w-powerbank-integrated-cable/xiaomi-33w-main.jpg",
+    "/store/img/products/xiaomi-33w-powerbank-integrated-cable/xiaomi-33w-cable.jpg",
+    "/store/img/products/xiaomi-33w-powerbank-integrated-cable/xiaomi-33w-capacity.jpg",
+    "/store/img/products/xiaomi-33w-powerbank-integrated-cable/xiaomi-33w-lifestyle.jpg",
+    "/store/img/products/xiaomi-33w-powerbank-integrated-cable/xiaomi-33w-charging.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_xiaomi_33w_powerbank_integrated_cable_tan",
+      "name": "Tan",
+      "sku": "NX-EN-XM33WI-TN",
+      "price": 130000,
+      "stock": 10
+    },
+    {
+      "id": "prd_xiaomi_33w_powerbank_integrated_cable_blue",
+      "name": "Azul",
+      "sku": "NX-EN-XM33WI-BL",
+      "price": 130000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T20:00:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.741Z"
+}

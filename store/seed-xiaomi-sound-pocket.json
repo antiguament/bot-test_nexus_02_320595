@@ -1,0 +1,125 @@
+{
+  "id": "prd_xiaomi_sound_pocket",
+  "sku": "NX-AU-XSP",
+  "slug": "xiaomi-sound-pocket",
+  "name": "Xiaomi Sound Pocket",
+  "categoryId": "audio",
+  "brand": "Xiaomi",
+  "price": 80000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Altavoz Bluetooth ultracompacto de 5 W con subwoofer, hasta 10 horas de batería, Bluetooth 5.4, TWS y resistencia IP67.",
+  "description": "El Xiaomi Sound Pocket es un altavoz portátil de 200 g que combina un diseño compacto con sonido envolvente de 5 W y subwoofer integrado. Su batería de 1000 mAh ofrece hasta 10 horas de reproducción y se carga por completo en unas 3 horas. Incluye Bluetooth 5.4, emparejamiento estéreo TWS de dos unidades, micrófono para llamadas manos libres y resistencia al polvo y al agua IP67. El cordón de goma permite colgarlo o transportarlo fácilmente y su diseño puede usarse en posición horizontal o vertical. Disponible en Negro con detalles naranja.",
+  "highlights": [
+    "Salida de 5 W con subwoofer integrado y sonido envolvente",
+    "Respuesta de frecuencia de 100 Hz a 20 kHz y relación señal/ruido ≥70 dB",
+    "Batería de 1000 mAh: hasta 10 horas al 40 % de volumen",
+    "Carga completa en aproximadamente 3 horas con 5 V ⎓ 1 A",
+    "Bluetooth 5.4 con alcance de transmisión de hasta 25 m",
+    "Emparejamiento estéreo TWS para conectar dos Sound Pocket",
+    "Micrófono integrado para llamadas manos libres",
+    "Resistencia al polvo y al agua IP67",
+    "Diseño de 200 g con cordón de goma y uso horizontal o vertical",
+    "Ajuste automático de volumen y extensión dinámica del woofer"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "MDZ-37-DB"
+    },
+    {
+      "label": "Tipo",
+      "value": "Altavoz Bluetooth portátil"
+    },
+    {
+      "label": "Color",
+      "value": "Negro con cordón naranja"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "90,8 × 74,4 × 42,6 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 200 g ±10 g"
+    },
+    {
+      "label": "Potencia de salida",
+      "value": "5 W"
+    },
+    {
+      "label": "Rango de frecuencia",
+      "value": "100 Hz a 20 kHz"
+    },
+    {
+      "label": "Relación señal/ruido",
+      "value": "≥70 dB"
+    },
+    {
+      "label": "Batería",
+      "value": "Iones de litio, 3,7 V, 1000 mAh"
+    },
+    {
+      "label": "Autonomía",
+      "value": "Hasta 10 horas al 40 % de volumen"
+    },
+    {
+      "label": "Carga",
+      "value": "5 V ⎓ 1 A; aproximadamente 3 horas para carga completa"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "5.4"
+    },
+    {
+      "label": "Alcance",
+      "value": "Hasta 25 m"
+    },
+    {
+      "label": "Estéreo TWS",
+      "value": "Sí, dos unidades Sound Pocket"
+    },
+    {
+      "label": "Micrófono",
+      "value": "Integrado, llamadas manos libres"
+    },
+    {
+      "label": "Resistencia",
+      "value": "IP67 al polvo y al agua"
+    },
+    {
+      "label": "Uso",
+      "value": "Horizontal o vertical con cordón de goma"
+    }
+  ],
+  "boxContents": [
+    "Xiaomi Sound Pocket ×1",
+    "Cable de carga ×1",
+    "Manual de usuario ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "MDZ-37-DB",
+  "sourceUrl": "https://www.mi.com/co/product/xiaomi-sound-pocket/",
+  "images": [
+    "/store/img/products/xiaomi-sound-pocket/xiaomi-sound-pocket-main.jpg",
+    "/store/img/products/xiaomi-sound-pocket/xiaomi-sound-pocket-product.jpg",
+    "/store/img/products/xiaomi-sound-pocket/xiaomi-sound-pocket-lifestyle.jpg",
+    "/store/img/products/xiaomi-sound-pocket/xiaomi-sound-pocket-water.jpg",
+    "/store/img/products/xiaomi-sound-pocket/xiaomi-sound-pocket-detail.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_xiaomi_sound_pocket_black",
+      "name": "Negro",
+      "sku": "NX-AU-XSP-BK",
+      "price": 80000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T12:00:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.748Z"
+}

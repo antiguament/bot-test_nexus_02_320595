@@ -123,9 +123,14 @@
     .footer {
       text-align: center;
       margin-top: 32px;
-      color: rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.25);
       font-size: 11px;
+      line-height: 1.7;
     }
+    .footer p { margin: 2px 0; }
+    .footer strong { color: rgba(255,255,255,0.6); }
+    .footer a { color: rgba(0, 212, 255, 0.6); text-decoration: none; }
+    .footer .legend { color: rgba(0, 212, 255, 0.6); letter-spacing: 1px; }
   </style>
 </head>
 <body>
@@ -144,7 +149,13 @@
     </div>
     <button class="btn-login" id="loginBtn">Ingresar</button>
     <div class="error-msg" id="errorMsg"></div>
-    <div class="footer">N1 NEXUS VIP &copy; 2026</div>
+    <div class="footer">
+      <p><strong id="devName">Carlos Andrés Rodríguez Peña</strong><span id="devRole"> · Responsable</span></p>
+      <p id="devLocation">Ubicación principal: Medellín, Colombia</p>
+      <p>Teléfono: <a id="devPhone" href="#" target="_blank" rel="noopener">573205956494</a></p>
+      <p class="legend" id="devLegend">GRACIAS DIOS * TODO</p>
+      <p>© <span id="devYear">2027</span> N1 NEXUS</p>
+    </div>
   </div>
 
   <script>
@@ -175,7 +186,7 @@
         });
         const data = await res.json();
         if (data.success) {
-          window.location.href = '/';
+          window.location.href = '/admin';
         } else {
           errorMsg.textContent = data.message || 'Credenciales inválidas';
         }
@@ -189,6 +200,23 @@
     loginBtn.addEventListener('click', doLogin);
     passwordInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') doLogin(); });
     emailInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') passwordInput.focus(); });
+
+    (async function loadFooter() {
+      try {
+        const res = await fetch('/api/store/catalogo');
+        if (!res.ok) return;
+        const data = await res.json();
+        const s = data.settings || {};
+        document.getElementById('devName').textContent = s.developerName || 'Carlos Andrés Rodríguez Peña';
+        document.getElementById('devRole').textContent = s.developerRole ? ' · ' + s.developerRole : '';
+        document.getElementById('devLocation').textContent = s.developerLocation ? 'Ubicación principal: ' + s.developerLocation : '';
+        const phone = String(s.developerPhone || '').replace(/\D/g, '');
+        document.getElementById('devPhone').textContent = s.developerPhone || '';
+        document.getElementById('devPhone').href = phone ? 'https://wa.me/' + phone : '#';
+        document.getElementById('devLegend').textContent = s.footerLegend || '';
+        document.getElementById('devYear').textContent = s.copyrightYear || '';
+      } catch (e) {}
+    })();
   </script>
 </body>
 </html>

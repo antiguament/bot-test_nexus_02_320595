@@ -1,0 +1,133 @@
+{
+  "id": "prd_insta360_x4_air",
+  "sku": "NX-CA-X4A",
+  "slug": "insta360-x4-air",
+  "name": "Insta360 X4 Air Combo",
+  "categoryId": "camaras",
+  "brand": "Insta360",
+  "price": 1800000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Cámara 360° de 8K y 165 g con lentes reemplazables, FlowState, Horizon Lock 360 y combo con dos baterías y selfie stick invisible.",
+  "description": "La Insta360 X4 Air es la cámara 8K 360° más ligera de Insta360: un cuerpo de solo 165 gramos con lentes reemplazables que graba video 360° hasta 8K a 30 fps y fotos de aproximadamente 29 MP, para capturar todo y decidir el encuadre después. Su doble sensor de 1/1.8 pulgadas y su apertura f/1.95 capturan cada ángulo, con estabilización FlowState y Horizon Lock 360 que mantienen las tomas fluidas y el horizonte nivelado en moto, MTB o cualquier terreno. Incluye modo lente única hasta 4K 60 fps para POV, Active HDR y AdaptiveTone, reducción de ruido de viento, edición con IA (Deep Track, Auto Frame, Bullet Time) desde la app Insta360, resistencia al agua hasta 15 m sin carcasa y batería removible de 2010 mAh con carga USB-C. Este Starter Combo incluye dos baterías, selfie stick invisible de 114 cm, capuchón de lente, funda protectora, paño, cable USB-C y pegatinas Insta360.",
+  "highlights": [
+    "Video 360° hasta 8K a 30 fps y fotos de 29 MP",
+    "Cuerpo ultraligero de solo 165 g con lentes reemplazables",
+    "Estabilización FlowState y Horizon Lock 360",
+    "Selfie stick invisible de 114 cm incluido: tomas tipo dron",
+    "Modo lente única hasta 4K 60 fps para POV",
+    "Resistente al agua hasta 15 m sin carcasa",
+    "Edición con IA: Deep Track, Auto Frame y Bullet Time",
+    "Active HDR, AdaptiveTone y reducción de ruido de viento",
+    "Batería removible de 2010 mAh con carga rápida USB-C"
+  ],
+  "specs": [
+    {
+      "label": "Tipo",
+      "value": "Cámara 360°"
+    },
+    {
+      "label": "Sensores",
+      "value": "2 CMOS de 1/1.8 pulgadas"
+    },
+    {
+      "label": "Lente",
+      "value": "f/1.95, distancia focal 6,4 mm; lentes reemplazables"
+    },
+    {
+      "label": "Video 360°",
+      "value": "8K (7680×3840) 30/25/24 fps; 6K 50/48/30/25/24 fps; 4K 50/48/30/25/24 fps; InstaFrame 6K"
+    },
+    {
+      "label": "Video lente única",
+      "value": "4K 16:9 60/50/48/30/25/24 fps; 2.7K y 1080p hasta 60 fps; FreeFrame 4K; Me Mode"
+    },
+    {
+      "label": "Fotos",
+      "value": "Aproximadamente 29 MP (7680×3840), INSP / DNG"
+    },
+    {
+      "label": "Estabilización",
+      "value": "FlowState y Horizon Lock 360"
+    },
+    {
+      "label": "Pantalla",
+      "value": "Táctil de 2,09 pulgadas (404 × 550)"
+    },
+    {
+      "label": "Resistencia al agua",
+      "value": "Hasta 15 m sin carcasa (IPX8)"
+    },
+    {
+      "label": "Batería",
+      "value": "2010 mAh removible; 88 min en 8K 30 fps y 105 min en 6K 24 fps"
+    },
+    {
+      "label": "Tiempo de carga",
+      "value": "80 % en 36 min y 100 % en 57 min (9 V/2 A)"
+    },
+    {
+      "label": "Almacenamiento",
+      "value": "microSD hasta 1 TB (UHS-I V30, exFAT)"
+    },
+    {
+      "label": "Conectividad",
+      "value": "Wi-Fi 802.11a/b/g/n/ac, Bluetooth BLE 5.2 y USB-C 3.0"
+    },
+    {
+      "label": "Peso",
+      "value": "165 g"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "46 × 113,8 × 37 mm"
+    },
+    {
+      "label": "Temperatura de operación",
+      "value": "-20 °C a 40 °C"
+    },
+    {
+      "label": "Montaje",
+      "value": "Rosca de 1/4\" con liberación rápida"
+    },
+    {
+      "label": "Garantía",
+      "value": "12 meses"
+    }
+  ],
+  "boxContents": [
+    "Cámara Insta360 X4 Air ×1",
+    "Baterías ×2 (1 en la cámara + 1 adicional)",
+    "Selfie stick invisible de 114 cm ×1",
+    "Capuchón de lente ×1",
+    "Funda protectora ×1",
+    "Paño para lentes ×1",
+    "Cable de carga USB-C ×1",
+    "Pegatinas Insta360 ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "X4 Air",
+  "sourceUrl": "https://insta360.com.co/products/insta360-x4-air-combo",
+  "images": [
+    "/store/img/products/insta360-x4-air/insta360-x4-air-main.jpg",
+    "/store/img/products/insta360-x4-air/insta360-x4-air-kit.png",
+    "/store/img/products/insta360-x4-air/insta360-x4-air-back.png",
+    "/store/img/products/insta360-x4-air/insta360-x4-air-side.png",
+    "/store/img/products/insta360-x4-air/insta360-x4-air-lifestyle.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_insta360_x4_air_combo",
+      "name": "Starter Combo",
+      "sku": "NX-CA-X4A-CB",
+      "price": 1800000,
+      "stock": 10
+    }
+  ],
+  "featured": false,
+  "active": true,
+  "createdAt": "2026-11-24T07:30:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.706Z"
+}

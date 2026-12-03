@@ -1,0 +1,157 @@
+{
+  "id": "prd_xiaomi_sound_outdoor",
+  "sku": "NX-AU-XSO",
+  "slug": "xiaomi-sound-outdoor",
+  "name": "Xiaomi Sound Outdoor",
+  "categoryId": "audio",
+  "brand": "Xiaomi",
+  "price": 180000,
+  "pricePending": false,
+  "stockPending": false,
+  "compareAtPrice": null,
+  "shortDescription": "Altavoz Bluetooth portátil de 30 W con subwoofer, radiadores pasivos, hasta 12 horas de batería, IP67 y conexión de hasta 100 altavoces.",
+  "description": "El Xiaomi Sound Outdoor es un altavoz portátil de 30 W diseñado para exteriores, con un woofer de 20 W, un altavoz de 10 W y radiadores pasivos que refuerzan los graves. Su batería de 2600 mAh ofrece hasta 12 horas de reproducción al 50 % de volumen y se carga por USB tipo C en aproximadamente 2,5 horas. Incluye Bluetooth 5.4, emparejamiento estéreo TWS, conexión de hasta 100 altavoces, micrófono para llamadas manos libres y resistencia al polvo y al agua IP67. Su cuerpo de 597 g incorpora cordón de goma y base de silicona antideslizante para usarlo en horizontal o vertical. Disponible en Negro, Azul, Rojo, Dorado y Verde.",
+  "highlights": [
+    "Potencia de salida de 30 W: 1 × 20 W + 1 × 10 W",
+    "Subwoofer y radiadores de woofer pasivos para graves profundos",
+    "Respuesta de frecuencia de 60 Hz a 20 kHz y relación señal/ruido ≥80 dB",
+    "Batería de 2600 mAh: hasta 12 horas al 50 % de volumen",
+    "Carga rápida por USB tipo C de 5 V ⎓ 3 A en aproximadamente 2,5 horas",
+    "Bluetooth 5.4 con alcance de hasta 25 m",
+    "Estéreo TWS y conexión simultánea de hasta 100 altavoces",
+    "Micrófono integrado para llamadas manos libres",
+    "Resistencia al polvo y al agua IP67",
+    "Cordón de goma, base antideslizante y uso horizontal o vertical"
+  ],
+  "specs": [
+    {
+      "label": "Modelo",
+      "value": "MDZ-38-DB"
+    },
+    {
+      "label": "Tipo",
+      "value": "Altavoz Bluetooth portátil para exteriores"
+    },
+    {
+      "label": "Colores",
+      "value": "Negro, Azul, Rojo, Dorado y Verde"
+    },
+    {
+      "label": "Dimensiones",
+      "value": "196,6 × 68 × 66 mm"
+    },
+    {
+      "label": "Peso",
+      "value": "Aproximadamente 597 g ±15 g"
+    },
+    {
+      "label": "Potencia de salida",
+      "value": "1 × 20 W + 1 × 10 W (30 W en total)"
+    },
+    {
+      "label": "Rango de frecuencia",
+      "value": "60 Hz a 20 kHz"
+    },
+    {
+      "label": "Relación señal/ruido",
+      "value": "≥80 dB"
+    },
+    {
+      "label": "Batería",
+      "value": "Iones de litio, 7,2 V, 2600 mAh"
+    },
+    {
+      "label": "Autonomía",
+      "value": "Hasta 12 horas al 50 % de volumen"
+    },
+    {
+      "label": "Carga",
+      "value": "USB tipo C, 5 V ⎓ 3 A; aproximadamente 2,5 horas"
+    },
+    {
+      "label": "Bluetooth",
+      "value": "5.4"
+    },
+    {
+      "label": "Alcance",
+      "value": "Hasta 25 m"
+    },
+    {
+      "label": "Estéreo TWS",
+      "value": "Sí"
+    },
+    {
+      "label": "Multienlace",
+      "value": "Hasta 100 altavoces compatibles"
+    },
+    {
+      "label": "Micrófono",
+      "value": "Integrado, llamadas manos libres"
+    },
+    {
+      "label": "Resistencia",
+      "value": "IP67 al polvo y al agua"
+    },
+    {
+      "label": "Diseño",
+      "value": "Cordón de goma y base de silicona antideslizante; uso horizontal o vertical"
+    }
+  ],
+  "boxContents": [
+    "Xiaomi Sound Outdoor ×1",
+    "Cable de carga ×1",
+    "Manual de usuario ×1"
+  ],
+  "warranty": "12 meses",
+  "model": "MDZ-38-DB",
+  "sourceUrl": "https://www.mi.com/co/product/xiaomi-sound-outdoor/",
+  "images": [
+    "/store/img/products/xiaomi-sound-outdoor/xiaomi-sound-outdoor-main.jpg",
+    "/store/img/products/xiaomi-sound-outdoor/xiaomi-sound-outdoor-water.jpg",
+    "/store/img/products/xiaomi-sound-outdoor/xiaomi-sound-outdoor-hand.jpg",
+    "/store/img/products/xiaomi-sound-outdoor/xiaomi-sound-outdoor-outdoor.jpg",
+    "/store/img/products/xiaomi-sound-outdoor/xiaomi-sound-outdoor-detail.jpg"
+  ],
+  "videos": [],
+  "variants": [
+    {
+      "id": "prd_xiaomi_sound_outdoor_black",
+      "name": "Negro",
+      "sku": "NX-AU-XSO-BK",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_xiaomi_sound_outdoor_blue",
+      "name": "Azul",
+      "sku": "NX-AU-XSO-BL",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_xiaomi_sound_outdoor_red",
+      "name": "Rojo",
+      "sku": "NX-AU-XSO-RD",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_xiaomi_sound_outdoor_gold",
+      "name": "Dorado",
+      "sku": "NX-AU-XSO-GD",
+      "price": 180000,
+      "stock": 10
+    },
+    {
+      "id": "prd_xiaomi_sound_outdoor_green",
+      "name": "Verde",
+      "sku": "NX-AU-XSO-GR",
+      "price": 180000,
+      "stock": 10
+    }
+  ],
+  "featured": true,
+  "active": true,
+  "createdAt": "2026-11-23T13:00:00.000Z",
+  "updatedAt": "2026-11-24T17:13:26.747Z"
+}
